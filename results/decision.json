@@ -1,0 +1,30 @@
+{
+ "main": {
+  "post": "tfidf",
+  "A": "bert",
+  "B": "tfidf"
+ },
+ "B_sensitivity": "bert",
+ "thresholds": {
+  "length|post": 0.426,
+  "overlap|post": 0.42,
+  "tfidf|post": 0.372,
+  "tfidf_comment_only|post": 0.457,
+  "cosine|post": 0.8349999785423279,
+  "length|A": 0.342,
+  "overlap|A": 0.437,
+  "tfidf|A": 0.421,
+  "tfidf_comment_only|A": 0.313,
+  "cosine|A": 0.8460000157356262,
+  "bert|A": 0.42500001192092896,
+  "ensemble|A": 0.558,
+  "length|B": 0.465,
+  "overlap|B": 0.417,
+  "tfidf|B": 0.366,
+  "tfidf_comment_only|B": 0.438,
+  "cosine|B": 0.8569999933242798,
+  "bert|B": 0.8330000042915344,
+  "bert_comment_only|B": 0.26499998569488525,
+  "ensemble|B": 0.792
+ }
+}

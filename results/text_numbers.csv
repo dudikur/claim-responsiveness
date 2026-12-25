@@ -1,0 +1,19 @@
+quantity,value
+gold test pairs,587
+claim-responsive cross-bloc gold pairs,16
+"pairs flagged, TF-IDF classifier",151
+"pairs flagged, DictaBERT",48
+"median words, claim-responsive",22.5
+"median words, not claim-responsive",8.0
+"median words, false positives",23.5
+"median words, correctly left out",6.0
+"median words, missed",11.0
+"median words, found",31.0
+false positives,110
+false positives in no text category,47
+"share directed at no one, weighted",0.1448
+ceremonial gold pairs,27
+ceremonial gold posts,7
+"ceremonial gold pairs, claim-responsive",2
+"PR-AUC difference for B, DictaBERT minus TF-IDF, final labels","0.119 [-0.004, 0.215]"
+"PR-AUC difference for B, DictaBERT minus TF-IDF, labels before the review","0.193 [0.059, 0.284]"

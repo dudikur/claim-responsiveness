@@ -1,0 +1,7 @@
+predictor,never_responsive,commenters,comments,median_words_per_comment,mean_of_commenter_means
+A,False,615,6537,9.0,14.4105062457003
+A,True,101,817,4.0,9.296582719797936
+B,False,529,5770,11.0,16.334297238846553
+B,True,187,1584,5.0,6.206272494414176
+Balt,False,357,4099,12.0,17.83288136507891
+Balt,True,359,3255,6.0,9.568461137805302

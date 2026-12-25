@@ -1,5 +1,6 @@
 checkpoints/
 results/corpus_scores/
+results/corpus_predictions.csv
 *.pt
 .ipynb_checkpoints/
 __pycache__/

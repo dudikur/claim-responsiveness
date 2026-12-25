@@ -41,7 +41,7 @@ notebooks/
   reproduce.ipynb    the full analysis, from the labelled data to every table in the paper
   labelling/         the notebooks that produced the Gemini labels (reference; need an API key)
 scripts/             get_data.py (adds the texts from ILElectionData), build_pairs.py (raw corpus -> analysis table),
-                     draw_*.py (how each gold sample was drawn)
+                     draw_*.py (how each gold sample was drawn), text_numbers.py (a few numbers quoted in the text)
 docs/                data_dictionary.md, decisions.md (labelling process and deviations from the Methods)
 results/             CSV outputs written by notebooks/reproduce.ipynb
 ```
@@ -49,12 +49,14 @@ results/             CSV outputs written by notebooks/reproduce.ipynb
 ## Reproducing the results
 
 **In Google Colab (recommended).**
-1. Open `notebooks/reproduce.ipynb` in Colab and choose an A100 GPU runtime.
-2. In the first code cell, put this repository's URL; the cell clones it into `/content`.
-3. Optional: mount Google Drive and set the environment variable `CKPT_DIR` to a Drive folder, so the DictaBERT checkpoints are kept between sessions. If checkpoints with the expected file names are already there, training is skipped.
+1. Open `notebooks/reproduce.ipynb` in Colab and choose a GPU runtime.
+2. The first code cell clones this repository into `/content`. No path needs to be edited.
+3. Optional: mount Google Drive and set the environment variables `CKPT_DIR` (DictaBERT checkpoints) and `OUT_DIR` (result tables) to Drive folders, so they are kept between sessions. If checkpoints with the expected file names are already there, training is skipped.
 4. Run all cells. The setup cell first runs `scripts/get_data.py`, which clones ILElectionData (about 400 MB) and adds the comment and caption texts. A full run takes about 2.5 hours (about 1 hour with existing checkpoints). Tables are written to `results/`.
 
 **Locally.** Python 3.10+, `pip install -r requirements.txt`, then `python -X utf8 scripts/get_data.py` (or pass the path of an ILElectionData copy you already have), a CUDA GPU for the DictaBERT parts, and run the notebook from the `notebooks/` folder. Without a GPU, set `USE_BERT = False` in the setup cell: the baselines, the TF-IDF classifier, DSL and all research questions still run, and the DictaBERT rows are left out.
+
+**The saved run.** The notebook is stored with the outputs of the run behind the paper (26 December 2026). That run loaded DictaBERT checkpoints trained earlier on the same training pairs, so its log shows `loaded` and no training. Two folder names in the printed output were replaced by `<OUT_DIR>` and `<CKPT_DIR>`.
 
 **Versions.** `results/environment.txt` records the package versions of the run behind the reported tables, and `requirements.txt` pins them.
 
@@ -71,13 +73,14 @@ results/             CSV outputs written by notebooks/reproduce.ipynb
 | `test_by_bloc.csv`, `test_seen_vs_unseen.csv` | precision and recall by comment type, and by whether the commenter wrote training comments |
 | `leave_one_page_out.csv` | transfer to pages not seen in training |
 | `kappa_gemini.csv` | agreement between the author and Gemini (κ with interval, precision, recall) |
-| `corpus_predictions.csv` | scores, calibrated probabilities and yes/no labels for the 153,247 corpus pairs |
+| `corpus_predictions.csv` | scores, calibrated probabilities and yes/no labels for the 153,247 corpus pairs (22 MB; written by the notebook, not stored in the repository) |
 | `rq1.csv` | RQ1: DSL estimates, naive estimates, each sample alone, robustness checks |
 | `rq2.csv`, `rq2_descriptive.csv`, `rq2_rates_by_type.csv` | RQ2: interactions with post type, and rates by post type |
 | `rq3.csv` | RQ3: never-responsive cross-bloc commenters, permutation test (within post, and within post and comment length) and formula, by activity band; the same tests for in-bloc commenters |
 | `rq3_comment_length.csv`, `flagged_by_length.csv` | how long these commenters' comments are, and the share of comments predicted positive at each length |
 | `errors_by_category.csv`, `errors_by_step.csv`, `errors_B.csv` | error analysis: by text category, and by the codebook condition a false positive fails |
 | `explore_no_one.csv`, `explore_never_by_type.csv` | exploratory: comments directed at no one, and commenter features |
+| `text_numbers.csv` | written by `scripts/text_numbers.py`: numbers quoted in the text that no other table holds, such as median comment lengths |
 
 ## The data, and rebuilding the analysis table
 
@@ -120,7 +123,7 @@ The files in `data/` are derived from that corpus and are distributed under the 
   - set the research questions and the design choices;
   - labelled every gold pair;
   - decided which proposals to accept.
-- Every number in the paper comes from a saved output of `notebooks/reproduce.ipynb`.
+- The numbers in the Results come from the saved outputs of `notebooks/reproduce.ipynb` and `scripts/text_numbers.py`.
 
 ## Labelling process and deviations from the Methods
 
