@@ -1,0 +1,2173 @@
+post_key,page,post_type,contains_claim,claims,sample,type_source
+P0001,Amir Peretz,policy,,,,llm_draft
+P0002,Amir Peretz,campaign,1.0,"ט1 הצבעה לפתק א.מ.ת (העבודה-גשר-מרצ) היא הצבעה אסטרטגית וערכית למען ביטחון וסיכוי לשלום.
+ט2 ממשלה בהובלת א.מ.ת תדאג לחינוך, לרווחה, לבריאות, לצדק חברתי ולשוויון לכל האזרחים.",test,author
+P0003,Amir Peretz,campaign,,,,llm_draft_unsure
+P0004,Amir Peretz,policy,,,,llm_draft
+P0005,Amir Peretz,other,,,,llm_draft
+P0006,Amir Peretz,other,,,,llm_draft
+P0007,Amir Peretz,campaign,,,,llm_draft
+P0008,Amir Peretz,policy,,,,llm_draft
+P0009,Amir Peretz,campaign,,,,llm_draft
+P0010,Amir Peretz,ceremonial,,,,llm_draft_unsure
+P0011,Amir Peretz,campaign,,,,llm_draft_unsure
+P0012,Amir Peretz,campaign,,,,llm_draft_unsure
+P0013,Amir Peretz,policy,1.0,"ט1 צריך לכבד את הקשישים
+ט2 החודש קיבלו הקשישים תוספת של 6 שקלים בלבד לקצבת הזקנה, שמספיקה רק לגביע קוטג', לחמנייה או סבון
+ט3 העבודה-גשר-מרצ מתחייבת להעלות באמת את קצבאות הזקנה
+ט4 הקשישים בישראל הם בני אדם שיש להם זכות לחיות ולהזדקן בכבוד
+ט5 צריך להצביע לעבודה-גשר-מרצ (""תבחרו באמת שלכם"")",test3,llm_draft_checked_by_author
+P0014,Amir Peretz,other,,,,llm_draft
+P0015,Amir Peretz,ceremonial,,,,llm_draft_unsure
+P0016,Amir Peretz,campaign,,,,llm_draft
+P0017,Amir Peretz,policy,1.0,"ט1 הבחירה היא מי יוביל את הנושא הכלכלי בממשלה הבאה: ""קפיטליזם חזירי"" או ""לב חברתי"" (א.מ.ת)
+ט2 חשוב להחליף את נתניהו, אבל חשוב יותר להחליף את המדיניות הכלכלית ""הדורסנית"" שלו
+ט3 צריך העבודה-גשר-מרצ גדולה כדי לחזק את גוש המרכז-שמאל ולהבטיח שתקום ממשלת שינוי ותקווה
+ט4 ניר ברקת, שנתניהו רוצה להפקיד על הורדת יוקר המחיה, לא יודע מה מחירו של לחם אחיד או של קרטון חלב, כי לא אכפת לו
+ט5 ניר ברקת לא טרח לברר כמה עולים מוצרי היסוד שרק אתמול התחייב להוריד את מחירם
+ט6 יוקר המחיה בישראל ממשיך לעלות: בדיור, במזון ובחינוך
+ט7 האשמים ביוקר המחיה הם מי שנמצאים בשלטון כבר שנים רבות, והטבה עם הכיס של הציבור ""פשוט לא בסדר העדיפויות שלהם""
+ט8 שר בממשלה לא צריך להיות ""משרת של ההון"" אלא להתוות מדיניות ששמה בני אדם לפני הכל
+ט9 ממשלת ישראל צריכה להיות מורכבת מנבחרי ציבור בעלי תפיסת עולם חברתית, שמאמינה שהמדינה צריכה לשרת את אזרחיה ולא להפך
+ט10 ישראל צריכה את מי שמגיעים עם ניסיון מוכח במאבקים חברתיים
+ט11 נגישות לחינוך טוב, לדיור ולשירותי בריאות היא זכות בסיסית לכל אזרח
+ט12 העבודה-גשר-מרצ לא תתפשר לעולם על הדאגה לקשישים, לנכים, לשכירים, לעצמאים, לזוגות הצעירים ולמעמד הביניים
+ט13 העבודה-גשר-מרצ תוציא את ישראל ""מידי המנותקים"" ותחזיר אותה לידי הציבור
+ט14 העבודה-גשר-מרצ תדאג שהכלכלה תופקד בידי מי שדואגים לה כל יום, כבר שנים, ולא רק בתקופת בחירות
+ט15 צריך להצביע לעבודה-גשר-מרצ (""תבחרו באמת שלכם"")",test3,llm_draft_checked_by_author
+P0018,Amir Peretz,policy,,,,llm_draft
+P0019,Amir Peretz,policy,1.0,"ט1 צריך לחדש את תהליך השלום ולחזור לדרכו המדינית והביטחונית של יצחק רבין
+ט2 העבודה-גשר-מרצ תדרוש לקבוע בקווי היסוד של הממשלה חידוש של התהליך המדיני תוך 90 ימים מהקמתה
+ט3 שרים ושרות לשעבר מממשלת רבין תומכים בעבודה-גשר-מרצ
+ט4 ממשלת רבין הובילה להישגים היסטוריים בשלום ובהשקעה בתשתיות, בחינוך, ברווחה, בפריפריה ובשותפות עם ערביי ישראל
+ט5 העבודה-גשר-מרצ תדרוש בממשלה את תיקי החינוך, הבריאות, התרבות ותיק כלכלי בכיר לשינוי המדיניות החברתית-כלכלית
+ט6 תהליך השלום מהווה מנוף כלכלי וחברתי שישרת את העובדים ואת עיירות הפיתוח ויחזק את החברה
+ט7 חידוש משא ומתן ישיר חיוני לקביעת גבולות, לביצור הביטחון, לנורמליזציה עם מדינות ערב ולחיזוק הכלכלה ומעמדה של ישראל
+ט8 צריך להצביע לעבודה-גשר-מרצ בבחירות",train,author
+P0020,Amir Peretz,campaign,,,,llm_draft
+P0021,Amir Peretz,policy,,,,llm_draft
+P0022,Amir Peretz,ceremonial,1.0,"ט1 עמיר פרץ יחזור הלילה לאזעקות צבע אדום בביתו בשדרות
+ט2 משפחתו של עמיר פרץ, כמו כל המשפחות ביישובי עוטף עזה והדרום, תבלה את הלילה במרחבים המוגנים בתקווה שמחר ישוב השקט
+ט3 ברגעים האלה אין פוליטיקה, יש בני אדם
+ט4 עמיר פרץ שולח חיזוק לתושבי הדרום ולחיילי צה""ל
+ט5 החוסן החברתי של כולנו הוא הכוח הגדול ביותר שלנו",test2,author
+P0023,Amir Peretz,campaign,1.0,"ט1 דורון מדלי, ריקי בליך, ננה שרייר, שמרית אור ומיכאל זנדברג תומכים בעבודה-גשר-מרצ
+ט2 במציאות הפוליטית של היום לא פשוט להיחשף
+ט3 העבודה-גשר-מרצ נאבקת להחזיר את ישראל להיות פלורליסטית וערכית
+ט4 בלי העבודה-גשר-מרצ גדולה וחזקה הממשלה הבאה עלולה להיות עוד ממשלת ביבי בשינוי אדרת
+ט5 צריך להצביע לעבודה-גשר-מרצ בבחירות",train,author
+P0024,Amir Peretz,campaign,1.0,"ט1 גנץ, יעלון ולפיד צריכים לנהוג באחריות ובלי התקפות, ולא לזלזל בבוחרים ('בוחרים הם לא פחיות קולה')
+ט2 ממשלת שינוי תקום רק אם כולם יילחמו יחד למען ממשלת גנץ-העבודה-גשר-מרצ
+ט3 בפתק אמת מקבלים את גנץ כראש ממשלה, את אורלי לוי כשרת הבריאות ואת הורוביץ כשר החינוך
+ט4 פתק אמת יביא לקידום תהליך השלום ולשינוי סדרי העדיפויות החברתיים
+ט5 צריך להצביע לעבודה-גשר-מרצ (אמת)",accept2,author
+P0025,Amir Peretz,campaign,,,,llm_draft_unsure
+P0026,Amir Peretz,other,,,,llm_draft
+P0027,Amir Peretz,policy,1.0,"ט1 אחרי הבחירות נדרוש למנות שר ערבי בכיר, בתיק רגיל ולא בתיק מיעוטים.
+ט2 פרופ' עליאן אלקרנאוי הוא המועמד הראוי ביותר לתפקיד.
+ט3 שותפות עם האזרחים הערבים נובעת מהדמוקרטיה ומשוויון הזכויות.
+ט4 הבחירות צריכות לפתוח תהליך של חיזוק הדמוקרטיה, החזרת האמון וריפוי השסעים.
+ט5 כל הילדים יזכו לחינוך איכותי ולתנאים שווים.
+ט6 לא מספיק להחליף את נתניהו, צריך להחליף גם את המדיניות שלו.
+ט7 צריך להצביע לעבודה־גשר־מרצ
+ט8 ישראל צריכה שינוי, פיוס ותקווה באמת",test,author
+P0028,Amir Peretz,campaign,1.0,"ט1 פתק אמת הוא הצבעה בטוחה לממשלה חדשה
+ט2 פתק אמת מוסיף ממליצים על ממשלה בלי נתניהו
+ט3 פתק אמת יחליף את המדיניות של נתניהו
+ט4 פתק אמת יבטיח ממשלת שינוי ותקווה
+ט5 פתק אמת מכניס חבר כנסת חברתי, מקצועי ומחויב, בניגוד למועמדים אלמונים מכחול לבן שאיש אינו יודע מה דעותיהם
+ט6 פתק אמת לעולם לא יכניס לכנסת מישהו שיעבור אחרי הבחירות לליכוד
+ט7 פעמיים כחול לבן הייתה המפלגה הגדולה ופעמיים לא הצליחה להרכיב ממשלה
+ט8 רק פתק אמת הוא ההצבעה הבטוחה לגוש שרוצה להחליף את השלטון ולהקים ממשלה חדשה
+ט9 צריך להצביע להעבודה-גשר-מרצ",train,author
+P0029,Amir Peretz,campaign,1.0,"ט1 היום מציינים את יום הולדתו של יצחק רבין ז״ל ערב הבחירות החשובות ביותר לדמוקרטיה הישראלית
+ט2 יצחק רבין עמד לצידו של עמיר פרץ וסייע לו בצעדיו הראשונים בפוליטיקה כשהתמודד לראשות עיריית שדרות תחת מפלגת העבודה
+ט3 יצחק רבין היה מנהיג אמיץ וישר שהקדיש את חייו לביטחון ישראל והעמיד את השלום והצדק החברתי כיעדים מרכזיים
+ט4 בבחירות אלו יש להחזיר את ישראל לצעוד בדרכו של רבין של שלום, שוויון, צדק חברתי, ערבות הדדית ודוגמה אישית
+ט5 אזהרתו של רבין שהאלימות היא כרסום יסוד הדמוקרטיה הולכת ומתממשת
+ט6 שלטונו האלים והמסית של נתניהו מכרסם ביסודות הדמוקרטיה הישראלית
+ט7 מערכות המשפט, אכיפת החוק, העיתונות החופשית, האקדמיה והשמאל נפלו קורבן למערכה שמנהל נתניהו
+ט8 דרכה של מפלגת העבודה היא דרכו ומורשתו של רבין של ניקיון כפיים, שאיפה לשלום, שליחות ציבורית ושוויון זכויות
+ט9 נתניהו יושב על כיסא ראש הממשלה עם שלושה כתבי אישום ומוכן להסית ולשסות כדי להימלט מאימת הדין
+ט10 יצחק רבין נרצח לאחר מסע שנאה והסתה חסר תקדים נגדו
+ט11 דרכו של רבין נבלמה והשנאה הפכה לאסטרטגיה של תרבות פוליטית חסרת אחריות
+ט12 רק פתק אמת שומר על מורשתו ודרכו של רבין
+ט13 צריך להצביע לפתק אמת כדי להילחם על ממשלה חדשה בדרכו של רבין",train,author
+P0030,Aryeh Deri,ceremonial,1.0,"ט1 ל""ו שנים להסתלקות הבאבא סאלי (האירוע)
+ט2 הבאבא סאלי האיר את העולם בקדושתו ובתפילותיו, ורבים נושעו מברכותיו
+ט3 זכותו תגן על חיילי צה""ל ועל עם ישראל (ברכה)",test,author
+P0031,Aryeh Deri,ceremonial,,,,llm_draft_unsure
+P0032,Aryeh Deri,campaign,,,,llm_draft_unsure
+P0033,Aryeh Deri,campaign,0.0,,test2,author
+P0034,Aryeh Deri,attack,1.0,"ט1 ליברמן סיכם עם לפיד להקים ממשלת שמאל עם העבודה והמשותפת
+ט2 אם לא נפעל בכל הכוח, ארץ ישראל והמדינה היהודית בסכנה",accept2,author
+P0035,Aryeh Deri,attack,1.0,"ט1 הימין עומד להחמיץ הזדמנות היסטורית
+ט2 הממשלה הבאה עומדת להיות ממשלת שמאל הנתמכת על ידי חברי כנסת מהמפלגות הערביות
+ט3 הדילים בין כחול לבן, ליברמן, העבודה-גשר-מרצ והרשימה המשותפת נסגרו מאחורי הקלעים
+ט4 אריה דרעי צודק ואינו משקר לגבי הדילים הפוליטיים שנסגרו
+ט5 חברי הכנסת הימניים בכחול לבן הם רק קישוט ללא השפעה
+ט6 אחמד טיבי איים על יועז הנדל והשתיק אותו בנושא הסיפוח
+ט7 עבר צבאי אינו ערובה לעמדות ביטחוניות ניציות או ימניות
+ט8 בני גנץ סיכן את לוחמי גולני בסג'עייה כדי לא לפגוע בפלסטינים
+ט9 משה יעלון אינו פועל מתוך עקרונות אלא מונע מנקמה
+ט10 אביגדור ליברמן הוא זיקית פוליטית שמונעת רק מרדיפת מנדטים
+ט11 כחול לבן וליברמן לא הכחישו שיתוף פעולה עם הרשימה המשותפת
+ט12 תומכי ימין עומדים לתת בעקיפין את קולם לגורמים המתנגדים לקיומה של מדינה יהודית
+ט13 החלת ריבונות והרחבת גבולות ישראל ימומשו רק על ידי ממשלת ימין אמיתית",val,author
+P0036,Aryeh Deri,campaign,,,,llm_draft_unsure
+P0037,Aryeh Deri,campaign,,,,llm_draft
+P0038,Aryeh Deri,ceremonial,,,,llm_draft
+P0039,Aryeh Deri,other,,,,llm_draft_unsure
+P0040,Aryeh Deri,attack,,,,llm_draft
+P0041,Aryeh Deri,other,,,,llm_draft_unsure
+P0042,Aryeh Deri,campaign,,,,llm_draft_unsure
+P0043,Aryeh Deri,ceremonial,,,,llm_draft
+P0044,Aryeh Deri,campaign,,,,llm_draft_unsure
+P0045,Aryeh Deri,campaign,,,,llm_draft_unsure
+P0046,Aryeh Deri,other,,,,llm_draft
+P0047,Aryeh Deri,ceremonial,1.0,"ט1 דרעי קיבל את אות 'יקיר ההתיישבות' מראשי המועצות ביהודה ושומרון (האירוע)
+ט2 דרעי מודה לראשי המועצות על האמון והתמיכה
+ט3 דרעי ימשיך לסייע להתיישבות ולחזק את האחיזה בארץ",accept2,author
+P0048,Aryeh Deri,campaign,,,,llm_draft
+P0049,Aryeh Deri,campaign,1.0,"ט1 צריך להקשיב למרן (הרב עובדיה יוסף) שמתחנן לשמור על מדינה יהודית
+ט2 זכותו של מרן תגן עלינו",val,author
+P0050,Aryeh Deri,attack,,,,llm_draft
+P0051,Aryeh Deri,other,,,,llm_draft
+P0052,Aryeh Deri,campaign,1.0,"ט1 צריך להצביע לש""ס (""בוחרים במרן!"")
+ט2 זכותו של מרן תגן עלינו",test3,llm_draft_checked_by_author
+P0053,Aryeh Deri,ceremonial,1.0,"ט1 אריה דרעי הכניס את נכדו יאיר בבריתו של אברהם אבינו
+ט2 אריה דרעי בירך את נכדו שיזכה לתורה, לחופה ומעשים טובים
+ט3 אריה דרעי מברך בברכת הסנדק את כל עם ישראל לישועה, הצלחה וכל טוב",train,author
+P0054,Ayelet Shaked,policy,,,,llm_draft
+P0055,Ayelet Shaked,attack,,,,llm_draft_unsure
+P0056,Ayelet Shaked,policy,,,,llm_draft
+P0057,Ayelet Shaked,policy,,,,llm_draft
+P0058,Ayelet Shaked,policy,,,,llm_draft
+P0059,Ayelet Shaked,campaign,,,,llm_draft_unsure
+P0060,Ayelet Shaked,campaign,0.0,,test2,author
+P0061,Ayelet Shaked,other,,,,llm_draft
+P0062,Ayelet Shaked,policy,1.0,"ט1 איילת שקד פונה לציבור החרדי העובד שרוצה שילדיו ילמדו ליבה, ילכו ללימודים אקדמיים וירכשו מקצוע
+ט2 נפתלי בנט כשר החינוך ואיילת שקד כשרת המשפטים פעלו לאפשר לימודים בהפרדה באקדמיה
+ט3 ימינה מחויבת לפתיחת ממ""ח (ממלכתי חרדי) באזורים שיש בהם דרישה לכך
+ט4 ימינה תילחם על כך, אם צריך, גם מול הרשות המקומית
+ט5 צריך להצביע לימינה (ט""ב) (""זה הבית שלכם"")",test3,llm_draft_checked_by_author
+P0063,Ayelet Shaked,campaign,,,,llm_draft
+P0064,Ayelet Shaked,policy,,,,llm_draft
+P0065,Ayelet Shaked,campaign,1.0,"ט1 כשאנחנו ביחד - לא יעצרו אותנו.
+ט2 חוזרים הביתה.
+ט3 ימינה - שומרים על הבית",accept,author
+P0066,Ayelet Shaked,policy,,,,llm_draft
+P0067,Ayelet Shaked,policy,,,,llm_draft_unsure
+P0068,Ayelet Shaked,attack,,,,llm_draft_unsure
+P0069,Ayelet Shaked,other,,,,llm_draft
+P0070,Ayelet Shaked,campaign,,,,llm_draft_unsure
+P0071,Ayelet Shaked,other,,,,llm_draft_unsure
+P0072,Ayelet Shaked,attack,1.0,ט1 בני גנץ ובוגי יעלון ברחו,train,author
+P0073,Ayelet Shaked,attack,,,,llm_draft
+P0074,Ayelet Shaked,other,,,,llm_draft
+P0075,Ayelet Shaked,attack,1.0,ט1 מפלגות יריבות שפונות למגזר הדתי רק משתמשות בו לצורכי הבחירות ויזרקו אותו מיד לאחריהן,val,author
+P0076,Ayelet Shaked,policy,,,,llm_draft
+P0077,Ayelet Shaked,campaign,,,,llm_draft_unsure
+P0078,Ayelet Shaked,policy,,,,llm_draft
+P0079,Ayelet Shaked,ceremonial,,,,llm_draft_unsure
+P0080,Ayelet Shaked,campaign,,,,llm_draft
+P0081,Ayelet Shaked,policy,1.0,"ט1 האו""ם צירף את ישראל לרשימה שחורה שקיימת רק נגדה - רשימה אנטישמית
+ט2 הפתרון לסכסוך יגיע ממיגור הטרור והפסקת ההסתה הפלסטינית, לא מאפליה נגד ההתיישבות
+ט3 צריך להחיל ריבונות על בקעת הירדן ויהודה ושומרון",accept2,author
+P0082,Ayelet Shaked,other,,,,llm_draft
+P0083,Ayelet Shaked,campaign,,,,llm_draft
+P0084,Ayelet Shaked,campaign,,,,llm_draft
+P0085,Ayelet Shaked,campaign,,,,llm_draft
+P0086,Ayelet Shaked,other,,,,llm_draft_unsure
+P0087,Ayelet Shaked,policy,,,,llm_draft_unsure
+P0088,Ayelet Shaked,campaign,,,,llm_draft
+P0089,Ayelet Shaked,campaign,0.0,[אין טענה בכיתוב],test3,llm_draft_checked_by_author
+P0090,Ayelet Shaked,campaign,0.0,,test,author
+P0091,Ayelet Shaked,policy,,,,llm_draft_unsure
+P0092,Ayelet Shaked,policy,1.0,"ט1 אנשי הציונות הדתית היו היחידים שנרתמו לעזרת מגדלי העגלים במאבק נגד החרם הפלסטיני
+ט2 אורי אריאל וישי גוטוויליג ליוו ועזרו למגדלי העגלים לאורך המשבר
+ט3 בצלאל סמוטריץ' נרתם וסייע למגדלי העגלים למרות שהעניין לא היה תחת סמכותו
+ט4 נפתלי בנט פעל ופועל בנחישות לפתרון משבר מגדלי העגלים
+ט5 לסגר על סחורות חקלאיות משטחי הרשות הפלסטינית אין קשר לתוכנית המאה והוא לטובת חקלאי הרש""פ
+ט6 הרשות הפלסטינית מונעת אך ורק משחיתות שלטונית
+ט7 לא ניתן להגיע לשלום מול הרשות הפלסטינית
+ט8 יש להצר על אובדן הקשר ההיסטורי בין תנועת העבודה לבין הציונות הדתית וההתיישבות ביהודה ושומרון
+ט9 מפוני גוש קטיף גילו חוסן נפשי וגדלות רוח
+ט10 הרב רפי פרץ הפעיל את כל משקלו למניעת אלימות וסרבנות בפינוי גוש קטיף
+ט11 קיים קו מחבר וערכי בין מתיישבי חבל שלום לבין חקלאי ומגדלי הבקר בתוך הקו הירוק
+ט12 המאבק על שימור החקלאות וענף הבקר בישראל נמשך וחשוב שנבחרי הציבור ימשיכו לתמוך בחקלאים",train,author
+P0093,Ayelet Shaked,campaign,,,,llm_draft
+P0094,Ayelet Shaked,policy,,,,llm_draft
+P0095,Ayelet Shaked,campaign,,,,llm_draft
+P0096,Ayelet Shaked,attack,1.0,"ט1 יועז הנדל הוא ""עלה תאנה"" ומש""ק הדת של מפלגת ""רק לא ביבי"".
+ט2 בשבילו חילופי שלטון בכל מחיר הם ערך, אבל לפני ואחרי ""רק לא ביבי"" יש מדינה.
+ט3 שקד, חילונית מתל אביב, כרתה ברית אידאולוגית עם הציונות הדתית.
+ט4 הציונות הדתית לא תקבל שיתוף פעולה עם הרשימה המשותפת ומשא ומתן על ארץ ישראל.
+ט5 הנדל רואה בציבור הדתי-לאומי אידיוטים שימושיים לטובת מרצ והמשותפת.
+ט6 שותפיו ניסו לפגוע בשירות הלאומי, בישיבות ההסדר ובמכינות, ו""אנחנו שמרנו על הבית"".",test,author
+P0097,Ayelet Shaked,policy,,,,llm_draft_unsure
+P0098,Ayelet Shaked,policy,,,,llm_draft
+P0099,Ayelet Shaked,campaign,1.0,"ט1 לא יעצרו את איילת שקד וימינה (""לא יעצרו אותנו"")",test3,llm_draft_checked_by_author
+P0100,Ayelet Shaked,campaign,,,,llm_draft
+P0101,Ayelet Shaked,ceremonial,1.0,"ט1 געגוע לאורי (האדם שהפוסט מזכיר)
+ט2 ""לא נהיה עוד הגשר שכולם דורכים עליו, אלא גשר שכולם מתחברים אליו"" (המסר)",test,author
+P0102,Ayelet Shaked,campaign,,,,llm_draft
+P0103,Ayelet Shaked,campaign,,,,llm_draft
+P0104,Ayelet Shaked,campaign,1.0,"ט1 איחול שבוע טוב (שבוע טב)
+ט2 איילת שקד ומפלגתה סיימו שבת מוצלחת בפתח תקווה ופגשו אלפי אנשים
+ט3 השטח של המפלגה מתעורר
+ט4 כל מחנה הימין חייב לצאת להצביע
+ט5 צריך להצביע טב",train,author
+P0105,Ayelet Shaked,campaign,,,,llm_draft
+P0106,Ayelet Shaked,other,,,,llm_draft
+P0107,Ayelet Shaked,campaign,,,,llm_draft
+P0108,Ayelet Shaked,campaign,1.0,"ט1 עדיף שבצלאל סמוטריץ' יוביל בכנסת הבאה ולא תמר זנדברג
+ט2 בבחירות הקרובות הבחירה היא או ימינה או שמאלה
+ט3 צריך להצביע לימינה",train,author
+P0109,Ayelet Shaked,campaign,,,,llm_draft
+P0110,Ayelet Shaked,campaign,,,,llm_draft
+P0111,Ayelet Shaked,other,,,,llm_draft
+P0112,Ayelet Shaked,campaign,,,,llm_draft
+P0113,Ayelet Shaked,campaign,1.0,"ט1 אפשר לנצח ולהקים ממשלת ימין עם ימינה גדולה ומשמעותית
+ט2 אנשי ימינה עובדים קשה כל השנה עבור העם והמדינה
+ט3 צריך לבוא לעזור לימינה ביום הבחירות
+ט4 אם התומכים יבואו לעזור ביום הבחירות, ימינה תנצח",train,author
+P0114,Ayelet Shaked,campaign,0.0,,test,author
+P0115,Ayelet Shaked,ceremonial,1.0,"ט1 ראש חודש (ברכת חודש טוב)
+ט2 ואהבת לרעך כמוך",test,author
+P0116,Ayelet Shaked,campaign,,,,llm_draft
+P0117,Ayelet Shaked,policy,,,,llm_draft
+P0118,Ayelet Shaked,campaign,1.0,"ט1 זיכרון ילדות: תמונה מפורים ואמה המנוחה (האירוע)
+ט2 שקד, חילונית מתל אביב, מרגישה שותפות עמוקה עם הציונות הדתית
+ט3 אין סיבה לחומה בין הימין החילוני לימין הדתי
+ט4 השמאל מתיידד עם אבו מאזן, ברגותי והיזבק, אבל מציג את חובשי הכיפה כסכנה
+ט5 אנשי ימין חילוניים מעריכים את מה ששקד עשתה במערכת המשפט ואת הנוקשות האידיאולוגית שלה ושל בנט
+ט6 צריך שהימין החילוני יתקרב לציונות הדתית ויצביע טב, ימינה",accept2,author
+P0119,Ayelet Shaked,campaign,,,,llm_draft
+P0120,Ayelet Shaked,policy,,,,llm_draft
+P0121,Ayelet Shaked,campaign,0.0,,val,author
+P0122,Ayelet Shaked,other,,,,llm_draft
+P0123,Ayelet Shaked,campaign,,,,llm_draft_unsure
+P0124,Ayelet Shaked,attack,,,,llm_draft
+P0125,Ayelet Shaked,campaign,,,,llm_draft
+P0126,Ayelet Shaked,campaign,0.0,,train,author
+P0127,Ayelet Shaked,policy,,,,llm_draft_unsure
+P0128,Ayelet Shaked,campaign,,,,llm_draft_unsure
+P0129,Ayelet Shaked,other,,,,llm_draft
+P0130,Ayelet Shaked,campaign,,,,llm_draft
+P0131,Ayelet Shaked,campaign,,,,llm_draft
+P0132,Ayelet Shaked,campaign,,,,llm_draft
+P0133,Ayelet Shaked,campaign,,,,llm_draft
+P0134,Benjamin Netanyahu,attack,,,,llm_draft
+P0135,Benjamin Netanyahu,policy,,,,llm_draft_unsure
+P0136,Benjamin Netanyahu,campaign,,,,llm_draft
+P0137,Benjamin Netanyahu,ceremonial,1.0,ט1 בנימין נתניהו ונעמה יששכר חוזרים הביתה לישראל,train,author
+P0138,Benjamin Netanyahu,policy,,,,llm_draft_unsure
+P0139,Benjamin Netanyahu,attack,,,,llm_draft
+P0140,Benjamin Netanyahu,other,,,,llm_draft_unsure
+P0141,Benjamin Netanyahu,campaign,,,,llm_draft_unsure
+P0142,Benjamin Netanyahu,attack,1.0,"ט1 אבו מאזן מתעלם מעולי אתיופיה ומדינות חבר העמים כחלק משבטי ישראל
+ט2 עולי אתיופיה ומדינות חבר העמים הם יהודים מבטן ומלידה ובשר מבשרו של עם ישראל
+ט3 עולי אתיופיה ומדינות חבר העמים חלמו בגולה במשך דורות על שיבת ציון והגשימו את חלומם",train,author
+P0143,Benjamin Netanyahu,attack,,,,llm_draft
+P0144,Benjamin Netanyahu,other,,,,llm_draft
+P0145,Benjamin Netanyahu,policy,,,,llm_draft
+P0146,Benjamin Netanyahu,attack,,,,llm_draft
+P0147,Benjamin Netanyahu,ceremonial,,,,llm_draft
+P0148,Benjamin Netanyahu,campaign,0.0,,test2,author
+P0149,Benjamin Netanyahu,policy,,,,llm_draft
+P0150,Benjamin Netanyahu,policy,1.0,"ט1 לבנימין נתניהו הייתה פגישה מצוינת עם נשיא אוגנדה יוורי מוסווני
+ט2 בנימין נתניהו ונשיא אוגנדה חיזקו את היחסים בין המדינות
+ט3 בנימין נתניהו ונשיא אוגנדה קידמו התחלת טיסות ישירות בין ישראל לאוגנדה
+ט4 בנימין נתניהו ונשיא אוגנדה קידמו פתיחת שגרירות של אוגנדה בירושלים ושגרירות של ישראל בקמפאלה
+ט5 יש תקווה לפתוח את השגרירויות ולהתחיל בטיסות ישירות בעתיד הקרוב",train,author
+P0151,Benjamin Netanyahu,policy,,,,llm_draft
+P0152,Benjamin Netanyahu,ceremonial,,,,llm_draft
+P0153,Benjamin Netanyahu,campaign,1.0,"ט1 בנימין נתניהו עסק בעשייה חשובה למען המדינה
+ט2 טוב לחזור לארץ
+ט3 ממשיכים בעשייה",train,author
+P0154,Benjamin Netanyahu,campaign,1.0,"ט1 נתניהו ואנשיו ""עושים היסטוריה""
+ט2 המשך יום טוב לאזרחי ישראל",test3,llm_draft_checked_by_author
+P0155,Benjamin Netanyahu,attack,1.0,ט1 לגנץ אין ממשלה בלי הרשימה המשותפת.,test,author
+P0156,Benjamin Netanyahu,attack,,,,llm_draft_unsure
+P0157,Benjamin Netanyahu,other,,,,llm_draft
+P0158,Benjamin Netanyahu,ceremonial,,,,llm_draft
+P0159,Benjamin Netanyahu,campaign,,,,llm_draft
+P0160,Benjamin Netanyahu,other,0.0,,dev,author
+P0161,Benjamin Netanyahu,campaign,,,,llm_draft
+P0162,Benjamin Netanyahu,campaign,,,,llm_draft
+P0163,Benjamin Netanyahu,attack,,,,llm_draft_unsure
+P0164,Benjamin Netanyahu,other,,,,llm_draft_unsure
+P0165,Benjamin Netanyahu,campaign,,,,llm_draft_unsure
+P0166,Benjamin Netanyahu,campaign,1.0,"ט1 ""אם יוצאים – מנצחים""",test2,author
+P0167,Benjamin Netanyahu,campaign,,,,llm_draft
+P0168,Benjamin Netanyahu,attack,1.0,"ט1 אולמרט הוא חברו הקרוב ויועצו של בני גנץ
+ט2 זה לא הזמן להיפגש עם אבו מאזן כדי לפעול נגד ״תוכנית המאה״
+ט3 עת הזאת צריכים להתייצב לצידו של הנשיא טראמפ ולצד האינטרס הלאומי של מדינת ישראל - ולא לצד מי שמסית ומעודד טרור נגד חיילינו.",accept,author
+P0169,Benjamin Netanyahu,policy,1.0,"ט1 נתניהו סייר במחסום המנהרות ומחזק את החיילים, לוחמי מג""ב והשוטרים
+ט2 המחבל נתפס, ונתניהו מאחל לפצועים החלמה מלאה
+ט3 לאבו מאזן: הדקירות, הדריסות, הצליפות וההסתות לא יעזרו
+ט4 ישראל תעשה כל מה שצריך כדי להגן על ביטחונה ולקבוע את גבולותיה, עם אבו מאזן או בלעדיו",accept2,author
+P0170,Benjamin Netanyahu,policy,,,,llm_draft
+P0171,Benjamin Netanyahu,campaign,,,,llm_draft
+P0172,Benjamin Netanyahu,campaign,,,,llm_draft
+P0173,Benjamin Netanyahu,campaign,1.0,"ט1 נתניהו גאה על הזכות שהציבור נותן לו להוביל את המדינה
+ט2 נתניהו מוביל את המדינה להישגים אדירים",test3,llm_draft_checked_by_author
+P0174,Benjamin Netanyahu,campaign,,,,llm_draft
+P0175,Benjamin Netanyahu,attack,1.0,ט1 לגנץ אין ממשלה בלי טיבי,test3,llm_draft_checked_by_author
+P0176,Benjamin Netanyahu,policy,,,,llm_draft
+P0177,Benjamin Netanyahu,ceremonial,,,,llm_draft
+P0178,Benjamin Netanyahu,campaign,1.0,ט1 שבוע טוב,test2,author
+P0179,Benjamin Netanyahu,attack,,,,llm_draft
+P0180,Benjamin Netanyahu,campaign,0.0,[אין טענה בכיתוב],test3,llm_draft_checked_by_author
+P0181,Benjamin Netanyahu,other,,,,llm_draft_unsure
+P0182,Benjamin Netanyahu,policy,,,,llm_draft
+P0183,Benjamin Netanyahu,policy,,,,llm_draft
+P0184,Benjamin Netanyahu,campaign,1.0,"ט1 לבנימין נתניהו ולתומכיו יש משימה לאומית היסטורית
+ט2 צריך לפעול יחד כדי להגשים את המשימה הלאומית",val,author
+P0185,Benjamin Netanyahu,campaign,,,,llm_draft_unsure
+P0186,Benjamin Netanyahu,campaign,1.0,"ט1 רק ליכוד גדול יקים ממשלה
+ט2 רק ליכוד גדול ימנע בחירות רביעיות
+ט3 רק ליכוד גדול ימנע ממשלה של אחמד טיבי עם גנץ
+ט4 צריך להצביע לליכוד (""רק ליכוד גדול"")",test2,author
+P0187,Benjamin Netanyahu,campaign,1.0,"ט1 רק ליכוד גדול יקים ממשלה
+ט2 רק ליכוד גדול ימנע בחירות רביעיות
+ט3 רק ליכוד גדול ימנע ממשלה של אחמד טיבי עם גנץ
+ט4 צריך להצביע לליכוד (""רק ליכוד גדול"")",test2,author
+P0188,Benjamin Netanyahu,campaign,0.0,[אין טענה בכיתוב],test3,llm_draft_checked_by_author
+P0189,Benjamin Netanyahu,attack,,,,llm_draft
+P0190,Benjamin Netanyahu,attack,1.0,"ט1 יצחק אילן, סגן ראש השב""כ לשעבר, סולק מרשימת כחול-לבן על ידי גנץ
+ט2 לדברי יצחק אילן, כשרדף אחרי מחבלים הוא היה בסדר, אבל עכשיו, כשכחול-לבן צריכים את התמיכה של הרשימה המשותפת, הם החליטו להעיף אותו מהרשימה",test2,author
+P0191,Benjamin Netanyahu,campaign,0.0,,test,author
+P0192,Benjamin Netanyahu,attack,,,,llm_draft
+P0193,Benjamin Netanyahu,attack,,,,llm_draft
+P0194,Benjamin Netanyahu,ceremonial,1.0,"ט1 ט״ו בשבט שמח
+ט2 בקעת הירדן היא של מדינת ישראל",val,author
+P0195,Benjamin Netanyahu,campaign,,,,llm_draft
+P0196,Benjamin Netanyahu,campaign,1.0,"ט1 רק ליכוד גדול יקים ממשלה
+ט2 רק ליכוד גדול ימנע בחירות רביעיות
+ט3 רק ליכוד גדול ימנע ממשלה של אחמד טיבי עם גנץ
+ט4 צריך להצביע לליכוד (""רק ליכוד גדול"")",test3,llm_draft_checked_by_author
+P0197,Benjamin Netanyahu,campaign,,,,llm_draft_unsure
+P0198,Benjamin Netanyahu,campaign,0.0,,train,author
+P0199,Benjamin Netanyahu,attack,1.0,"ט1 הממשלה של גנץ תהיה תלויה באחמד טיבי
+ט2 גנץ לא יוכל לשמור על הביטחון כשהממשלה שלו תלויה באחמד טיבי",test2,author
+P0200,Benjamin Netanyahu,attack,1.0,"ט1 ‫גנץ ממשיך להטעות את הציבור כי בלי התמיכה בכנסת של אחמד טיבי, איימן עודה והרשימה המשותפת - גנץ לא יוכל להקים ממשלה. ‬ 
+ט2 ‫מצביעי כחול לבן עוברים לליכוד כי הם יודעים שרק הליכוד בהנהגת נתניהו תקום ממשלת ימין חזקה ובטוחה לישראל.‬",dev,author
+P0201,Benjamin Netanyahu,attack,,,,llm_draft
+P0202,Benjamin Netanyahu,campaign,1.0,"ט1 רק ליכוד גדול יקים ממשלה וימנע בחירות רביעיות
+ט2 רק ליכוד גדול ימנע ממשלה של אחמד טיבי עם בני גנץ",train,author
+P0203,Benjamin Netanyahu,campaign,1.0,"ט1 רק ליכוד גדול יקים ממשלה
+ט2 רק ליכוד גדול ימנע בחירות רביעיות
+ט3 רק ליכוד גדול ימנע ממשלה של אחמד טיבי עם גנץ
+ט4 צריך להצביע לליכוד (""רק ליכוד גדול"")",test2,author
+P0204,Benjamin Netanyahu,campaign,0.0,[אין טענה בכיתוב],test3,llm_draft_checked_by_author
+P0205,Benjamin Netanyahu,policy,,,,llm_draft_unsure
+P0206,Benjamin Netanyahu,attack,1.0,ט1 גנץ צריך להתנתק מאולמרט,test,author
+P0207,Benjamin Netanyahu,campaign,1.0,"ט1 הבחירה היא בין ""כלכלה הסתדרותית"" של בני גנץ לבין כלכלה חופשית של הליכוד
+ט2 צריך להצביע לליכוד (""רק מחל!"")",test3,llm_draft_checked_by_author
+P0208,Benjamin Netanyahu,attack,,,,llm_draft
+P0209,Benjamin Netanyahu,attack,,,,llm_draft
+P0210,Benjamin Netanyahu,ceremonial,,,,llm_draft
+P0211,Benjamin Netanyahu,policy,,,,llm_draft_unsure
+P0212,Benjamin Netanyahu,other,,,,llm_draft_unsure
+P0213,Benjamin Netanyahu,campaign,1.0,"ט1 רק ליכוד גדול יקים ממשלה וימנע בחירות רביעיות 
+ט2 ליכוד גדול ימנע ממשלה של אחמד טיבי עם גנץ",test,author
+P0214,Benjamin Netanyahu,campaign,,,,llm_draft
+P0215,Benjamin Netanyahu,campaign,,,,llm_draft
+P0216,Benjamin Netanyahu,campaign,,,,llm_draft
+P0217,Benjamin Netanyahu,other,,,,llm_draft
+P0218,Benjamin Netanyahu,campaign,,,,llm_draft
+P0219,Benjamin Netanyahu,campaign,,,,llm_draft
+P0220,Benjamin Netanyahu,campaign,1.0,ט1 נתניהו שומר על הביטחון של הציבור,test,author
+P0221,Benjamin Netanyahu,campaign,1.0,"ט1 הפעם לירן בא להצביע ולהכריע
+ט2 צריך לבוא להצביע ולהכריע",val,author
+P0222,Benjamin Netanyahu,ceremonial,,,,llm_draft_unsure
+P0223,Benjamin Netanyahu,policy,,,,llm_draft
+P0224,Benjamin Netanyahu,policy,1.0,"ט1 ניר ברקת יהיה שר האוצר בממשלת הליכוד בראשות נתניהו
+ט2 יהיו 6 רפורמות ענק שיוצגו לציבור בכלכלה ובבריאות
+ט3 רפורמה ראשונה: הוזלה דרמטית במחירי הדירות. 
+ט4 רפורמה שנייה: הוזלה דרמטית במחירי המזון.
+ט5 רפורמה שלישית: השקעות ענק בשירותי הבריאות. 
+ט6 רפורמה רביעית: השקעות ענק בגליל, בנגב וביהודה ושומרון. 
+ט7 רפורמה חמישית: תמיכה בעסקים קטנים.
+ט8 רפורמה שישית: השקעה בישראל כמעצמה טכנולוגית. 
+ט9 הבחירה היא בין כלכלה חופשית של נתניהו וברקת, או כלכלת הסתדרות של גנץ וניסנקורן..
+ט10 צריך להצביע ליכוד ומחל (כלכלה חופשית)",accept,author
+P0225,Benjamin Netanyahu,campaign,,,,llm_draft
+P0226,Benjamin Netanyahu,campaign,,,,llm_draft
+P0227,Benjamin Netanyahu,policy,,,,llm_draft_unsure
+P0228,Benjamin Netanyahu,policy,,,,llm_draft_unsure
+P0229,Benjamin Netanyahu,ceremonial,1.0,ט1 בנימין נתניהו עורך קניות אחרונות לקראת שבת,val,author
+P0230,Benjamin Netanyahu,attack,,,,llm_draft
+P0231,Benjamin Netanyahu,ceremonial,,,,llm_draft
+P0232,Benjamin Netanyahu,campaign,,,,llm_draft
+P0233,Benjamin Netanyahu,attack,,,,llm_draft
+P0234,Benjamin Netanyahu,campaign,,,,llm_draft
+P0235,Benjamin Netanyahu,attack,1.0,"ט1 יש שיתוף פעולה מלא בין הרשימה המשותפת לכחול-לבן
+ט2 לבני גנץ אין ממשלה בלי הרשימה המשותפת",train,author
+P0236,Benjamin Netanyahu,campaign,,,,llm_draft
+P0237,Benjamin Netanyahu,campaign,1.0,"ט1 בבחירות הקודמות כמעט קמה ממשלה שתלויה ברשימה המשותפת (""זה כמעט קרה"")
+ט2 גנץ ניהל משא ומתן עם הרשימה המשותפת כדי להקים ממשלה
+ט3 גנץ יעשה זאת שוב, כי אין לו שום אפשרות להקים ממשלה בלי הרשימה המשותפת
+ט4 גנץ הודה בשבוע שעבר בביקור בסורוקה שאין לו בעיה להסתמך על תמיכת הרשימה המשותפת כדי להקים ממשלה
+ט5 איימן עודה הודה אתמול שבלי המשותפת אין לגנץ ממשלה
+ט6 איילה חסון חשפה בערוץ 13 שכחול לבן והרשימה המשותפת מתואמים לחלוטין מאחורי הקלעים
+ט7 מעולם לא היו קרובים כל כך לממשלה שתלויה ברשימה המשותפת, וזה מה שיקרה אם מצביעי הליכוד לא יצאו להצביע
+ט8 ממשלה שתלויה ברשימה המשותפת היא סכנה אמיתית לביטחון מדינת ישראל
+ט9 גנץ לא יוכל לממש את ההפתעות המבצעיות שמכינים לחמאס בעזה, לבלום את ההתבססות האיראנית בסוריה ולאשר מבצעים סודיים הרחק מהגבולות, אם הממשלה שלו תלויה באחמד טיבי, באיימן עודה ובהיבא יזבק
+ט10 היבא יזבק היא ""תומכת המחבלים""
+ט11 אסור לתת לזה לקרות, וזה תלוי רק במצביעי הליכוד
+ט12 ""השטח הליכודי בוער"": אנשים מבינים את הסכנה ומתעוררים, אבל זה לא מספיק
+ט13 אם הליכודניקים יצאו להצביע, הליכוד ימנע את הסכנה ויקים ממשלת ימין חזקה שתשמור על ישראל
+ט14 רק ממשלת ימין בהנהגת הליכוד תביא ריבונות על יהודה ושומרון ותבצר את ביטחון ישראל
+ט15 רק הליכוד ישמור על כלכלה חופשית וימשיך את התנופה המדינית
+ט16 צריך להביא את כל מצביעי הליכוד אל הקלפי כדי להבטיח את ביטחון ישראל ואת העתיד",test3,llm_draft_checked_by_author
+P0238,Benjamin Netanyahu,campaign,,,,llm_draft
+P0239,Benjamin Netanyahu,campaign,,,,llm_draft
+P0240,Benjamin Netanyahu,campaign,,,,llm_draft_unsure
+P0241,Benjamin Netanyahu,campaign,1.0,"ט1 רק ליכוד גדול יקים ממשלה וימנע בחירות רביעיות
+ט2 רק ליכוד גדול ימנע ממשלה של אחמד טיבי עם גנץ",dev,author
+P0242,Benjamin Netanyahu,attack,1.0,"ט1 ההתחייבות של כל מפלגות הימין לממשלה בראשות נתניהו היא ""המסמר האחרון בבלוף של גנץ""
+ט2 לגנץ אין שום אפשרות להקים ממשלה בלי התמיכה או ההימנעות בכנסת של אחמד טיבי והרשימה המשותפת
+ט3 ממשלה שתלויה ברשימה המשותפת תהיה סכנה לביטחון ישראל
+ט4 רק ליכוד גדול יקים ממשלת ימין חזקה, ישמור על ישראל ויבטיח שלא תקום ממשלת שמאל בתמיכת אחמד טיבי
+ט5 צריך להצביע לליכוד (""רק ליכוד גדול"")",test3,llm_draft_checked_by_author
+P0243,Benjamin Netanyahu,campaign,,,,llm_draft
+P0244,Benjamin Netanyahu,campaign,1.0,"ט1 ממשלה שתלויה ברשימה המשותפת תהיה סכנה לביטחון ישראל
+ט2 צריך להצביע לליכוד
+ט3 רק ליכוד גדול יקים ממשלת ימין חזקה וישמור על ישראל
+ט4 רק ליכוד גדול יבטיח שלא תקום ממשלת שמאל של בני גנץ בתמיכת אחמד טיבי",train,author
+P0245,Benjamin Netanyahu,attack,1.0,"ט1 השותפים הטבעיים של גנץ כבר מבהירים שהממשלה שלו תהיה תלויה ברשימה המשותפת
+ט2 לגנץ אין שום אפשרות להקים ממשלה בלי התמיכה או ההימנעות בכנסת של אחמד טיבי והרשימה המשותפת
+ט3 ממשלה שתלויה ברשימה המשותפת תהיה סכנה לביטחון ישראל
+ט4 רק ליכוד גדול יקים ממשלת ימין חזקה, ישמור על ישראל ויבטיח שלא תקום ממשלת שמאל בתמיכת אחמד טיבי
+ט5 צריך להצביע לליכוד (""רק ליכוד גדול"")",test,author
+P0246,Benjamin Netanyahu,other,1.0,"ט1 יאללה בית""ר!",test2,author
+P0247,Benjamin Netanyahu,campaign,1.0,"ט1 רק ליכוד גדול יקים ממשלה
+ט2 רק ליכוד גדול ימנע בחירות רביעיות
+ט3 רק ליכוד גדול ימנע ממשלה של אחמד טיבי עם גנץ
+ט4 צריך להצביע לליכוד (""רק ליכוד גדול"")",test3,llm_draft_checked_by_author
+P0248,Benjamin Netanyahu,campaign,,,,llm_draft
+P0249,Benjamin Netanyahu,campaign,,,,llm_draft
+P0250,Benjamin Netanyahu,policy,,,,llm_draft_unsure
+P0251,Benjamin Netanyahu,campaign,,,,llm_draft
+P0252,Benjamin Netanyahu,campaign,1.0,"ט1 המולדת כבר לא ""יחפה""
+ט2 נתניהו והליכוד הפכו את ישראל למעצמה
+ט3 מצביעי הליכוד צריכים להגיע לקלפי עם עוד שני מצביעי ליכוד
+ט4 הליכוד ינצח בענק",train,author
+P0253,Benjamin Netanyahu,campaign,,,,llm_draft
+P0254,Benjamin Netanyahu,campaign,,,,llm_draft
+P0255,Benjamin Netanyahu,attack,,,,llm_draft
+P0256,Benjamin Netanyahu,campaign,1.0,"ט1  רק ליכוד גדול יקים ממשלה וימנע בחירות רביעיות 
+ט2 רק ליכוד גדול ימנע ממשלה של אחמד טיבי עם גנץ",test,author
+P0257,Benjamin Netanyahu,campaign,,,,llm_draft
+P0258,Benjamin Netanyahu,campaign,,,,llm_draft
+P0259,Benjamin Netanyahu,campaign,1.0,"ט1 רק ליכוד גדול יקים ממשלה וימנע בחירות רביעיות
+ט2 רק ליכוד גדול ימנע ממשלה של אחמד טיבי עם גנץ",dev,author
+P0260,Benjamin Netanyahu,campaign,,,,llm_draft_unsure
+P0261,Benjamin Netanyahu,campaign,,,,llm_draft
+P0262,Benjamin Netanyahu,campaign,,,,llm_draft
+P0263,Benjamin Netanyahu,campaign,1.0,"ט1 כל מצביע ליכוד צריך להביא איתו לקלפי שני מצביעי ליכוד שנשארו בבית בבחירות הקודמות
+ט2 אם מצביעי הליכוד יביאו מצביעים נוספים, הליכוד ינצח ותוקם ממשלת ימין",train,author
+P0264,Benjamin Netanyahu,attack,,,,llm_draft
+P0265,Benjamin Netanyahu,attack,1.0,"ט1 הרשימה המשותפת לא עשתה כלום למען הציבור הערבי
+ט2 נתניהו והליכוד פועלים למען הציבור הערבי",train,author
+P0266,Benjamin Netanyahu,campaign,1.0,"ט1 מדינת ישראל היא שליחות חייו של נתניהו
+ט2 נתניהו צריך את הבוחרים כדי להמשיך לעבוד למענה",accept,author
+P0267,Benjamin Netanyahu,attack,,,,llm_draft_unsure
+P0268,Benjamin Netanyahu,attack,,,,llm_draft
+P0269,Benjamin Netanyahu,other,,,,llm_draft_unsure
+P0270,Benjamin Netanyahu,campaign,,,,llm_draft
+P0271,Benjamin Netanyahu,campaign,,,,llm_draft
+P0272,Benjamin Netanyahu,campaign,,,,llm_draft
+P0273,Benjamin Netanyahu,attack,,,,llm_draft_unsure
+P0274,Benjamin Netanyahu,policy,,,,llm_draft
+P0275,Benjamin Netanyahu,attack,,,,llm_draft_unsure
+P0276,Benjamin Netanyahu,policy,1.0,"ט1 נתניהו וברקת יורידו את מחירי המזון באמצעות ביטול המכסים על יבוא מזון
+ט2 ביטול המכסים לא יפגע בחקלאים ובייצרנים המקומיים
+ט3 ניר ברקת הוא שר האוצר המיועד",test,author
+P0277,Benjamin Netanyahu,attack,,,,llm_draft
+P0278,Benjamin Netanyahu,campaign,,,,llm_draft
+P0279,Benjamin Netanyahu,campaign,1.0,"ט1 רק ליכוד גדול יקים ממשלה וימנע בחירות רביעיות
+ט2 רק ליכוד גדול ימנע ממשלה של אחמד טיבי עם גנץ",accept,author
+P0280,Benjamin Netanyahu,campaign,,,,llm_draft
+P0281,Benjamin Netanyahu,campaign,,,,llm_draft
+P0282,Benjamin Netanyahu,attack,,,,llm_draft
+P0283,Benjamin Netanyahu,campaign,,,,llm_draft
+P0284,Benjamin Netanyahu,attack,,,,llm_draft
+P0285,Benjamin Netanyahu,attack,1.0,"ט1 כחול לבן ""לא טוהר מידות ולא נעליים""",test2,author
+P0286,Benjamin Netanyahu,attack,,,,llm_draft
+P0287,Benjamin Netanyahu,campaign,,,,llm_draft
+P0288,Benjamin Netanyahu,attack,1.0,"ט1 כחול-לבן מתעתדת להקים ממשלת מיעוט בהשתתפות ישראל ביתנו והעבודה-מרצ
+ט2 ממשלת מיעוט של כחול-לבן תעבור בכנסת רק הודות להימנעות של אחמד טיבי והרשימה המשותפת (""שגרירי אבו-מאזן בכנסת"")",train,author
+P0289,Benjamin Netanyahu,campaign,,,,llm_draft
+P0290,Benjamin Netanyahu,campaign,,,,llm_draft
+P0291,Benjamin Netanyahu,other,,,,llm_draft_unsure
+P0292,Benjamin Netanyahu,other,,,,llm_draft_unsure
+P0293,Benjamin Netanyahu,policy,1.0,"ט1 בנימין נתניהו החליט על קידום מחיקת רישום פלילי לעשרות אלפי ישראלים על שימוש אישי והחזקה בקנאביס
+ט2 רישום פלילי על שימוש והחזקת קנאביס גורם סבל מיותר לרבים ועומס בבתי המשפט
+ט3 השר אמיר אוחנה החל בעבודה ויעמוד בראש ועדה שתבחן את ייבוא המודל הקנדי להסדרת שוק קנאביס חוקי בישראל",train,author
+P0294,Benjamin Netanyahu,attack,1.0,"ט1 הניסיון היחיד של גנץ אחרי הצבא, 'המימד החמישי', נגמר בפשיטת רגל ובחקירת משטרה
+ט2 החקירה תסתיים בכתב אישום חמור מאוד
+ט3 גנץ לא יכול לנהל כלום, בטח לא את המדינה",accept2,author
+P0295,Benjamin Netanyahu,policy,1.0,"ט1 מערת המכפלה היא נחלת אבותיו של עם ישראל
+ט2 מערת המכפלה שייכת לעם ישראל / מדינת ישראל לעד",train,author
+P0296,Benjamin Netanyahu,campaign,0.0,,test2,author
+P0297,Benjamin Netanyahu,campaign,,,,llm_draft
+P0298,Benjamin Netanyahu,campaign,1.0,ט1 בנימין נתניהו פועל בכל דרך כדי להוציא את מצביעי הליכוד מהבית להצביע,train,author
+P0299,Benjamin Netanyahu,policy,,,,llm_draft
+P0300,Benjamin Netanyahu,policy,,,,llm_draft
+P0301,Benjamin Netanyahu,campaign,,,,llm_draft
+P0302,Benjamin Netanyahu,policy,1.0,"ט1 אתמול בוצעו תקיפות בכמה זירות: בסוריה ובעזה
+ט2 ממשיכים להכות עכשיו עם מטוסים, טנקים ומסוקים
+ט3 ימשיכו להכות עד שיושב השקט
+ט4 מסר של נתניהו לראשי ארגוני הטרור: אם לא יושב השקט, הם הבאים בתור",test2,author
+P0303,Benjamin Netanyahu,campaign,1.0,"ט1 הפעם מצביעי הליכוד יוצאים להצביע
+ט2 הפעם הליכוד מנצח",train,author
+P0304,Benjamin Netanyahu,attack,,,,llm_draft
+P0305,Benjamin Netanyahu,campaign,1.0,"ט1 מי שמתכוון להצביע לעוצמה יהודית לא צריך לבזבז את הקול
+ט2 הליכוד וגוש הימין קרובים מאוד לניצחון ול-61 מנדטים
+ט3 אם שוב ""יזרקו"" 2 מנדטים לאיבוד, זאת תהיה ""בכייה לדורות""
+ט4 נתניהו מבין את התסכול מכך שבן גביר לא ב""ימינה""
+ט5 הצבעה לעוצמה יהודית תביא לממשלת שמאל שתלויה ברשימה המשותפת",test3,llm_draft_checked_by_author
+P0306,Benjamin Netanyahu,policy,1.0,"ט1 נתניהו בלם במשך 20 שנה לחצים לנסיגות
+ט2 נתניהו מביא עכשיו ריבונות על ""נחלת אבותינו"" ביהודה ושומרון
+ט3 צריך להצביע לליכוד בשבוע הבא
+ט4 אסור להחמיץ את ההזדמנות",test3,llm_draft_checked_by_author
+P0307,Benjamin Netanyahu,attack,1.0,ט1 יש משהו לא בסדר עם גנץ,accept2,author
+P0308,Benjamin Netanyahu,attack,,,,llm_draft
+P0309,Benjamin Netanyahu,campaign,1.0,ט1 בנימין נתניהו מודאג מאוד,train,author
+P0310,Benjamin Netanyahu,campaign,,,,llm_draft
+P0311,Benjamin Netanyahu,campaign,,,,llm_draft
+P0312,Benjamin Netanyahu,attack,,,,llm_draft
+P0313,Benjamin Netanyahu,campaign,,,,llm_draft
+P0314,Benjamin Netanyahu,campaign,,,,llm_draft
+P0315,Benjamin Netanyahu,policy,1.0,"ט1 בנימין נתניהו וממשלת ישראל העלו ארצה עולים מבני העדה האתיופית
+ט2 ברוכים הבאים הביתה לישראל לעולים החדשים מאתיופיה
+ט3 בנימין נתניהו ימשיך לפעול להעלאת כל בני העדה האתיופית לישראל",val,author
+P0316,Benjamin Netanyahu,campaign,1.0,ט1 על ערביי ישראל להתעורר,train,author
+P0317,Benjamin Netanyahu,campaign,,,,llm_draft
+P0318,Benjamin Netanyahu,attack,,,,llm_draft
+P0319,Benjamin Netanyahu,campaign,0.0,,dev,author
+P0320,Benjamin Netanyahu,campaign,,,,llm_draft
+P0321,Benjamin Netanyahu,campaign,1.0,"ט1 רק ליכוד גדול יקים ממשלה
+ט2 רק ליכוד גדול ימנע בחירות רביעיות
+ט3 רק ליכוד גדול ימנע ממשלה של אחמד טיבי עם גנץ
+ט4 צריך להצביע לליכוד (""רק ליכוד גדול"")",test3,llm_draft_checked_by_author
+P0322,Benjamin Netanyahu,campaign,,,,llm_draft
+P0323,Benjamin Netanyahu,attack,,,,llm_draft
+P0324,Benjamin Netanyahu,attack,,,,llm_draft
+P0325,Benjamin Netanyahu,attack,,,,llm_draft
+P0326,Benjamin Netanyahu,attack,,,,llm_draft
+P0327,Benjamin Netanyahu,policy,,,,llm_draft_unsure
+P0328,Benjamin Netanyahu,campaign,,,,llm_draft
+P0329,Benjamin Netanyahu,attack,,,,llm_draft
+P0330,Benjamin Netanyahu,policy,1.0,"ט1 מי שחזר ממדינה כלשהי בעולם ויש לו את תסמיני נגיף הקורונה - מד""א ישלחו פרמדיקים עד הבית שיבצעו שם את הבדיקה
+ט2 מדינת ישראל היא הראשונה בעולם שעושה זאת
+ט3 מקבלי ההחלטות שומרים על הבריאות של האזרחים 
+ט4 נדרש שיתוף הפעולה של האזרחים",dev,author
+P0331,Benjamin Netanyahu,campaign,1.0,"ט1 הליכוד נמצא 2 מנדטים מהניצחון
+ט2 צריך לתמוך בליכוד כדי לנצח",test,author
+P0332,Benjamin Netanyahu,attack,,,,llm_draft
+P0333,Benjamin Netanyahu,attack,,,,llm_draft
+P0334,Benjamin Netanyahu,campaign,,,,llm_draft
+P0335,Benjamin Netanyahu,campaign,1.0,"ט1 ממשלה של גנץ וטיבי היא מסוכנת
+ט2 צריך להצביע ליכוד ביום שני",test,author
+P0336,Benjamin Netanyahu,campaign,,,,llm_draft
+P0337,Benjamin Netanyahu,attack,,,,llm_draft
+P0338,Benjamin Netanyahu,campaign,,,,llm_draft
+P0339,Benjamin Netanyahu,campaign,,,,llm_draft_unsure
+P0340,Benjamin Netanyahu,campaign,1.0,"ט1 עוד 2 מנדטים לליכוד ובשבת הבאה תהיה ממשלה ימנית חזקה
+ט2 צריך לתת לליכוד עוד 2 מנדטים
+ט3 שבת שלום",test2,author
+P0341,Benjamin Netanyahu,other,0.0,[אין טענה בכיתוב],test3,llm_draft_checked_by_author
+P0342,Benjamin Netanyahu,campaign,,,,llm_draft_unsure
+P0343,Benjamin Netanyahu,policy,1.0,"ט1 שני מנדטים מפרידים בין ממשלת שמאל של גנץ, מרצ וליברמן התלויה באחמד טיבי לבין ממשלה לאומית חזקה בראשות נתניהו
+ט2 ממשלת שמאל של גנץ, מרצ וליברמן התלויה באחמד טיבי היא מסוכנת
+ט3 ממשלה לאומית חזקה בראשות נתניהו תביא ריבונות בחבלי מולדת
+ט4 ממשלה לאומית חזקה בראשות נתניהו תביא רפורמות ענק להפחתת יוקר המחיה
+ט5 בני גנץ לא מסוגל להיות ראש ממשלה
+ט6 המקורבים ביותר לבני גנץ מצהירים שהוא סכנה לישראל
+ט7 צריך לצאת ולהצביע לבנימין נתניהו כדי להבטיח את עתיד ישראל",train,author
+P0344,Benjamin Netanyahu,campaign,1.0,"ט1 צריך לצאת להצביע (""יוצאים, מצביעים, מנצחים"")",test3,llm_draft_checked_by_author
+P0345,Benjamin Netanyahu,attack,1.0,"ט1 יאיר לפיד דיבר על מצביעי הליכוד בצורה פסולה (""ככה מדברים על מצביעי הליכוד?"")
+ט2 יאיר לפיד צריך להתבייש",test3,llm_draft_checked_by_author
+P0346,Benjamin Netanyahu,other,,,,llm_draft_unsure
+P0347,Benjamin Netanyahu,attack,,,,llm_draft
+P0348,Benjamin Netanyahu,campaign,,,,llm_draft
+P0349,Benjamin Netanyahu,campaign,,,,llm_draft
+P0350,Benjamin Netanyahu,campaign,,,,llm_draft
+P0351,Benjamin Netanyahu,attack,,,,llm_draft
+P0352,Benjamin Netanyahu,attack,,,,llm_draft
+P0353,Benjamin Netanyahu,campaign,,,,llm_draft
+P0354,Benjamin Netanyahu,ceremonial,,,,llm_draft_unsure
+P0355,Benjamin Netanyahu,attack,,,,llm_draft_unsure
+P0356,Benjamin Netanyahu,campaign,,,,llm_draft
+P0357,Benjamin Netanyahu,attack,,,,llm_draft
+P0358,Benjamin Netanyahu,campaign,,,,llm_draft
+P0359,Benjamin Netanyahu,campaign,,,,llm_draft
+P0360,Benjamin Netanyahu,campaign,1.0,ט1 עוד מנדט לליכוד והליכוד מנצח,train,author
+P0361,Benny Gantz,attack,1.0,ט1 ראש ממשלה ששקוע עד צוואר במשפט פלילי לא יכול לנהל מדינה,train,author
+P0362,Benny Gantz,ceremonial,1.0,"ט1 היום ליוו בדרכו האחרונה את קצ'ה (שמעון כהנר), צנחן מיתולוגי, לוחם דגול וחבר של בני גנץ
+ט2 סיפורי גבורתו של קצ'ה ביחידה 101 ובמלחמות ישראל מעידים על גדולתו כלוחם ומפקד
+ט3 קצ'ה היה מורה דרך וחבר לבני גנץ
+ט4 קצ'ה היה איש ישר שלא התנשא ותמיד דיבר ישיר, קצר ולעניין
+ט5 דמותו המיתולוגית של קצ'ה ועשייתו הצבאית והאזרחית בפיתוח עמק הירדן ובחיזוק החברה הישראלית תיזכר לעד
+ט6 יהי זכרו של קצ'ה ברוך",val,author
+P0363,Benny Gantz,attack,,,,llm_draft_unsure
+P0364,Benny Gantz,policy,,,,llm_draft
+P0365,Benny Gantz,policy,1.0,"ט1 ראש ממשלה שמתנהל נגדו משפט יקדיש את רוב שעותיו ומחשבותיו למאבק על חפותו
+ט2 השבוע הוגש לבית המשפט כתב אישום נגד בנימין נתניהו
+ט3 הגשת כתב האישום היא יום עצוב למדינת ישראל, אבל גם הוכחה שכולם שווים בפני החוק
+ט4 ראש ממשלה שטרוד במשפטו לא יהיה זמין ומרוכז לשיחה ביטחונית דחופה, ואזרחי ישראל לא צריכים ""ראש ממשלה בשליש משרה""
+ט5 אדם שמתנהל נגדו משפט באשמת שוחד, מרמה והפרת אמונים לא יכול לנהל מדינה ולדאוג לביטחון, לבריאות ולחינוך של ילדינו
+ט6 בני גנץ נפגש השבוע עם הנשיא טראמפ, ""ידיד אמת"" של מדינת ישראל והעם היהודי, ומודה לו על הפגישה
+ט7 תוכנית השלום תהווה בסיס לכל הסדר עתידי
+ט8 בני גנץ יקדם את התוכנית מיד אחרי הבחירות בתיאום מלא עם הממשל האמריקאי, ירדן, מצרים, מדינות האזור והפלסטינים
+ט9 בתוכנית יש סידורי ביטחון משמעותיים: שימור היכולת המבצעית של צה""ל בכל השטח, המרחב האווירי והימי והגבולות בידיים ישראליות, ופירוק החמאס והארגונים ברצועת עזה מנשקם
+ט10 בני גנץ מאחל החלמה מהירה לתינוקת שנפצעה הלילה מירי הטילים לדרום
+ט11 בני גנץ לא ישלים עם מצב שבו ארגוני הטרור מכתיבים את שגרת חייהם של תושבי הדרום
+ט12 בני גנץ מתחייב להחזיר את ההרתעה, ואם לא בדרך של הסדרה – בכוח, ""הרבה כוח""
+ט13 ""אנחנו חייבים להתקדם""
+ט14 שבת שלום",test2,author
+P0366,Benny Gantz,attack,,,,llm_draft_unsure
+P0367,Benny Gantz,policy,,,,llm_draft
+P0368,Benny Gantz,campaign,1.0,"ט1 ""חייבים להתקדם""",test3,llm_draft_checked_by_author
+P0369,Benny Gantz,attack,1.0,"ט1 באפריל נתניהו הולך למשפט
+ט2 שלוש פעמים בשבוע נתניהו יישב על ספסל הנאשמים, מנותק מטלפון, מעוזרים ומכל קשב למה שקורה במדינה
+ט3 נתניהו יהיה שקוע כולו במאבק על חירותו, בעדויות ובראיות, ולא בילדים של האזרחים
+ט4 אין אזרח ישראלי שלא מוטרד מזה, לא משנה מה עמדותיו הפוליטיות
+ט5 אולי בגלל זה נתניהו מטייל בעולם, בכל יום בטרמינל אחר ובמלון אחר, ומנסה לגייס ""ספינים נואשים""
+ט6 נתניהו יודע שברגע שיתחיל המשפט הוא לא יוכל לנהל את המדינה
+ט7 השנה האחרונה, שבה קמה מפלגת שלטון חדשה, הוכיחה שהציבור הישראלי רוצה שינוי ורוצה להתקדם
+ט8 בני גנץ יעבור עיר עיר, סניף סניף, בית בית, באוטובוסים, ברכבות, במכוניות ואם צריך גם במסוקים, כדי להביא לציבור את השינוי שהוא ראוי לו
+ט9 זו השליחות האישית של בני גנץ והשליחות הלאומית של כולנו
+ט10 ""אנחנו חייבים להתקדם""",test3,llm_draft_checked_by_author
+P0370,Benny Gantz,attack,1.0,"ט1 מי שמתנהל מולו משפט, לא יכול לנהל מדינה",test,author
+P0371,Benny Gantz,ceremonial,1.0,"ט1 זיכרון אסון המסוקים, שבו נהרגו 73 חיילים (האירוע)
+ט2 גנץ, אז מח""ט צנחנים, הגיע לזירה וזוכר את ההתפכחות הכואבת
+ט3 הנופלים מכל קצוות הארץ התאחדו סביב הגנה על המדינה; ה'יחד' שלהם הוא דרך וצוואה
+ט4 יהי זכרם ברוך",accept2,author
+P0372,Benny Gantz,policy,,,,llm_draft
+P0373,Benny Gantz,policy,1.0,"ט1 ישראל חייבת להתקדם (""זה בנפשנו"")
+ט2 במערכת הבריאות אין חדרי מיון בפריפריה, אין תורים לרופאים מומחים, המתמחים עובדים יממה רצופה בלי לנוח והאחיות קורסות
+ט3 כשבני גנץ יהיה ראש הממשלה כל אחד יוכל לקבוע תור, בלי שר""פ, בלי פרוטקציה ובלי להתחנן לאף אחד
+ט4 בני גנץ יוסיף בכל שנה 500 תקנים של רופאים
+ט5 בני גנץ יקים שני בתי חולים בצפון ובדרום וירחיב בתי חולים קיימים
+ט6 בני גנץ יוסיף 2,500 מיטות אשפוז בתוך ארבע שנים
+ט7 בני גנץ יוסיף 1,500 אחיות ואחים ברחבי הארץ
+ט8 בני גנץ ישקיע 12.5 מיליארד ש""ח נוספים בתקציב הבריאות בתוך חמש שנים כדי להציל את המערכת מקריסה
+ט9 כל זה לא יבוא בקלות ולא ביום אחד",test2,author
+P0374,Benny Gantz,other,,,,llm_draft
+P0375,Benny Gantz,campaign,,,,llm_draft
+P0376,Benny Gantz,policy,,,,llm_draft
+P0377,Benny Gantz,attack,,,,llm_draft
+P0378,Benny Gantz,policy,1.0,"ט1 על הממשלה לעשות הכל כדי לסייע לקהילת ההיי-טק בישראל
+ט2 בני גנץ וח""כ יזהר שי ביקרו ב-3 סטארטאפים שונים ונפגשו עם המייסדים והעובדים
+ט3 מערכת החינוך בישראל חייבת להשתנות ולהתאים את עצמה לעולם ההייטק העדכני
+ט4 דרושה התערבות משמעותית של המדינה כדי למנוע את בריחת המוחות מישראל לחו""ל
+ט5 בני גנץ מתכוון להגדיל באופן ניכר את תקציב המחקר והפיתוח
+ט6 בני גנץ מתכוון לשלב את האקדמיה והתעשייה בצורה יעילה
+ט7 בני גנץ מתכוון לדאוג שיותר מגזרים בחברה הישראלית מכל קצוות המדינה יגיעו להיי-טק באמצעות תמריצים
+ט8 קטר ההיי-טק חייב להתקדם לתחנה הבאה",val,author
+P0379,Benny Gantz,policy,,,,llm_draft
+P0380,Benny Gantz,attack,,,,llm_draft
+P0381,Benny Gantz,ceremonial,1.0,"ט1 בני גנץ, יחד עם כל עם ישראל, מתפלל לרפואת חיילי גולני שנפצעו הלילה בפיגוע הדריסה בירושלים
+ט2 בני גנץ סומך על כוחות הביטחון שיתפסו את ""המחבל השפל"" ויסגרו איתו חשבון
+ט3 אסור לתת לטרור להרים את ראשו, לא בעזה ולא באיו""ש",test3,llm_draft_checked_by_author
+P0382,Benny Gantz,campaign,,,,llm_draft
+P0383,Benny Gantz,attack,,,,llm_draft_unsure
+P0384,Benny Gantz,ceremonial,1.0,"ט1 חיילי גולני שנפצעו בפיגוע בירושלים נשבעים אמונים
+ט2 מול כל אויב ובכל מקום - ישראל תנצח",train,author
+P0385,Benny Gantz,ceremonial,,,,llm_draft_unsure
+P0386,Benny Gantz,policy,,,,llm_draft_unsure
+P0387,Benny Gantz,campaign,,,,llm_draft_unsure
+P0388,Benny Gantz,attack,,,,llm_draft_unsure
+P0389,Benny Gantz,attack,,,,llm_draft
+P0390,Benny Gantz,policy,,,,llm_draft
+P0391,Benny Gantz,campaign,,,,llm_draft
+P0392,Benny Gantz,attack,,,,llm_draft
+P0393,Benny Gantz,other,,,,llm_draft_unsure
+P0394,Benny Gantz,attack,,,,llm_draft
+P0395,Benny Gantz,policy,1.0,"ט1 ישיבת הסיעה של כחול לבן התקיימה בעוטף עזה כדי להזכיר את סבל התושבים
+ט2 נתניהו משוטט בעולם ועסוק בספינים ולא בחיי האזרחים
+ט3 תושבי עוטף עזה ממשיכים לסבול
+ט4 גנץ מתחייב לשנות את המציאות מול עזה, בהסדרה והשבת הבנים או בהכרעה צבאית",test,author
+P0396,Benny Gantz,attack,,,,llm_draft
+P0397,Benny Gantz,campaign,,,,llm_draft
+P0398,Benny Gantz,campaign,1.0,"ט1 בני גנץ יזם דיון מיוחד בכנסת בנושא הטרור מרצועת עזה
+ט2 הטרור מרצועת עזה הוא בלתי פוסק",train,author
+P0399,Benny Gantz,campaign,,,,llm_draft
+P0400,Benny Gantz,policy,,,,llm_draft
+P0401,Benny Gantz,campaign,0.0,,accept,author
+P0402,Benny Gantz,campaign,,,,llm_draft
+P0403,Benny Gantz,attack,,,,llm_draft
+P0404,Benny Gantz,campaign,,,,llm_draft
+P0405,Benny Gantz,campaign,,,,llm_draft
+P0406,Benny Gantz,policy,,,,llm_draft
+P0407,Benny Gantz,attack,,,,llm_draft
+P0408,Benny Gantz,policy,1.0,"ט1 נתניהו מתבדח על כך שמינה את בנט לשר הביטחון
+ט2 שרים בקבינט טוענים ששר הביטחון לא כשיר לתפקידו
+ט3 הקבינט של נתניהו מתנהל כמו פרלמנט (""זה קבינט או פרלמנט?"")
+ט4 בני גנץ ומפלגתו ימנו קבינט מקצועי, שלא יעסוק בהדלפות, בוויכוחי אגו ובפוליטיקה קטנה, אלא רק בקבלת החלטות ענייניות",test3,llm_draft_checked_by_author
+P0409,Benny Gantz,policy,1.0,"ט1 יש משבר במערכת הבריאות בישראל
+ט2 מעל מחצית מהרופאים בישראל הם מעל גיל 55
+ט3 רק 8% מהמתמחים לרפואה הם בני הדרום
+ט4 יש פער בלתי נסבל ובלתי מוצדק בין כוח האדם המקצועי בבתי החולים לבין התשתית שהמדינה מספקת
+ט5 האזרחים נפגעים מהמצב במערכת הבריאות ויכלו לקבל שירות טוב בהרבה
+ט6 תשתית הבריאות בדרום ובפריפריה חייבת לגדול
+ט7 לפני בינוי פיזי, חובה להוסיף כוח אדם רפואי ולתת תמריצים לרופאים לעבור לדרום
+ט8 ממשלה בראשות בני גנץ תספק תמריצים לצוותים רפואיים, תגדיל משמעותית את מספר הרופאים והאחיות ותוסיף 2,500 מיטות אשפוז בתוך ארבע שנים
+ט9 נתניהו יתעסק במשפטו הפלילי במקום בחיים של אזרחי ישראל
+ט10 בני גנץ יתעסק בחיים של אזרחי ישראל",train,author
+P0410,Benny Gantz,campaign,,,,llm_draft
+P0411,Benny Gantz,attack,,,,llm_draft
+P0412,Benny Gantz,attack,1.0,"ט1 נתניהו דואג לעצמו
+ט2 בני גנץ ידאג לישראל",test,author
+P0413,Benny Gantz,ceremonial,,,,llm_draft_unsure
+P0414,Benny Gantz,campaign,1.0,"ט1 היה ערב מרשים בתל אביב (""איזה ערב בתל אביב!"")
+ט2 בני גנץ מודה לתומכים על קבלת הפנים
+ט3 בני גנץ ותומכיו (""אנחנו"") תכף מנצחים",test2,author
+P0415,Benny Gantz,campaign,0.0,,test,author
+P0416,Benny Gantz,campaign,,,,llm_draft
+P0417,Benny Gantz,policy,1.0,"ט1 החינוך יעמוד בראש סדר העדיפויות, וגנץ ייפגש באופן שוטף עם שר החינוך ויבקר בבתי הספר
+ט2 מערכת הבריאות בכשל: מתמחים במשמרות של 26 שעות ואחיות עם עשרות חולים
+ט3 ממשלת גנץ תשקם את הבריאות: תקציבים, תשתיות ושני בתי חולים בצפון ובדרום
+ט4 שר או שרת הבריאות הבאים יהיו מכחול לבן
+ט5 כחול לבן כבר מנהלת מגעים לממשלה רחבה עם הרבה מפלגות
+ט6 'בלוק החסינות' יתפרק: ראשיו מבינים שאסור לגרור לבחירות נוספות
+ט7 זה או כחול לבן בקלפי או בחירות רביעיות
+ט8 גנץ לא ישקר ויכבד את יריביו, אף שאחרים מלכלכים ומפיצים שקרים
+ט9 גנץ יהיה ראש הממשלה של כולם",accept2,author
+P0418,Benny Gantz,campaign,0.0,,accept2,author
+P0419,Benny Gantz,policy,1.0,"ט1 מי שסוחר בביטחון ישראל למען הישרדות פוליטית לא ראוי לכהן כראש ממשלה
+ט2 בני גנץ ואנשיו יחזירו את ההרתעה מול חמאס
+ט3 מול חמאס תהיה הסדרה והבנים ישובו, או שתהיה הכרעה צבאית",train,author
+P0420,Benny Gantz,policy,,,,llm_draft
+P0421,Benny Gantz,campaign,,,,llm_draft
+P0422,Benny Gantz,campaign,1.0,"ט1 חמש שנים לשחרורו של גנץ אחרי 38 שנות שירות (האירוע)
+ט2 המדינה הולכת בדרך של פילוג, שיסוע וקיטוב
+ט3 ישראל תקועה והגיע הזמן להתגייס מחדש
+ט4 גנץ לא מצטער שנכנס לפוליטיקה, והשליחות שלו בהגנה על עם ישראל נמשכת
+ט5 עם ישראל זקוק למנהיג שדואג לחברה הישראלית כולה",test,author
+P0423,Benny Gantz,policy,1.0,"ט1 חוות החופש היא מרכז לימודי שמטפל בחיות שחולצו מתעשיות המזון ומלמד את דור העתיד על התחשבות באחר ובסביבה
+ט2 עתידה של מדינת ישראל נמצא בפתרונות ירוקים כמו מתקנים סולאריים ומבנים מאופסי אנרגיה
+ט3 בלי השקעה באנרגיות מתחדשות והתייעלות אנרגטית החיים בישראל יהפכו לבלתי אפשריים",train,author
+P0424,Benny Gantz,attack,,,,llm_draft
+P0425,Benny Gantz,ceremonial,,,,llm_draft
+P0426,Benny Gantz,campaign,,,,llm_draft
+P0427,Benny Gantz,campaign,,,,llm_draft
+P0428,Benny Gantz,campaign,,,,llm_draft
+P0429,Benny Gantz,campaign,,,,llm_draft
+P0430,Benny Gantz,campaign,,,,llm_draft_unsure
+P0431,Benny Gantz,campaign,1.0,"ט1 הברירה בקלפי היא בין הצבעה לכחול לבן לבין הגעה לבחירות רביעיות
+ט2 צריך להצביע לכחול לבן",train,author
+P0432,Benny Gantz,policy,1.0,"ט1 אפשר למצוא את ""דרך המלך"" ביחסי דת ומדינה
+ט2 מדינת ישראל היא הבית והלב של העם היהודי בעולם כולו
+ט3 בני גנץ ומפלגתו תמיד ישאפו לשמור על הזהות היהודית של המדינה ולחזק אותה
+ט4 נושאים כמו קדושת השבת, גיור וכשרות יקבלו לעולם את הכבוד הראוי להם, לצד שיח פתוח שיאפשר לכל אחד להרגיש חלק מתוך כבוד לסגנונות חיים שונים
+ט5 בישראל אי אפשר לדבר על ""הפרדת דת ומדינה"", וגם לא צריך
+ט6 בני גנץ מאמין ב""הסדרת דת ומדינה""
+ט7 צריך לחוקק את ""ברית הזוגיות"", שתאפשר לכל אדם לממש את אהבתו כאזרח שווה
+ט8 צריך לאפשר לרשויות מקומיות שרוצות בכך להפעיל תחבורה בשבת
+ט9 צריך להקל בהליכי בירור היהדות של יוצאי אתיופיה וברית המועצות לשעבר
+ט10 צריך להפוך את מערך הכשרות לנגיש ושקוף יותר
+ט11 צריך לבטל את חוק המרכולים
+ט12 צריך לפתוח בתי דין מקומיים לגיור
+ט13 הדרך לשם עוברת בשיח מכבד, בהקשבה ובהתחשבות, לטובת כולנו ולטובת עתיד המדינה",test3,llm_draft_checked_by_author
+P0433,Benny Gantz,policy,,,,llm_draft
+P0434,Benny Gantz,attack,,,,llm_draft
+P0435,Benny Gantz,policy,,,,llm_draft
+P0436,Benny Gantz,campaign,1.0,"ט1 בני גנץ ומפלגתו (""אנחנו"") לא יאפשרו לנתניהו להפוך את מדינת ישראל למדינה מושחתת",test2,author
+P0437,Benny Gantz,policy,,,,llm_draft
+P0438,Benny Gantz,campaign,,,,llm_draft
+P0439,Benny Gantz,policy,,,,llm_draft
+P0440,Benny Gantz,policy,1.0,"ט1 כחול לבן מנעו מנתניהו חסינות
+ט2 נתניהו רוצה להרכיב קואליציה שתעביר חוק שיאסור להביא למשפט ראש ממשלה
+ט3 חוק שיאסור להביא למשפט ראש ממשלה לא יעבור
+ט4 כל מי שירצה להיכנס לממשלת גנץ יחתום על מסמך קווי יסוד ובו התחייבות להתנגד לחוק שיאסור להביא למשפט ראש ממשלה
+ט5 כל עוד בני גנץ ראש ממשלה, הממשלה והכנסת לא יהפכו מקלט לעבריינים",val,author
+P0441,Benny Gantz,policy,,,,llm_draft
+P0442,Benny Gantz,policy,,,,llm_draft
+P0443,Benny Gantz,campaign,1.0,"ט1 בנימין נתניהו לוקח את תושבי הדרום כמובן מאליו
+ט2 הכל תקוע בדרום תחת שלטון נתניהו
+ט3 הגיע הזמן להתקדם ולהחליף את השלטון",train,author
+P0444,Benny Gantz,attack,1.0,"ט1 ישראל צריכה ראש ממשלה במשרה מלאה
+ט2 זה תלוי רק בבוחרים",test3,llm_draft_checked_by_author
+P0445,Benny Gantz,policy,,,,llm_draft
+P0446,Benny Gantz,campaign,,,,llm_draft
+P0447,Benny Gantz,campaign,,,,llm_draft
+P0448,Benny Gantz,policy,1.0,"ט1 לבני גנץ יש אמון רב במערכת אכיפת החוק
+ט2 בני גנץ מברך על כל בדיקה שתהיה בנושא חברת המימד החמישי
+ט3 בני גנץ ויואב סגלוביץ' מתכוונים להעביר חוקים לקציבת כהונת ראש ממשלה ואיסור כהונת ראש ממשלה או שר תחת כתב אישום פלילי
+ט4 נתניהו גרר את ישראל לשלוש מערכות בחירות כדי להימלט ממשפט ולהשיג חסינות
+ט5 נתניהו רוצה לחוקק חוק שיאסור על קיום משפטו
+ט6 נתניהו מוכן להפיץ כל שקר ולמוטט מערכות שלטוניות
+ט7 אם נתניהו ירכיב את הממשלה הבאה הוא יעביר חוק שראש ממשלה עם כתב אישום יוכל להמשיך לכהן
+ט8 נתניהו פוגע ברשויות אכיפת החוק, בשומרי הסף ובשופטים
+ט9 נתניהו מסכן את הדמוקרטיה הישראלית
+ט10 חייבים לצאת להצביע ולהכריע את הבחירות ב-2.3 כדי למנוע מנתניהו להרכיב ממשלה
+ט11 היום מציינים שנה להקמת כחול לבן
+ט12 כחול לבן היא מפלגת מרכז מאחדת המהווה אלטרנטיבה לשלטון מושחת
+ט13 המנהיגות הנוכחית מלבה שנאה, חשודה בפלילים ועובדת עבור עצמה
+ט14 כחול לבן תשקם את מערכת הבריאות, תבנה מערכת חינוך מתקדמת ותחזיר את השקט לתושבי הדרום
+ט15 ברכת שבת שלום לכולם",train,author
+P0449,Benny Gantz,campaign,,,,llm_draft
+P0450,Benny Gantz,campaign,,,,llm_draft
+P0451,Benny Gantz,campaign,,,,llm_draft
+P0452,Benny Gantz,campaign,,,,llm_draft
+P0453,Benny Gantz,campaign,,,,llm_draft
+P0454,Benny Gantz,policy,,,,llm_draft
+P0455,Benny Gantz,policy,,,,llm_draft
+P0456,Benny Gantz,campaign,,,,llm_draft
+P0457,Benny Gantz,attack,,,,llm_draft_unsure
+P0458,Benny Gantz,policy,1.0,"ט1 האומץ והנחישות של תושבות ותושבי הדרום בהתמודדות עם איומי הטילים ראויים להערצה
+ט2 אף ילד בישראל לא צריך ללכת לישון מפוחד
+ט3 המצב המתמשך שנכפה על תושבי הדרום הוא בלתי הגיוני וכואב
+ט4 בני גנץ מתכוון לתקן את המצב הביטחוני בדרום
+ט5 האפשרויות היחידות מול עזה הן הסדרה והשבת הבנים הביתה או הכרעה
+ט6 בני גנץ ועם ישראל עומדים לצד תושבי הדרום ומחזקים אותם",train,author
+P0459,Benny Gantz,campaign,0.0,,train,author
+P0460,Benny Gantz,other,,,,llm_draft_unsure
+P0461,Benny Gantz,attack,1.0,"ט1 ""טורקיה כבר כאן""
+ט2 נתניהו חשף הבוקר את כוונתו האמיתית: להימלט ממשפט אחרי הבחירות
+ט3 לנתניהו ""אין גבולות""
+ט4 הבחירה היא ""או כחול לבן בקלפיות, או ארדואן שמתבצר בבלפור""",test3,llm_draft_checked_by_author
+P0462,Benny Gantz,policy,1.0,"ט1 ההרתעה נמחקה לחלוטין ולא רק נשחקה
+ט2 בני גנץ וכחול לבן יפעלו להכרעת החמאס
+ט3 הסבב הבא יהיה הסבב האחרון",train,author
+P0463,Benny Gantz,policy,1.0,"ט1 גם במצב ביטחוני מתוח, אסור לתמונות המזעזעות והמקוממות מקריית מלאכי לעבור בדממה
+ט2 אין מקום לשוטרים אלימים וגזענים במשטרת ישראל
+ט3 בממשלה בראשות בני גנץ לא תהיה סובלנות כלפי מי שיפגע ביוצאי אתיופיה ובאף אוכלוסייה
+ט4 ממשלה בראשות בני גנץ תטפל באופן ממוקד בשיטור היתר באמצעות חינוך והכשרות מתאימות כדי לעקור תופעות אלו מהשדה הציבורי",train,author
+P0464,Benny Gantz,attack,,,,llm_draft
+P0465,Benny Gantz,policy,1.0,"ט1 נתניהו משלם לחמאס
+ט2 נתניהו מפקיר את אזרחי ישראל
+ט3 חייבים להתקדם",train,author
+P0466,Benny Gantz,attack,1.0,"ט1 נתניהו אלוף בדיבורים וכלום במעשים
+ט2 חייבים להתקדם",accept2,author
+P0467,Benny Gantz,campaign,,,,llm_draft
+P0468,Benny Gantz,campaign,,,,llm_draft
+P0469,Benny Gantz,campaign,1.0,"ט1 צריך שתושבי תל אביב יצאו להצביע לכחול לבן
+ט2 נתניהו מקדם ""חוק הימלטות"" ממשפט
+ט3 הבחירה בבחירות היא ""כחול לבן בקלפי או ארדואן בבלפור""",train,author
+P0470,Benny Gantz,attack,1.0,"ט1 נתניהו מתכנן לחוקק אחרי הבחירות את חוק ההימלטות ממשפט (""החוק הצרפתי"")
+ט2 רק כחול לבן גדולה תמנע את זה
+ט3 צריך להצביע לכחול לבן (""רק כחול לבן גדולה"")",test3,llm_draft_checked_by_author
+P0471,Benny Gantz,campaign,,,,llm_draft
+P0472,Benny Gantz,attack,1.0,"ט1 נתניהו ניסה לנצל את רעש האזעקות כדי לטשטש את כוונתו לחוקק חוק שימנע את העמדתו לדין לאחר הבחירות
+ט2 נתניהו ושותפיו פוגעים בדמוקרטיה כדי למנוע מנתניהו לעמוד למשפט
+ט3 הבחירה בבחירות היא בין הצבעה לכחול לבן לבין שלטון של נתניהו הדומה לזה של ארדואן
+ט4 צריך להצביע לכחול לבן",train,author
+P0473,Benny Gantz,ceremonial,,,,llm_draft_unsure
+P0474,Benny Gantz,attack,,,,llm_draft
+P0475,Benny Gantz,ceremonial,,,,llm_draft
+P0476,Benny Gantz,ceremonial,,,,llm_draft
+P0477,Benny Gantz,campaign,,,,llm_draft
+P0478,Benny Gantz,attack,1.0,"ט1 נתניהו מפסיק לשקר ומודה שאחרי הבחירות הוא הולך לדחוף את ״חוק ההימלטות״, שימנע את העמדתו לדין
+ט2 אם ביבי יקבל מנדט אחד יותר - הוא יישאר
+ט3 רק כחול לבן תמנע ממשלת ארדואן.",test,author
+P0479,Benny Gantz,campaign,1.0,"ט1 אם נתניהו יקבל מנדט אחד יותר, נתניהו יישאר בשלטון
+ט2 הישארות נתניהו בשלטון שקולה למצב של 'ארדואן בבלפור'
+ט3 צריך להצביע לכחול לבן בקלפי",train,author
+P0480,Benny Gantz,campaign,1.0,"ט1 זאת שעה קריטית למדינה
+ט2 אם נתניהו מקבל מנדט אחד יותר הוא יישאר בשלטון
+ט3 הבחירה היא או כחול לבן בקלפי או ""ארדואן בבלפור""
+ט4 צריך להצביע לכחול לבן",val,author
+P0481,Benny Gantz,attack,1.0,"ט1 נתניהו מרעיל את ישראל
+ט2 על גנץ לא מאיימים חמאס, חיזבאללה, איראן או נתניהו
+ט3 בזמן שנתניהו לקח שיעורי משחק בניו יורק, גנץ הגן על המדינה
+ט4 בניגוד לנתניהו, גנץ עדיין מבקש להגן על המדינה
+ט5 שיטת נתניהו היא להטיל רפש והכפשות על כל מי שמתמודד מולו מבית ומחוץ
+ט6 רגע לפני הבחירות צצים השקרים של נתניהו, ושעה אחריהן הם נעלמים
+ט7 מה שנתניהו עושה בחודש האחרון הוא פשע שנאה נגד הדמוקרטיה והחברה הישראלית
+ט8 נתניהו איבד את זה ולא ראוי להיות ראש ממשלה אפילו יום אחד נוסף
+ט9 גנץ לא יישב עם נתניהו",val,author
+P0482,Benny Gantz,attack,1.0, ט1 נתניהו מאיים על גנץ,accept,author
+P0483,Benny Gantz,campaign,0.0,[אין טענה בכיתוב],test3,llm_draft_checked_by_author
+P0484,Benny Gantz,campaign,1.0,"ט1 אם נתניהו יקבל מנדט אחד יותר, הוא יישאר.
+ט2 רק כחול לבן גדולה תמנע מנתניהו את חוק ההימלטות מדין
+ט3 כולם חייבים לצאת ולהצביע",dev,author
+P0485,Benny Gantz,campaign,,,,llm_draft_unsure
+P0486,Benny Gantz,campaign,,,,llm_draft
+P0487,Benny Gantz,attack,,,,llm_draft
+P0488,Benny Gantz,attack,1.0,"ט1 בנימין נתניהו שוכר חוקרים פרטיים
+ט2 בנימין נתניהו תוקף את היועמ""ש שהוא מינה
+ט3 בנימין נתניהו משתלט על התקשורת
+ט4 בנימין נתניהו מפלה אוכלוסיות שלמות
+ט5 בנימין נתניהו סוחר בביטחון המדינה בשביל דילים פוליטיים
+ט6 בנימין נתניהו מואשם בשוחד, מרמה והפרת אמונים
+ט7 אם בנימין נתניהו יקבל מנדט אחד יותר הוא יישאר
+ט8 הבחירה היא בין כחול לבן בקלפי לבין ""ארדואן בבלפור""
+ט9 צריך להצביע לכחול לבן בקלפי
+ט10 רק הבוחרים יקבעו מי ייבחר",train,author
+P0489,Benny Gantz,attack,1.0,"ט1 נתניהו קיבל 16 מיליון שקל בפרשת המניות והצוללות
+ט2 הגיע הזמן שנתניהו יספר לציבור על מה קיבל את 16 מיליון השקלים
+ט3 אם נתניהו יקבל מנדט אחד יותר, הוא יישאר
+ט4 הבחירה היא ""או כחול לבן בקלפי או ארדואן בבלפור""",test3,llm_draft_checked_by_author
+P0490,Benny Gantz,attack,1.0,"ט1 נתניהו חייב להשיב על 5 שאלות בפרשת הצוללות, שבה הרוויח 16 מיליון שקל
+ט2 נתניהו קיבל 16 מיליון שקל מחברה שסחרה עם ""טיסנקרופ"" בזמן שניהל משא ומתן עם ""טיסנקרופ""
+ט3 מכל החברות בעולם, נתניהו החזיק מניות דווקא בחברה שהיא ספקית של ""טיסנקרופ""
+ט4 נתניהו שיקר כשאמר שלא אישר את עסקת הצוללות עם מצרים, כי הוא כן אישר אותה
+ט5 נתניהו הסתיר את אישור העסקה המצרית משר הביטחון, ממשרד הביטחון, מהרמטכ""ל, מצה""ל ומכל גורמי המקצוע
+ט6 לא ייתכן שנתניהו לא ידע ששני האנשים הקרובים אליו ביותר (""המשפחה שלך"") מקבלים עמלות במיליוני יורו על עסקת הצוללות והספינות שאישר באופן אישי
+ט7 נתניהו סחר בביטחון ישראל בשביל פוליטיקה, ואולי גם בשביל בצע כסף
+ט8 אם נתניהו יקבל מנדט אחד יותר, הוא יישאר
+ט9 הבחירה היא ""כחול לבן בקלפי או ארדואן בבלפור""",test3,llm_draft_checked_by_author
+P0491,Benny Gantz,attack,1.0,"ט1 בוגי יעלון :""פרשת הצוללות היא פרשת השחיתות הביטחונית החמורה ביותר בתולדות המדינה""
+ט2 נתניהו קיבל 16 מילון שקל בפרשת הצוללות 
+ט3 אם נתניהו יקבל מנדט אחד יותר הוא ישאר בראשות הממשלה",dev,author
+P0492,Benny Gantz,policy,,,,llm_draft
+P0493,Benny Gantz,campaign,1.0,"ט1 בני גנץ לא עוצר: מראיון לכנס לסיור
+ט2 אם נתניהו יקבל מנדט אחד יותר, הוא יישאר
+ט3 הבחירה היא ""או כחול לבן או ארדואן""",test3,llm_draft_checked_by_author
+P0494,Benny Gantz,attack,1.0,"ט1 ההקלטות שפורסמו בושלו בכוונה כדי להשאיר את נתניהו בשלטון ('המאפיה כאן')
+ט2 נתניהו משקר, מכפיש, מסית ומפרק את ישראל, כמו ארדואן
+ט3 מטרת נתניהו: מנדט אחד יותר כדי להימלט ממשפט
+ט4 גנץ ייאבק עד הסוף, והסקרים מראים שכחול לבן חזקה
+ט5 רוב האזרחים רוצים להחליף את השלטון
+ט6 היום נתניהו עוקב אחרי יועצי גנץ, מחר יעקוב אחריכם
+ט7 נתניהו מגמגם מול עזה ואיראן וסוחר בביטחון; גנץ יוביל קו ביטחוני אחראי ותקיף
+ט8 'כחול לבן בקלפי או ארדואן בבלפור'",accept,author
+P0495,Benny Gantz,campaign,,,,llm_draft_unsure
+P0496,Benny Gantz,attack,1.0,"ט1 בנימין נתניהו ואנשיו מתנהלים כמו מאפיה (הקלטות סתר, ניסיונות חיסול פוליטיים, הכפשות ושקרים)
+ט2 בנימין נתניהו קיבל מיליוני דולרים בעסקה מפוקפקת הקשורה לביטחון המדינה
+ט3 אם בנימין נתניהו יקבל מנדט אחד יותר, הוא יישאר בשלטון
+ט4 חייבים להציל את ישראל
+ט5 צריך להצביע לכחול לבן כדי למנוע מנתניהו להישאר בשלטון (""או כחול לבן בקלפי או ארדואן בבלפור"")",train,author
+P0497,Benny Gantz,attack,,,,llm_draft
+P0498,Benny Gantz,campaign,,,,llm_draft
+P0499,Benny Gantz,campaign,1.0,"ט1 מרגישים את התמיכה בשטח (""מרגישים את זה בשטח!"")
+ט2 כולם מבינים שאם נתניהו יקבל מנדט אחד יותר, הוא יישאר",test3,llm_draft_checked_by_author
+P0500,Benny Gantz,attack,,,,llm_draft_unsure
+P0501,Benny Gantz,attack,,,,llm_draft
+P0502,Benny Gantz,attack,,,,llm_draft
+P0503,Benny Gantz,attack,,,,llm_draft
+P0504,Benny Gantz,campaign,1.0,"ט1 בכנס כחול לבן בתל אביב יש אנרגיות של מהפך
+ט2 צריך לצאת להצביע לכחול לבן כדי לנצח",train,author
+P0505,Benny Gantz,campaign,,,,llm_draft
+P0506,Benny Gantz,attack,1.0,"ט1 נתניהו מתנהג כמו מאפיה, משחיר כמו מאפיה, מאיים כמו מאפיה והוא נאשם בשוחד, מרמה והפרת אמונים",train,author
+P0507,Benny Gantz,campaign,,,,llm_draft
+P0508,Benny Gantz,campaign,,,,llm_draft
+P0509,Benny Gantz,campaign,,,,llm_draft
+P0510,Benny Gantz,campaign,1.0,"ט1 גנץ בדרך לראשות הממשלה
+ט2 צריך לצאת מחר להצביע, ומנצחים",accept2,author
+P0511,Benny Gantz,campaign,1.0,"ט1 חייבים לנצח בבחירות
+ט2 גנץ מתראיין בכל מקום ולא מתכוון לעצור
+ט3 מנדט אחד יותר ונתניהו יישאר בשלטון
+ט4 התוצאה בבחירות נמצאת בידיים של המצביעים",train,author
+P0512,Benny Gantz,campaign,,,,llm_draft
+P0513,Benny Gantz,campaign,1.0,ט2 אסור לוותר על אף קול,val,author
+P0514,Benny Gantz,attack,1.0,"ט1 נתניהו מתכוון למנוע ממצביעי כחול לבן לצאת ולהצביע ב""שיטת הקורונה""
+ט2 הבוקר התפרסמה ידיעה על חשד לקורונה בגבעתיים, ומשרד הבריאות הפריך אותה במהירות
+ט3 תועמלני הליכוד קידמו ופמפמו את המסר שיש קורונה בגבעתיים
+ט4 המסר הופץ דווקא על גבעתיים כי גבעתיים היא מעוז של כחול לבן
+ט5 נתניהו מתכוון לשבש את יום הבחירות ולהפיץ פייק ניוז בכל אזור שמזוהה עם כחול לבן כדי להשאיר את מצביעיה בבית, ""בלי גבולות ובלי קווים אדומים""
+ט6 נתניהו מבין שאם מצביעי כחול לבן יצאו להצביע הם ינצחו, ולכן יעשה הכל כדי שיישארו בבית
+ט7 לא להאמין לשקרים של הליכוד: לא לסמסים ולא להודעות פייק
+ט8 בני גנץ ואנשיו יסייעו ויזימו שמועות על פייק ניוז ביום הבחירות
+ט9 השקרנים ומפיצי הפייק ניוז לא ינצחו
+ט10 צריך שכולם יצאו להצביע
+ט11 אם נתניהו יקבל מנדט אחד יותר, הוא יישאר
+ט12 הבחירה היא ""כחול לבן בקלפי או ארדואן בבלפור""",test2,author
+P0515,Benny Gantz,campaign,,,,llm_draft
+P0516,Benny Gantz,other,,,,llm_draft
+P0517,Benny Gantz,campaign,,,,llm_draft
+P0518,Benny Gantz,campaign,,,,llm_draft
+P0519,Benny Gantz,attack,1.0,"ט1 נתניהו ממשיך לשקר לציבור
+ט2 ההקלטות הן חלק מקמפיין שנאה מתמשך, מאורגן ונבזי שנועץ סכין בלב החברה הישראלית
+ט3 הצבעה לכחול לבן תרפא את החברה הישראלית",accept,author
+P0520,Benny Gantz,attack,1.0,"ט1 נתניהו משקר לציבור
+ט2 אם הוא יקבל מנדט אחד יותר- הוא יישאר
+ט3 צריך להצביע מחר כחול לבן",test,author
+P0521,Benny Gantz,campaign,,,,llm_draft
+P0522,Bezazel Smotrich,campaign,,,,llm_draft_unsure
+P0523,Bezazel Smotrich,policy,,,,llm_draft
+P0524,Bezazel Smotrich,other,,,,llm_draft_unsure
+P0525,Bezazel Smotrich,policy,,,,llm_draft
+P0526,Bezazel Smotrich,campaign,,,,llm_draft
+P0527,Bezazel Smotrich,attack,,,,llm_draft
+P0528,Bezazel Smotrich,policy,,,,llm_draft
+P0529,Bezazel Smotrich,policy,,,,llm_draft
+P0530,Bezazel Smotrich,policy,,,,llm_draft
+P0531,Bezazel Smotrich,campaign,,,,llm_draft
+P0532,Bezazel Smotrich,campaign,,,,llm_draft
+P0533,Bezazel Smotrich,policy,,,,llm_draft
+P0534,Bezazel Smotrich,campaign,,,,llm_draft
+P0535,Bezazel Smotrich,campaign,,,,llm_draft_unsure
+P0536,Bezazel Smotrich,attack,1.0,"ט1 גנץ צריך לעלות לדוכן ולהתחייב לא להקים ממשלה בתמיכת תומכי טרור
+ט2 חברי הכנסת הערבים הם ""צבועים וכפויי טובה"" כבר שנים רבות למדינת ישראל, שמתנהגת אליהם יפה ומקבלת בתמורה ""רפש ובוץ""
+ט3 לגנץ אין אפשרות להרכיב ממשלה בלי חברי הכנסת הערבים (""תומכי הטרור"")
+ט4 כשגנץ נשאל אם יקים ממשלה שמתבססת עליהם, הוא ""גמגם סיסמאות"" שכתבו לו היועצים ולא אמר אמירה ברורה
+ט5 ממשלה במדינה יהודית וציונית לא תתבסס על חברי הכנסת הערבים
+ט6 בפעם הקודמת שזה קרה זה ""התפוצץ לנו בפנים"" באלפי הרוגים ופצועים אחרי הסכם אוסלו, שעבר ""באצבעות שלהם""
+ט7 אם גנץ לא יתחייב, הוא לא ראוי
+ט8 גנץ סירב לעלות לדוכן ולהתחייב, ושותפו גבי אשכנזי סירב לסכם את הדיון ו""ברח מעימות עם הטענות""
+ט9 אחמד טיבי חשף את הסיכומים בין הרשימה המשותפת לכחול לבן, כשהבטיח שבעזרת הרשימה המשותפת בצלאל סמוטריץ' והשר פרץ לא יהיו שרים אחרי הבחירות
+ט10 צריך שיהיו 61 מנדטים לממשלת ימין",test2,author
+P0537,Bezazel Smotrich,ceremonial,,,,llm_draft
+P0538,Bezazel Smotrich,campaign,,,,llm_draft
+P0539,Bezazel Smotrich,campaign,,,,llm_draft
+P0540,Bezazel Smotrich,campaign,1.0,"ט1 טב - זה ימינה וביבי בפתק אחד
+ט2 בבחירות הקרובות זה או ימינה או שמאלה",test,author
+P0541,Bezazel Smotrich,ceremonial,1.0,"ט1 אנשי גרעין רמלה הם אנשים גדולים
+ט2 בצלאל סמוטריץ' מצדיע לאנשי גרעין רמלה",train,author
+P0542,Bezazel Smotrich,campaign,,,,llm_draft
+P0543,Bezazel Smotrich,attack,,,,llm_draft
+P0544,Bezazel Smotrich,campaign,,,,llm_draft
+P0545,Bezazel Smotrich,campaign,,,,llm_draft_unsure
+P0546,Bezazel Smotrich,attack,,,,llm_draft
+P0547,Bezazel Smotrich,campaign,,,,llm_draft
+P0548,Bezazel Smotrich,policy,,,,llm_draft_unsure
+P0549,Bezazel Smotrich,campaign,1.0,"ט1 ימינה טוב לממשלת ימין
+ט2 כולם צריכים לצאת מחר ולהצביע רק ימינה-טב",accept,author
+P0550,Bezazel Smotrich,campaign,,,,llm_draft
+P0551,Bezazel Smotrich,campaign,,,,llm_draft
+P0552,Ehud Barak,attack,1.0,"ט1 הנסיעות של נתניהו (מוסקבה, אוגנדה) הן ""קרקס מעופף"", הפקות של האדרה עצמית עם פמליה מגוחכת
+ט2 הבאים בתור הם דוטרטה ובולסונארו (נתניהו מתחבר למנהיגים כאלה)
+ט3 נתניהו נאשם בשוחד שבורח מהמשפט (""בורח מבשורה"")
+ט4 זו ""עבודה בעיניים"", והפעם זה לא יעבור",test,author
+P0553,Ehud Barak,attack,1.0,"ט1 נתניהו בפאניקה וההפקרות שוקעת לשפל חדש
+ט2 ראש ממשלה שרומז בכנס בחירות על מעורבות ישראלית אפשרית בכישלון שיגור הטיל באיראן אינו ראוי לכהן בתפקידו
+ט3 חייבים לשלוח את נתניהו הביתה בבחירות בעוד שלושה שבועות
+ט4 נתניהו מחבל בביטחון המדינה ובעתיד אזרחיה במקום להתארגן למשפטו",train,author
+P0554,Ehud Barak,attack,1.0,"ט1 פשע השנאה בגוש חלב מעורר גועל, והאחריות המיידית על מבצעיו
+ט2 מקור ההשראה של הפושעים הוא נתניהו, שמסית בלי חשבון
+ט3 הגינוי הרפה של נתניהו הוא צביעות
+ט4 בעוד שבועיים צריך לבוא חשבון עם נתניהו בבחירות",accept2,author
+P0555,Ehud Barak,attack,,,,llm_draft
+P0556,Ehud Barak,attack,1.0,"ט1 אהוד ברק לא ייתן לשקרים להרוס את הסיכוי להחליף את השלטון
+ט2 בנימין נתניהו וגבי אשכנזי משקרים
+ט3 גבי אשכנזי שיקר בעבר לחוקרי משטרה, לחברי המטכ""ל ולציבור, ומשקר גם כעת
+ט4 צו איסור הפרסום כולל כ-15 שיחות שנוגעות ללב הפרשה ומאירות את גבי אשכנזי באור של עבריין לכאורה
+ט5 האדם שאחראי להשמדת הקלטות בלשכת השר הוא בכיר במשרד הביטחון המקורב לאשכנזי שפעל מטעמו ובידיעתו
+ט6 לאנשי לשכת שר הביטחון לא הייתה שום גישה לקלטות בשני צידי הבניין
+ט7 הנושאים שעלו עד כה בפרשה הם רק קצה הקרחון",train,author
+P0557,Ehud Barak,attack,,,,llm_draft
+P0558,Ehud Barak,attack,1.0,"ט1 ""פרשת"" המימד החמישי היא ""קשקוש מקושקש"" שתיגמר בנזיפה משמעתית לשוטר
+ט2 לפרשת המימד החמישי אין שום קשר לבני גנץ
+ט3 הפרשה היא עוד ספין והסחת דעת של נתניהו
+ט4 יש לקוות שלא מדובר בכניעה של הפרקליטות לדרישה ""המופקרת"" של הימין ""לאזן"" את תמונת החקירות
+ט5 העבריינות ""פורחת"" בשורות הימין",test3,llm_draft_checked_by_author
+P0559,Ehud Barak,attack,,,,llm_draft
+P0560,Ehud Barak,attack,1.0,"ט1 בנימין נתניהו הוא עבריין נואש בדרך למשפט פלילי
+ט2 תקופת שלטון נתניהו תיסגר וייפתח פרק חדש שבו החברה תחל תהליך החלמה
+ט3 ביום שאחרי נתניהו הכל אפשרי ויש עתיד ותקווה
+ט4 הציבור צריך להתעורר",train,author
+P0561,Ehud Barak,attack,,,,llm_draft
+P0562,Ehud Barak,attack,1.0,"ט1 אם הנאשם נתניהו ייבחר לראש הממשלה הוא יאיים על היועמש,
+ט2 יעביר פסקת התגברות מורחבת 
+ט3 יחוקק חוק צרפתי, שיאפשר לו לברוח ממשפט.
+ט4 הבחירות הקרובות זו הזדמנות אחרונה להציל את מדינת ישראל",accept,author
+P0563,Ehud Barak,attack,1.0,"ט1 משהו לא טוב קורה אצל בנימין נתניהו מעבר לחילוקי דעות
+ט2 בנימין נתניהו מושפע ומבוהל מפתיחת משפטו, מסיוט בגדי האסיר, ומחקירות נוספות
+ט3 בנימין נתניהו הוא מאחז עיניים, משקר, משסה ומסית
+ט4 ראש ממשלה שעסוק במשפטו איננו יכול לנהל מדינה
+ט5 בנימין נתניהו צריך לעזוב את תפקידו ולעסוק בחשדות ובאישומים נגדו
+ט6 משהו מעוות קורה במעון ראש הממשלה בבלפור ואסור להמר על עתיד המדינה
+ט7 חיוני לצאת ולהצביע כדי להפסיק את שלטון נתניהו",val,author
+P0564,Ehud Barak,other,,,,llm_draft_unsure
+P0565,Ehud Barak,attack,,,,llm_draft
+P0566,Ehud Barak,attack,1.0,"ט1 מבקר המדינה מתניהו אנגלמן מנסה להעניק לבנימין נתניהו היתר לא חוקי לממן את משפטו בכספי אנשים שהיו חשודים בשיחודו
+ט2 מתן ההיתר לנתניהו מנוגד לחוק משום שוועדת ההיתרים דחתה את בקשתו
+ט3 מתן ההיתר לנתניהו מנוגד לשכל הישר
+ט4 עוד לא נפתחו חקירות בנושאי הבן דוד, המניות ודיווחי השקר למבקר המדינה
+ט5 צריך לעצור את נתניהו בבחירות ב-2 במרץ",val,author
+P0567,Ehud Barak,attack,1.0,"ט1 בפרשת הצוללות גם אבריאל, שי ברוש, מנור ושימרון יועמדו לדין
+ט2 ""הקברניט"" של השחיתות הזאת, שהיא ""על סף בגידה"", לא הועמד לדין
+ט3 פרשת הצוללות היא הפרשה החמורה בתולדות המדינה
+ט4 נותרו שאלות על הספינות להגנת אסדת הגז, על הפרטת המספנה ועל הצוללות המתקדמות למצרים
+ט5 צריך להצביע ולבלום את ביבי ב-2.3
+ט6 אחר כך צריך ועדת חקירה ממלכתית (""וח״ק ממלכתית"")",test2,author
+P0568,Ehud Barak,campaign,,,,llm_draft
+P0569,Ehud Barak,campaign,,,,llm_draft_unsure
+P0570,Ehud Barak,attack,,,,llm_draft
+P0571,Ehud Barak,campaign,1.0,"ט1 בשום מקום בעולם נאשם בשוחד לא יכול לפטר את היועץ המשפטי לממשלה שהחליט להעמידו לדין
+ט2 שר המשפטים ומבקר המדינה שנתניהו מינה פוגעים קשות בשלטון החוק
+ט3 בחירת בנימין נתניהו היא סכנה חמורה לדמוקרטיה ולישראל
+ט4 אסור להישאר בבית וחייבים לצאת להצביע
+ט5 חייבים לעצור את שלטון נתניהו",val,author
+P0572,Ehud Barak,attack,,,,llm_draft
+P0573,Ehud Barak,attack,1.0,"ט1 מאמרו של יוסי לוי הוא קריאת חובה
+ט2 יוסי לוי הוא איש מוכשר שהיה מעוזריו הקרובים של בנימין נתניהו
+ט3 יוסי לוי ואביחי מנדלבליט יודעים על מה מדובר בהתנהלות נתניהו
+ט4 מתרחש טירוף מערכות ובכוחו של הציבור לעצור אותו
+ט5 יש להתגייס ולהתאחד כדי לנצח",train,author
+P0574,Ehud Barak,attack,,,,llm_draft
+P0575,Ehud Barak,attack,,,,llm_draft
+P0576,Gabi Ashkenazi,policy,1.0,"ט1 גבי אשכנזי שולח החלמה מהירה לתינוקת ולאמה שנפצעו בדרך למרחב המוגן
+ט2 המחיר שמשלמים תושבי הדרום הוא בלתי נסבל
+ט3 הממשלה לא יכולה להתעלם עוד משגרת חייהם הבלתי אפשרית של תושבי העוטף והדרום
+ט4 על נתניהו לנסוע לדרום, להסתכל לתושבים בעיניים ולשים אותם בראש סדר העדיפויות",train,author
+P0577,Gabi Ashkenazi,campaign,1.0,"ט1 גבי אשכנזי ביקר הבוקר בבאר יעקב, רחובות וראשון לציון, יחד עם חברות הכנסת אורנה ברביבאי וקארין אלהרר
+ט2 גבי אשכנזי פגש אנשים שרוצים שינוי אמיתי, ראשי מטות מסורים ופעילים שנותנים הכל למען הניצחון
+ט3 ליכודניקים אומרים שנמאס להם, והפעם הם מצביעים כחול לבן
+ט4 גבי אשכנזי מודה על קבלת הפנים החמה, התגובות הטובות והתמיכה
+ט5 הניצחון קרוב מתמיד
+ט6 בבחירות הקודמות כחול לבן הביאה הישג מדהים
+ט7 ""חייבים להתקדם""
+ט8 ב-2/3 מביאים את הניצחון",test2,author
+P0578,Gabi Ashkenazi,policy,,,,llm_draft
+P0579,Gabi Ashkenazi,campaign,,,,llm_draft
+P0580,Gabi Ashkenazi,ceremonial,,,,llm_draft
+P0581,Gabi Ashkenazi,campaign,,,,llm_draft
+P0582,Gabi Ashkenazi,policy,,,,llm_draft
+P0583,Gabi Ashkenazi,campaign,,,,llm_draft
+P0584,Gabi Ashkenazi,policy,,,,llm_draft
+P0585,Gabi Ashkenazi,campaign,1.0,"ט1 גבי אשכנזי ומירב כהן הגיעו לפתיחת מטה כחול לבן בירושלים
+ט2 מטה כחול לבן בירושלים מורכב ממאות פעילים שמחויבים למטרה, דתיים וחילונים, ומכל קשת האוכלוסייה
+ט3 כחול לבן הביאה הישג משמעותי בירושלים בבחירות האחרונות
+ט4 הפעילים של כחול לבן הם הכוח והמנוע לניצחון",val,author
+P0586,Gabi Ashkenazi,campaign,,,,llm_draft
+P0587,Gabi Ashkenazi,campaign,,,,llm_draft
+P0588,Gabi Ashkenazi,campaign,,,,llm_draft
+P0589,Gabi Ashkenazi,campaign,1.0,"ט1 גבי אשכנזי סיכם יום מוצלח ברעננה, רמת גן ותל אביב
+ט2 גבי אשכנזי פגש את יצחקי, שלחם בחזית, ואת אולגה, שהעניק לה כרמטכ""ל את דרגות הקצונה
+ט3 האנשים שגבי אשכנזי פוגש הם התזכורת היומיומית למה שכחול לבן מייצגת
+ט4 מגיעה לכולנו ממשלה שתעבוד למען אזרחי מדינת ישראל",test2,author
+P0590,Gabi Ashkenazi,campaign,,,,llm_draft
+P0591,Gabi Ashkenazi,policy,,,,llm_draft_unsure
+P0592,Gabi Ashkenazi,campaign,,,,llm_draft_unsure
+P0593,Gabi Ashkenazi,policy,1.0,"ט1 שי אבוחצירה מוביל את עשיית מטה כחול לבן בחיפה ביד רמה
+ט2 כחול לבן תרכיב את הממשלה הבאה
+ט3 ממשלת כחול לבן תקדם את הקמת בית החולים החדש בקריית אתא שייתן מענה לתושבי הצפון
+ט4 ממשלת כחול לבן תוציא את המפעלים המזהמים ממפרץ חיפה תוך מתן פתרון לעובדים
+ט5 צריך להצביע לכחול לבן בבחירות ב-2 במרץ",train,author
+P0594,Gabi Ashkenazi,policy,,,,llm_draft
+P0595,Gabi Ashkenazi,ceremonial,1.0,"ט1 גבי אשכנזי השתתף בטקס האזכרה הממלכתי לזכר חללי אסון המסוקים
+ט2 אסון המסוקים הוא אחד מהאירועים המבצעיים הקשים ביותר שפקדו את צה״ל
+ט3 גבי אשכנזי מחזק ומחבק את המשפחות השכולות של חללי אסון המסוקים
+ט4 המשפחות השכולות בחרו בחיים ומתרגמות את כאבן וזיכרון הבנים לפעולות חינוך, הנצחה וזיכרון
+ט5 יהי זכר נופלי אסון המסוקים ברוך",train,author
+P0596,Gabi Ashkenazi,campaign,,,,llm_draft_unsure
+P0597,Gabi Ashkenazi,campaign,,,,llm_draft
+P0598,Gabi Ashkenazi,campaign,1.0,"ט1 כחול לבן באה להילחם על מדינה יהודית, דמוקרטית ובטוחה
+ט2 מדינת ישראל היא סיפור של ההורים, שחלמו, עלו והקימו מדינה
+ט3 אנשי כחול לבן הגנו על המדינה כל חייהם",test,author
+P0599,Gabi Ashkenazi,campaign,,,,llm_draft
+P0600,Gabi Ashkenazi,other,0.0,,test,author
+P0601,Gabi Ashkenazi,campaign,,,,llm_draft
+P0602,Gabi Ashkenazi,campaign,,,,llm_draft
+P0603,Gabi Ashkenazi,other,,,,llm_draft
+P0604,Gabi Ashkenazi,campaign,1.0,"ט1 פיתוח הנגב והגליל הוא אינטרס לאומי
+ט2 המטות של כחול לבן חזקים ונערכים במרץ לבחירות
+ט3 מדינת ישראל תקועה
+ט4 יש אווירה של שינוי
+ט5 כחול לבן תעבוד בשביל הציבור",train,author
+P0605,Gabi Ashkenazi,ceremonial,,,,llm_draft
+P0606,Gabi Ashkenazi,policy,,,,llm_draft_unsure
+P0607,Gabi Ashkenazi,campaign,,,,llm_draft
+P0608,Gabi Ashkenazi,campaign,,,,llm_draft
+P0609,Gabi Ashkenazi,campaign,1.0,"ט1 מבחירות לבחירות כחול לבן מתחזקת. 
+ט2 זה מאבק על פניה של המדינה.",dev,author
+P0610,Gabi Ashkenazi,campaign,,,,llm_draft
+P0611,Gabi Ashkenazi,policy,,,,llm_draft_unsure
+P0612,Gabi Ashkenazi,policy,1.0,"ט1 גבי אשכנזי מזועזע מהמקרים הגזעניים כלפי יוצאי אתיופיה בקריית מלאכי
+ט2 אמש שוטרים בתחנת קריית מלאכי הפעילו אלימות והשתמשו בביטויים גזעניים כלפי צעיר יוצא אתיופיה
+ט3 לא נדרשות מילים או אמפתיה אלא מעשים ברורים
+ט4 צריך לגלות אפס סובלנות לגזענות
+ט5 זו לא הבעיה של יוצאי אתיופיה, אלא סוגיה שצריכה להעסיק ולהטריד את כולנו
+ט6 יש לפתוח בחקירה מיידית",test2,author
+P0613,Gabi Ashkenazi,campaign,1.0,"ט1 בני וגבי הגיעו לשדרות לחזק את עוטף ישראל ולהביע הערכה לחיילי צה״ל שפועלים לשמירה על ביטחון התושבים באזור
+ט2 גבי חווה את הירי באשקלון ושדרות, התחושה הכללית של התושבים היא שמותר לירות על הדרום
+ט3  ניתן לשנות את המציאות הבלתי נסבלת הזאת.
+ט4 זו לא הפעם הראשונה שהאזרחים מתמודדים עם ארגוני טרור
+ט5 כחול לבן יעשו הכל כדי להחזיר את הביטחון לתושבי הדרום
+ט6 אפשר לספק בישראל תחושות ביטחון.",test,author
+P0614,Gabi Ashkenazi,other,,,,llm_draft
+P0615,Gabi Ashkenazi,other,,,,llm_draft_unsure
+P0616,Gabi Ashkenazi,campaign,1.0,"ט1 גבי אשכנזי חוגג יום הולדת בדרכים
+ט2 המסע של גבי אשכנזי ממשיך בצפון הארץ (כרמיאל, חדרה, חיפה, הקריות, ביר אל-מכסור), עם תמיכה אדירה, והסתכם בכנס עם מאות משתתפים
+ט3 גבי אשכנזי מודה לפעילים, לראשי המטות ולתושבים
+ט4 האנשים שפגש רוצים לראות כאן מדינה אחרת, מדינה ערכית עבור ילדינו ונכדינו
+ט5 עידן נתניהו הסתיים, ומרגישים את זה בשטח
+ט6 חורשים את השטח עד לניצחון",test2,author
+P0617,Gabi Ashkenazi,attack,,,,llm_draft
+P0618,Gabi Ashkenazi,attack,,,,llm_draft_unsure
+P0619,Gabi Ashkenazi,campaign,,,,llm_draft
+P0620,Gabi Ashkenazi,campaign,,,,llm_draft
+P0621,Gabi Ashkenazi,campaign,,,,llm_draft
+P0622,Gabi Ashkenazi,campaign,,,,llm_draft
+P0623,Gabi Ashkenazi,campaign,1.0,"ט1 האדם הקרוב ביותר לנתניהו אומר- שעל המזרחים עובדת רק שנאה
+ט2 גבי אשכנזי מזרחי, והוא עומד פה בשם התקווה, אהבת ישראל, החברות והרעות
+ט3 כחול לבן לא תתן לשנאה ולגזענות לנצח",test,author
+P0624,Gabi Ashkenazi,campaign,,,,llm_draft
+P0625,Gabi Ashkenazi,campaign,,,,llm_draft
+P0626,Gabi Ashkenazi,campaign,,,,llm_draft
+P0627,Gabi Ashkenazi,campaign,,,,llm_draft
+P0628,Itamar Ben-Gvir,policy,,,,llm_draft_unsure
+P0629,Itamar Ben-Gvir,other,,,,llm_draft
+P0630,Itamar Ben-Gvir,attack,,,,llm_draft
+P0631,Itamar Ben-Gvir,attack,1.0,"ט1 הפרקליטות נמצאת ""בפשיטת רגל מוסרית""
+ט2 ההחלטה להגיע להסדר טיעון עם מי שהרג תינוקת יהודייה תזמין את המקרה הבא
+ט3 דמה של התינוקת זול בעיני הפרקליטות
+ט4 העונש של שישה חודשי מאסר בלבד לפושע הוא ""פשע במלוא מובן המילה""
+ט5 צריך ""ניקוי אורוות"" משמעותי בפרקליטות
+ט6 העיקרון המנחה של הפרקליטות צריך להיות שדם יהודי אינו הפקר",test3,llm_draft_checked_by_author
+P0632,Itamar Ben-Gvir,campaign,1.0,"ט1 בנט ושקד - בעד תוכנית טראמפ, אבל גם נגדה. נתניהו - בעד למוטט את שלטון החמאס, אבל גם נגד. דרעי - בעד אוסלו, אבל גם נגד. גפני - בעד ההתיישבות היהודית ביו""ש, אבל גם נגד
+ט2 עוצמה יהודית לא ""מערבבת"" את המצביעים",test,author
+P0633,Itamar Ben-Gvir,campaign,1.0,ט1 נמאס מהמצב הקיים,train,author
+P0634,Itamar Ben-Gvir,policy,,,,llm_draft_unsure
+P0635,Itamar Ben-Gvir,campaign,0.0,,accept,author
+P0636,Itamar Ben-Gvir,policy,,,,llm_draft
+P0637,Itamar Ben-Gvir,policy,,,,llm_draft_unsure
+P0638,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0639,Itamar Ben-Gvir,policy,,,,llm_draft_unsure
+P0640,Itamar Ben-Gvir,policy,1.0,"ט1 משרד הביטחון בראשות בנט מנהל מדיניות רופסת
+ט2 צריך לעבור מיד ליד קשה נגד הטרור, אחרת ייפגעו אזרחים וחיילים
+ט3 חיזוק לחיילי גולני ואיחולי רפואה שלמה לפצועי הפיגוע בירושלים",test,author
+P0641,Itamar Ben-Gvir,attack,,,,llm_draft_unsure
+P0642,Itamar Ben-Gvir,other,1.0,"ט1 ""זו לא הכיפה, זה הלב""",test2,author
+P0643,Itamar Ben-Gvir,policy,,,,llm_draft_unsure
+P0644,Itamar Ben-Gvir,other,,,,llm_draft_unsure
+P0645,Itamar Ben-Gvir,attack,,,,llm_draft
+P0646,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0647,Itamar Ben-Gvir,attack,,,,llm_draft
+P0648,Itamar Ben-Gvir,attack,,,,llm_draft
+P0649,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0650,Itamar Ben-Gvir,policy,1.0,"ט1 ההחלטה של בית המשפט להכשיר את היבא יזבק אינה מפתיעה
+ט2 שרי המשפטים הקודמים עשו רק שינויים קוסמטיים במערכת המשפט",train,author
+P0651,Itamar Ben-Gvir,ceremonial,,,,llm_draft_unsure
+P0652,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0653,Itamar Ben-Gvir,attack,1.0,"ט1 בג""ץ פסל את ד""ר מיכאל בן ארי ואישר את חברת הכנסת היבא יזבק
+ט2 חברת הכנסת היבא יזבק תומכת בטרור",train,author
+P0654,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0655,Itamar Ben-Gvir,policy,1.0,"ט1 ההחלטה של עיריית תל אביב למנוע הצבת דוכני תפילין סמוך לבתי ספר בעיר כואבת במיוחד לאיתמר בן גביר כיהודי חוזר בתשובה
+ט2 אין מה לפחד מהפצה של עוד יהדות ברחבי העיר, וחולדאי לא צריך לחשוש מעוד יהודי שחזר בתשובה
+ט3 זכינו להקים כאן מדינה יהודית אחרי אלפי שנות גלות, וארץ ישראל היא לא אירופה
+ט4 אין שום בעיה שנערים יניחו בבוקר תפילין מרצונם החופשי, ומר חולדאי לא צריך להיאבק בזה",test2,author
+P0656,Itamar Ben-Gvir,policy,,,,llm_draft_unsure
+P0657,Itamar Ben-Gvir,attack,,,,llm_draft_unsure
+P0658,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0659,Itamar Ben-Gvir,attack,1.0,"ט1 אמו של איתמר בן גביר הייתה באצ""ל, נעצרה על ידי הבריטים והייתה קצינה בצה""ל, כשהוריו של נפתלי בנט היו בארה""ב
+ט2 אביו של איתמר בן גביר לחם בכל מערכות ישראל והוריו חינכו לעשות למען המדינה
+ט3 נפתלי בנט תקף ופגע שוב באיתמר בן גביר, לאחר שהיה שותף ל""תקיעת סכין בגב"" יחד עם הרב פרץ
+ט4 איתמר בן גביר נאבק כל חייו למען מדינת ישראל וימשיך לעשות כך
+ט5 נפתלי בנט משקר ומכפיש כדי לקרוץ לכחול לבן ולהתמודד עם נטישת מצביעים מימינה בסקרים",val,author
+P0660,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0661,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0662,Itamar Ben-Gvir,campaign,1.0,"ט1 כולם נמצאים בלחץ
+ט2 איתמר בן גביר ומפלגתו מתקרבים לניצחון",train,author
+P0663,Itamar Ben-Gvir,other,,,,llm_draft_unsure
+P0664,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0665,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0666,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0667,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0668,Itamar Ben-Gvir,campaign,1.0,עוצמה יהודית ממשיכה להתחזק בכל הסקרים,accept,author
+P0669,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0670,Itamar Ben-Gvir,other,,,,llm_draft
+P0671,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0672,Itamar Ben-Gvir,campaign,1.0,ט1 בלי עוצמה יהודית יהיו בחירות בפעם הרביעית,test2,author
+P0673,Itamar Ben-Gvir,attack,,,,llm_draft
+P0674,Itamar Ben-Gvir,attack,,,,llm_draft
+P0675,Itamar Ben-Gvir,attack,1.0,"ט1 נפתלי בנט הכפיש את איתמר בן גביר, ו""ישלם"" על כך
+ט2 נפתלי בנט מקפיד להוציא את דיבתו של איתמר בן גביר רעה בכל מקום, במטרה מכוונת להשחיר את דמותו ולהציג אותו כמי שנלחם במוסדות המדינה, בחיילי צה""ל ובמשטרה
+ט3 איתמר בן גביר נלחם במשך שנים ארוכות למען מדינת ישראל",test2,author
+P0676,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0677,Itamar Ben-Gvir,campaign,1.0,"ט1 הצבעה לעוצמה יהודית תמנע בחירות בפעם הרביעית
+ט2 עוצמה יהודית ממשיכים להתחזק",test,author
+P0678,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0679,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0680,Itamar Ben-Gvir,ceremonial,1.0,"ט1 יהיה אירוע גאווה יהודית בתל אביב, יום שישי ב11 בבוקר בשוק התקווה",accept,author
+P0681,Itamar Ben-Gvir,attack,1.0,"ט1 איתמר בן גביר אינו מבזבז קולות
+ט2 הצבעה לליכוד, לימינה, לש""ס ולאגודת ישראל היא בזבוז קולות
+ט3 הצבעה לליכוד, לימינה, לש""ס ולאגודת ישראל תוביל ישירות לבחירות רביעיות",val,author
+P0682,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0683,Itamar Ben-Gvir,campaign,1.0,"ט1 הבחירה בבחירות היא בין עוצמה יהודית ליריביה (""זה או אנחנו או הם"")
+ט2 צריך להצביע לעוצמה יהודית (""נץ"") בקלפי",train,author
+P0684,Itamar Ben-Gvir,attack,,,,llm_draft
+P0685,Itamar Ben-Gvir,other,,,,llm_draft_unsure
+P0686,Itamar Ben-Gvir,ceremonial,1.0,"ט1 יום הירצחו של אברהם יאיר שטרן (האירוע)
+ט2 שטרן לא היה מוכן לוותר על חלקים מהארץ, לא למדינה ערבית ולא לאוטונומיה
+ט3 בן גביר מתחייב להמשיך את המאבק על שלמות הארץ, העם והתורה
+ט4 צריך להצטרף לעוצמה יהודית כדי להציל את גוש הימין",accept2,author
+P0687,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0688,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0689,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0690,Itamar Ben-Gvir,campaign,1.0,"ט1 עוצמה יהודית פתחה את הבוקר בעלייה בסקרים
+ט2 צריך לתמוך בחופש להיות יהודים בארץ ישראל",val,author
+P0691,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0692,Itamar Ben-Gvir,other,0.0,,test,author
+P0693,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0694,Itamar Ben-Gvir,campaign,1.0,"ט1 היריבים הפוליטיים ילכו עם השמאל ומוכנים לשבת בממשלה עם מרצ
+ט2 בבחירות האלה יש רק מפלגה אחת שאפשר לסמוך עליה שלא תקים ממשלה עם גנץ, לפיד ומרצ",val,author
+P0695,Itamar Ben-Gvir,attack,,,,llm_draft_unsure
+P0696,Itamar Ben-Gvir,campaign,0.0,,train,author
+P0697,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0698,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0699,Itamar Ben-Gvir,campaign,0.0,,train,author
+P0700,Itamar Ben-Gvir,attack,,,,llm_draft
+P0701,Itamar Ben-Gvir,policy,,,,llm_draft
+P0702,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0703,Itamar Ben-Gvir,policy,,,,llm_draft
+P0704,Itamar Ben-Gvir,campaign,,,,llm_draft_unsure
+P0705,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0706,Itamar Ben-Gvir,attack,,,,llm_draft
+P0707,Itamar Ben-Gvir,policy,,,,llm_draft_unsure
+P0708,Itamar Ben-Gvir,policy,1.0,"ט1 איתמר בן גביר הציב תנאים לראש הממשלה
+ט2 איתמר בן גביר ומפלגתו אינם רוצים כסף ותפקידים, אלא רק לממש מדיניות ימין אמיתית
+ט3 מוטל בספק האם בנימין נתניהו יסכים לתנאים ובאמת רוצה ממשלת ימין",train,author
+P0709,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0710,Itamar Ben-Gvir,campaign,,,,llm_draft_unsure
+P0711,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0712,Itamar Ben-Gvir,campaign,,,,llm_draft_unsure
+P0713,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0714,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0715,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0716,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0717,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0718,Itamar Ben-Gvir,campaign,,,,llm_draft
+P0719,Itamar Ben-Gvir,campaign,0.0,,train,author
+P0720,Itzik Shmuli,attack,1.0,"ט1 נתניהו טס ליעד הבא במימון ציבורי כדי לסדר לעצמו תפאורה
+ט2 מחלקות פנימיות נמצאות ב-140% תפוסה
+ט3 קשישים קיבלו תוספת עלובה של 6 שקלים לקצבה
+ט4 הממשלה סידרה לתושבי עוטף עזה גיהנום
+ט5 'לא קמפיין - החיים עצמם'",dev,author
+P0721,Itzik Shmuli,policy,,,,llm_draft
+P0722,Itzik Shmuli,policy,1.0,"ט1 משרד האוצר צריך להתבייש
+ט2 משרד האוצר רוצה לסגור את הגירעון של המדינה על חשבון ההזנה של הילדים הרעבים
+ט3 משרד האוצר דיווח בינואר על עודפים בתקציב המדינה של 4 מיליארד ש""ח, אך טען בוועדה שאין לו 30 מיליון ש""ח כדי להבטיח הזנה של משפחות וילדים עניים
+ט4 הממשלה ניתקה לחלשים ביותר את בלון החמצן
+ט5 איציק שמולי יזם את הדיון ונאבק כבר 8 שבועות ללא כוונה לוותר עד שיימצא התקציב
+ט6 אי אפשר לומר לילדים הרעבים שיתאפקו עם הרעב עד שיסתיימו הבחירות",val,author
+P0723,Itzik Shmuli,policy,,,,llm_draft
+P0724,Itzik Shmuli,other,,,,llm_draft_unsure
+P0725,Itzik Shmuli,policy,,,,llm_draft
+P0726,Itzik Shmuli,attack,,,,llm_draft_unsure
+P0727,Itzik Shmuli,other,,,,llm_draft_unsure
+P0728,Itzik Shmuli,ceremonial,,,,llm_draft_unsure
+P0729,Itzik Shmuli,policy,,,,llm_draft
+P0730,Itzik Shmuli,other,,,,llm_draft_unsure
+P0731,Itzik Shmuli,attack,,,,llm_draft_unsure
+P0732,Itzik Shmuli,other,0.0,,accept2,author
+P0733,Itzik Shmuli,policy,,,,llm_draft_unsure
+P0734,Itzik Shmuli,campaign,1.0,"ט1 יהודית עמדי נתנה לשמולי סיר קובה חמוסטה כאות תודה על נאום בחירות בביתה
+ט2 הנאום היה מושקע ומשכנע",test,author
+P0735,Itzik Shmuli,policy,1.0,"ט1 ביבי נתניהו נזכר רק אחרי עשר שנים בשלטון ביוקר המזון
+ט2 בישראל יש יוקר חינוך, דיור ומחייה
+ט3 יוקר המחיה בישראל הוא תוצאה של מדיניות ולא טעות
+ט4 נתניהו לא עשה דבר למען הזוגות הצעירים ובנושאים החברתיים בעשר שנות שלטונו
+ט5 הבטחות הבחירות של נתניהו אינן אמינות
+ט6 נתניהו צריך לפנות את מקומו לאחרים כי מה שלא עשה עשור כבר לא יעשה",train,author
+P0736,Itzik Shmuli,policy,,,,llm_draft
+P0737,Itzik Shmuli,policy,,,,llm_draft
+P0738,Itzik Shmuli,policy,,,,llm_draft
+P0739,Itzik Shmuli,policy,,,,llm_draft
+P0740,Itzik Shmuli,policy,,,,llm_draft_unsure
+P0741,Itzik Shmuli,policy,1.0,"ט1 מפעלים נסגרים גם בגלל מדיניות כלכלית קיצונית של הליכוד והימין הכלכלי
+ט2 הפתרון של הליכוד והימין הכלכלי לסגירת מפעלים הוא לשלוח מובטלים לנסוע 150 ק""מ הלוך ושוב כדי לשטוף כלים
+ט3 הליכוד והימין הכלכלי הם חזירים ומנותקים
+ט4 ההבטחה לשכר של 12 אלף שקל אינה מציאותית",val,author
+P0742,Itzik Shmuli,ceremonial,,,,llm_draft_unsure
+P0743,Itzik Shmuli,policy,,,,llm_draft
+P0744,Itzik Shmuli,attack,1.0,"ט1 היריב נהנה מארוחות פאר מושחתות ומנוכרות במימון של אחרים
+ט2 היריב אינו מייצג באמת את ״ישראל השנייה״
+ט3 עומק הסכנה בהתנהלות היריב הוא כעומק ההשחתה שלו",train,author
+P0745,Itzik Shmuli,attack,1.0,ט1 המנותקים נמאסו,train,author
+P0746,Merav Michaeli,policy,,,,llm_draft_unsure
+P0747,Merav Michaeli,policy,1.0,"ט1 פקודת המסים (גבייה) המנדטורית מאפשרת עיקול חשבונות בנק באופן מקומם ובלתי ראוי למדינה דמוקרטית
+ט2 הפקודה מאפשרת למדינה לגבות כספים ללא התחשבות ובאמצעות חברות גבייה פרטיות
+ט3 מרב מיכאלי נאבקת שנים לביטול פקודת המסים (גבייה) והגבייה המנהלית
+ט4 יש לבטל את פקודת המסים (גבייה) ולהחליפה במנגנון מודרני והוגן
+ט5 יש לגבות חובות בצורה שאינה בריונית ושלא פוגעת בחייבות ובחייבים, בייחוד מעוטי יכולת
+ט6 בזכות חוק שמרב מיכאלי העבירה, משרדי ממשלה ורשויות מקומיות הפסיקו להשתמש בפקודה ובחברות גבייה פרטיות ועברו לרשות האכיפה והגבייה
+ט7 הדרך לביטול פקודת המסים (גבייה) עוד ארוכה
+ט8 ביחד ננצח במאבק לביטול פקודת המסים (גבייה)",train,author
+P0748,Merav Michaeli,policy,,,,llm_draft
+P0749,Merav Michaeli,other,,,,llm_draft_unsure
+P0750,Merav Michaeli,campaign,,,,llm_draft
+P0751,Merav Michaeli,policy,,,,llm_draft
+P0752,Merav Michaeli,campaign,1.0,"ט1 מהפכה יכולה להגיע גם בצורה של ועדה
+ט2 אין סיבה להמשיך להתלבט וצריך להצביע למרב מיכאלי / מפלגת העבודה",val,author
+P0753,Merav Michaeli,policy,1.0,"ט1 מי שרוצה להניח תפילין יכול להניח (""בכיף, תניחו"")
+ט2 צריך חופש דת",test3,llm_draft_checked_by_author
+P0754,Merav Michaeli,campaign,1.0,ט1 לעשות את הדבר הפשוט והנכון ימלא את הציבור באופטימיות,train,author
+P0755,Miri Regev,ceremonial,,,,llm_draft_unsure
+P0756,Miri Regev,attack,1.0,"ט1 הפרקליטות נוהגת באופן של רדיפה כלפי נתניהו בזה שהגישו בהיסטריה כתבי אישום
+ט2 נתניהו עושה הסטוריה
+ט3 בפרקלטיות יש מי שרוצה לחבל בהסטוריה שנתניהו עושה",test,author
+P0757,Miri Regev,ceremonial,,,,llm_draft_unsure
+P0758,Miri Regev,attack,,,,llm_draft_unsure
+P0759,Miri Regev,attack,1.0,"ט1 כחול לבן הסיתו נגד החרד״לים עם קמפיין החרדל
+ט2 בקמפיין הקטשופ תהיה הסתה נגד אוכלוסיה נוספת",accept,author
+P0760,Miri Regev,attack,1.0,ט1 כחול לבן לא החליטו מה הם,train,author
+P0761,Miri Regev,campaign,,,,llm_draft
+P0762,Miri Regev,campaign,1.0,"ט1 יש מומנטום מהפריימריז
+ט2 הליכוד ינצח
+ט3 צריך לצאת מהאדישות ולהצביע ליכוד",test,author
+P0763,Miri Regev,campaign,,,,llm_draft
+P0764,Miri Regev,other,,,,llm_draft
+P0765,Miri Regev,campaign,,,,llm_draft
+P0766,Miri Regev,campaign,,,,llm_draft
+P0767,Miri Regev,campaign,,,,llm_draft
+P0768,Miri Regev,campaign,,,,llm_draft
+P0769,Miri Regev,campaign,,,,llm_draft
+P0770,Miri Regev,campaign,,,,llm_draft
+P0771,Miri Regev,campaign,1.0,ט1 אם יוצאים להצביע - מנצחים,accept2,author
+P0772,Miri Regev,campaign,1.0,ט1 אם יוצאים להצביע מנצחים,val,author
+P0773,Miri Regev,campaign,,,,llm_draft
+P0774,Miri Regev,ceremonial,,,,llm_draft
+P0775,Miri Regev,campaign,,,,llm_draft
+P0776,Miri Regev,campaign,,,,llm_draft
+P0777,Miri Regev,attack,,,,llm_draft
+P0778,Miri Regev,campaign,,,,llm_draft
+P0779,Miri Regev,campaign,,,,llm_draft
+P0780,Miri Regev,attack,1.0,ט1 הבוז של יועז הנדל כלפי ציבור שלם נחשף,accept,author
+P0781,Miri Regev,attack,,,,llm_draft
+P0782,Miri Regev,campaign,,,,llm_draft
+P0783,Miri Regev,campaign,,,,llm_draft
+P0784,Miri Regev,attack,,,,llm_draft
+P0785,Miri Regev,other,1.0,ט1 כדאי לאכול תמר היום,train,author
+P0786,Miri Regev,campaign,,,,llm_draft
+P0787,Miri Regev,campaign,1.0,"ט1 רק ליכוד גדול יקים ממשלה וימנע בחירות רביעיות
+ט2 רק ליכוד גדול ימנע ממשלה של אחמד טיבי עם גנץ",accept,author
+P0788,Miri Regev,campaign,,,,llm_draft
+P0789,Miri Regev,campaign,,,,llm_draft
+P0790,Miri Regev,campaign,,,,llm_draft
+P0791,Miri Regev,attack,,,,llm_draft
+P0792,Miri Regev,campaign,1.0,"ט1 רק ליכוד גדול יקים ממשלה
+ט2 רק ליכוד גדול ימנע בחירות רביעיות
+ט3 רק ליכוד גדול ימנע ממשלה של אחמד טיבי עם גנץ",train,author
+P0793,Miri Regev,campaign,1.0,"ט1 רק ליכוד גדול יקים ממשלה
+ט2 רק ליכוד גדול ימנע בחירות רביעיות
+ט3 רק ליכוד גדול ימנע ממשלה של אחמד טיבי עם גנץ
+ט4 צריך להצביע לליכוד (""רק ליכוד גדול"")",test2,author
+P0794,Miri Regev,campaign,,,,llm_draft
+P0795,Miri Regev,campaign,1.0,ט1 מירי רגב הספיקה להכין קוסקוס בין כנס לכנס,train,author
+P0796,Miri Regev,other,,,,llm_draft_unsure
+P0797,Miri Regev,other,,,,llm_draft
+P0798,Miri Regev,campaign,,,,llm_draft
+P0799,Miri Regev,ceremonial,,,,llm_draft_unsure
+P0800,Miri Regev,campaign,,,,llm_draft
+P0801,Miri Regev,attack,,,,llm_draft
+P0802,Miri Regev,campaign,,,,llm_draft
+P0803,Miri Regev,campaign,,,,llm_draft
+P0804,Miri Regev,campaign,1.0,ט1 חשיפת ההקלטות של אשכנזי-מנדלבליט מחייבת פתיחת חקירה מחודשת של כל הפרשה,test2,author
+P0805,Miri Regev,other,1.0,"ט1 נבחרת הליכוד בהובלת נתניהו ורעייתו הגיעה למשחק בית""ר ירושלים נגד הפועל ת""א (האירוע)
+ט2 יאללה בית""ר",accept2,author
+P0806,Miri Regev,other,,,,llm_draft
+P0807,Miri Regev,campaign,,,,llm_draft
+P0808,Miri Regev,campaign,,,,llm_draft
+P0809,Miri Regev,campaign,,,,llm_draft
+P0810,Miri Regev,campaign,,,,llm_draft
+P0811,Miri Regev,attack,1.0,"ט1 רון חולדאי מונע מיהודים להניח תפילין ברחובות תל אביב
+ט2 הבחירות האלה הן בין הליכוד ותומכיו לבין ישראלים שמנותקים מהקשר העמוק של מסורת ישראל
+ט3 יהודים נשאו את התפילין לכל מקום לאורך אלפי שנים, גם ברדיפות, בפוגרומים ובפרעות
+ט4 דווקא בישראל יש מי שמנסה ""למחוק את היהודי שבתוכנו""
+ט5 צריך לצאת להצביע לליכוד
+ט6 הליכוד ותומכיו ישמרו יחד על המדינה היהודית וישימו סוף ל""מעשים אנטי דמוקרטים""",test3,llm_draft_checked_by_author
+P0812,Miri Regev,attack,,,,llm_draft
+P0813,Miri Regev,campaign,,,,llm_draft_unsure
+P0814,Miri Regev,campaign,1.0,"ט1 רק ליכוד גדול יקים ממשלה
+ט2 רק ליכוד גדול ימנע בחירות רביעיות
+ט3 רק ליכוד גדול ימנע ממשלה של אחמד טיבי עם בני גנץ",val,author
+P0815,Miri Regev,attack,1.0,"ט1 אופירה וברקוביץ' עשו לאשכנזי חיים קלים, כמו לכל בכירי כחול לבן
+ט2 אשכנזי צריך להסיר את צו איסור הפרסום מההקלטות והתמלילים בפרשת הרפז
+ט3 (עקיצה) השיחות עם אשתו יכולות להישאר חסויות",dev,author
+P0816,Miri Regev,campaign,,,,llm_draft
+P0817,Miri Regev,campaign,,,,llm_draft
+P0818,Miri Regev,other,,,,llm_draft
+P0819,Miri Regev,policy,,,,llm_draft_unsure
+P0820,Miri Regev,campaign,,,,llm_draft
+P0821,Miri Regev,campaign,,,,llm_draft
+P0822,Miri Regev,attack,,,,llm_draft
+P0823,Miri Regev,campaign,,,,llm_draft
+P0824,Miri Regev,campaign,,,,llm_draft
+P0825,Miri Regev,campaign,,,,llm_draft
+P0826,Miri Regev,attack,,,,llm_draft
+P0827,Miri Regev,attack,,,,llm_draft
+P0828,Miri Regev,campaign,,,,llm_draft
+P0829,Miri Regev,campaign,0.0,,train,author
+P0830,Miri Regev,ceremonial,,,,llm_draft
+P0831,Miri Regev,campaign,1.0,"ט1 רק ליכוד גדול יקים ממשלה
+ט2 רק ליכוד גדול ימנע בחירות רביעיות
+ט3 רק ליכוד גדול ימנע ממשלה של אחמד טיבי עם גנץ
+ט4 צריך להצביע לליכוד (""רק ליכוד גדול"")",test2,author
+P0832,Miri Regev,campaign,,,,llm_draft_unsure
+P0833,Miri Regev,attack,,,,llm_draft
+P0834,Miri Regev,campaign,,,,llm_draft
+P0835,Miri Regev,attack,1.0,"ט1 טוב שנתן אשל הבין את הטעות שעשה והתנצל על דבריו
+ט2 דבריו של נתן אשל לא היו ראויים ואין להם מקום
+ט3 נתן אשל מייצג רק את עצמו וראש הממשלה נתניהו גינה את דבריו
+ט4 כחול לבן מתבטאת פעם אחר פעם באמירות אנטי מזרחיות
+ט5 כחול לבן היא מפלגה אליטיסטית וגזענית שמתנשאת על המזרחים ועל הפריפריה
+ט6 במפלגת העבודה ובכחול לבן לא סופרים את המזרחים
+ט7 מירי רגב היא נציגה אותנטית של המזרחים בליכוד
+ט8 המזרחים צריכים לצאת ולהצביע לליכוד כדי לאפשר לו להמשיך להוביל שינויים",train,author
+P0836,Moshe Bogie Ya'alon,other,0.0,,test,author
+P0837,Moshe Bogie Ya'alon,policy,1.0,"ט1 משה יעלון הגיע שוב לאשקלון כדי להזדהות עם תושבי אשקלון
+ט2 משה יעלון מוחה על ההחלטה שלא להביא לאישור מיידי בממשלה את הקצאת התקציב למיגון השכונות הדרומיות
+ט3 חייבים להחזיר את ההרתעה ולהשיב את הביטחון
+ט4 משה יעלון סייר באשדוד ופגש המון אזרחים שרוצים שינוי ו""פשוט רוצים להתקדם""
+ט5 משה יעלון מודה על התמיכה
+ט6 שבת שלום",test2,author
+P0838,Moshe Bogie Ya'alon,policy,,,,llm_draft
+P0839,Moshe Bogie Ya'alon,attack,,,,llm_draft
+P0840,Moshe Bogie Ya'alon,campaign,1.0,"ט1 ""חייבים להתקדם""",test3,llm_draft_checked_by_author
+P0841,Moshe Bogie Ya'alon,attack,,,,llm_draft_unsure
+P0842,Moshe Bogie Ya'alon,other,,,,llm_draft
+P0843,Moshe Bogie Ya'alon,campaign,,,,llm_draft
+P0844,Moshe Bogie Ya'alon,policy,,,,llm_draft
+P0845,Moshe Bogie Ya'alon,campaign,1.0,"ט1 ""חייבים להתקדם"" – גם בבריאות",test2,author
+P0846,Moshe Bogie Ya'alon,campaign,,,,llm_draft
+P0847,Moshe Bogie Ya'alon,campaign,1.0,"ט1 העם רוצה שינוי
+ט2 האזרחים רוצים מנהיגים שידאגו להם ולא פוליטיקאים שדואגים לעצמם
+ט3 הגיע הזמן למנהיגות אחרת
+ט4 צריך להצביע כחול לבן, כי חייבים שינוי והכרעה",accept2,author
+P0848,Moshe Bogie Ya'alon,attack,1.0,ט1 אפילו בגין כבר לא מצביע מח״ל,accept,author
+P0849,Moshe Bogie Ya'alon,campaign,,,,llm_draft_unsure
+P0850,Moshe Bogie Ya'alon,campaign,,,,llm_draft
+P0851,Moshe Bogie Ya'alon,campaign,,,,llm_draft
+P0852,Moshe Bogie Ya'alon,campaign,,,,llm_draft
+P0853,Moshe Bogie Ya'alon,policy,,,,llm_draft_unsure
+P0854,Moshe Bogie Ya'alon,policy,,,,llm_draft
+P0855,Moshe Bogie Ya'alon,campaign,1.0,"ט1 משה יעלון ואנשי כחול לבן מסיירים בארץ כדי לפגוש ולהקשיב לציבור
+ט2 יכול וצריך להיות פה אחרת, וכחול לבן יפעלו לשם כך
+ט3 ב-2.3 צריך לבחור בכחול לבן
+ט4 השינוי תלוי בציבור הבוחרים
+ט5 חייבים להתקדם",train,author
+P0856,Moshe Bogie Ya'alon,ceremonial,,,,llm_draft
+P0857,Moshe Bogie Ya'alon,policy,,,,llm_draft
+P0858,Moshe Bogie Ya'alon,campaign,,,,llm_draft
+P0859,Moshe Bogie Ya'alon,policy,,,,llm_draft
+P0860,Moshe Bogie Ya'alon,campaign,1.0,"ט1 משה יעלון פוגש את הציבור בכל רחבי המדינה ומרגיש את הצימאון שלו לשינוי
+ט2 משה יעלון מקשיב לציבור
+ט3 הגיע הזמן למנהיגות אחרת, שאכפת לה מהציבור ושתעבוד בשבילו
+ט4 זוהי ""שעת חירום לישראל""
+ט5 השינוי קרוב והוא תלוי רק בבוחרים
+ט6 ב-2.3 מכריעים
+ט7 ""חייבים להתקדם""",test3,llm_draft_checked_by_author
+P0861,Moshe Bogie Ya'alon,campaign,1.0,"ט1 משה יעלון וכחול לבן היו ביום שישי בחדרה ובפרדס חנה, ""יום חזק נוסף"" בשטח
+ט2 משה יעלון מודה על התמיכה וקבלת הפנים החמה
+ט3 ב-2.3 מכריעים ומנצחים
+ט4 הגיע הזמן למנהיגות אחרת שתדאג לציבור ותעבוד בשבילו
+ט5 שבת שלום",test3,llm_draft_checked_by_author
+P0862,Moshe Bogie Ya'alon,campaign,,,,llm_draft_unsure
+P0863,Moshe Bogie Ya'alon,attack,,,,llm_draft
+P0864,Moshe Bogie Ya'alon,campaign,1.0,"ט1 בבחירות האלה מכריעים (""הפעם מכריעים!"")
+ט2 ""חייבים להתקדם""",test3,llm_draft_checked_by_author
+P0865,Moshe Bogie Ya'alon,policy,,,,llm_draft
+P0866,Moshe Bogie Ya'alon,policy,,,,llm_draft
+P0867,Moshe Bogie Ya'alon,ceremonial,1.0,"ט1 בוגי היה בביקור הזדהות עם תושבי גוש חלב
+ט2 ישנם ארועי אלימות שערביי הכפר סובלים ממנה
+ט3 יש לגנותם ולמנוע המשך התופעה המסוכנת הזו בעתיד בכל דרך חוקית
+ט4 בוגי היה בכנס המנהיגות לזכרו של רס״ן איתן בלחסן הי״ד במכללת תל חי
+ט5 בוגי מקפיד להגיע בכל שנה לטקסט
+ט6 המטרה של ההגעה לטקס היא לזכור ולהמשיך לחנך למנהיגות ערכית של דוגמא אישית
+ט7 בוגי יצא למפגש עם ראשי המטות של ׳כחול לבן׳ באזור הצפון
+ט8 בוגי מצא את ראשי מטות כחול לבן נחושים וחדורי מוטיבציה להביא להכרעה ולנצח באופן חד וברור ב-2.3 כדי להחזיר את המדינה למסילה.
+ט9 בוגי יצא לכפר כמא, לכנס עם רבים מחברינו הצ׳רקסים
+ט10 החברים הצרקסים שאיתם בוגי נפגש הם תומכי ׳כחול לבן׳, המייחלים לשינוי ופועלים עמנו להשגתו.
+ט11 לבוגי היה יום גדוש
+ט12 בוגי היה בבוסתן הגליל עם אחינו לוחמי וקציני צד״ל
+ט13 אותם אנשים שבוגי נפגש הם לוחמים שלחמו עמנו שנים ארוכות בלבנון  רעים לנשק
+ט14 גם בשביל אותם לוחמים חשוב שננצח
+ט15 הגיע זמן ׳כחול לבן׳",dev,author
+P0868,Moshe Bogie Ya'alon,campaign,,,,llm_draft
+P0869,Moshe Bogie Ya'alon,campaign,,,,llm_draft
+P0870,Moshe Bogie Ya'alon,attack,,,,llm_draft
+P0871,Moshe Bogie Ya'alon,campaign,,,,llm_draft
+P0872,Moshe Bogie Ya'alon,campaign,1.0,"ט1 משה יעלון ואנשיו ""חורשים את הארץ"", פוגשים את הציבור בשטח ומקשיבים לו
+ט2 הציבור נותן להם ""חיבוק תמיכה חזק של תקווה לישראל""
+ט3 כחול לבן ערוכים ונחושים להכריע ב-2.3
+ט4 צריך להצביע לכחול לבן (""הגיע זמן כחול לבן"")",test3,llm_draft_checked_by_author
+P0873,Moshe Bogie Ya'alon,campaign,,,,llm_draft
+P0874,Moshe Bogie Ya'alon,attack,,,,llm_draft
+P0875,Moshe Bogie Ya'alon,attack,,,,llm_draft_unsure
+P0876,Moshe Bogie Ya'alon,campaign,,,,llm_draft
+P0877,Moshe Bogie Ya'alon,campaign,,,,llm_draft
+P0878,Moshe Bogie Ya'alon,other,,,,llm_draft
+P0879,Moshe Bogie Ya'alon,campaign,1.0,"ט1 יש צימאון לשינוי
+ט2 יש צורך בהכרעה בקלפי
+ט3 זו שעת חירום לישראל
+ט4 בחירה באחריות תחזיר את ישראל למסילה
+ט5 כחול לבן היא האלטרנטיבה השלטונית היחידה
+ט6 צריך לבחור בכחול לבן",test,author
+P0880,Moshe Bogie Ya'alon,campaign,,,,llm_draft
+P0881,Moshe Bogie Ya'alon,campaign,1.0,"ט1 מנדט אחד יותר ""והוא יישאר""",test2,author
+P0882,Moshe Bogie Ya'alon,attack,,,,llm_draft
+P0883,Moshe Bogie Ya'alon,campaign,,,,llm_draft
+P0884,Moshe Bogie Ya'alon,campaign,,,,llm_draft_unsure
+P0885,Moshe Bogie Ya'alon,campaign,1.0,"ט1 ""חייבים להתקדם, חייבים להכריע""
+ט2 חייבים להחזיר את המדינה ""למסילה""
+ט3 צריך להצביע כחול לבן ב-2.3",test3,llm_draft_checked_by_author
+P0886,Moshe Bogie Ya'alon,attack,,,,llm_draft
+P0887,Moshe Bogie Ya'alon,campaign,,,,llm_draft
+P0888,Moshe Bogie Ya'alon,campaign,,,,llm_draft
+P0889,Moshe Bogie Ya'alon,other,,,,llm_draft
+P0890,Moshe Bogie Ya'alon,attack,1.0,"ט1 הקול הוא של נתן (אשל), אבל השיטה היא של נתניהו
+ט2 זו חרפה",test,author
+P0891,Moshe Bogie Ya'alon,other,,,,llm_draft
+P0892,Moshe Bogie Ya'alon,campaign,1.0,"ט1 צריך להצביע ל'כחול לבן'
+ט2 צריך להגיד לנתניהו 'עד כאן'",train,author
+P0893,Moshe kahalon,other,,,,llm_draft
+P0894,Naftali Bennett,other,1.0,ט1 נפתלי בנט קיים סיור הכנה באוגדת איו״ש ומפגש עם כל מפקדי החטיבות המרחביות בשטח,train,author
+P0895,Naftali Bennett,policy,,,,llm_draft
+P0896,Naftali Bennett,attack,,,,llm_draft
+P0897,Naftali Bennett,policy,,,,llm_draft
+P0898,Naftali Bennett,policy,1.0,ט1 רק מפלגת ימינה חזקה תמנע מדינת טרור פלסטינית שבירתה ירושלים,train,author
+P0899,Naftali Bennett,attack,,,,llm_draft
+P0900,Naftali Bennett,policy,,,,llm_draft
+P0901,Naftali Bennett,policy,1.0,"ט1 בנט עם חקלאי ישראל (נפגש עם מגדלי בקר במשק שורגי)
+ט2 מגדלי הבקר שומרים על אדמות הארץ
+ט3 חרם העגלים פוגע בהם
+ט4 לבנט ולמפלגתו יש תוכנית פעולה להפסקת החרם",test,author
+P0902,Naftali Bennett,attack,,,,llm_draft
+P0903,Naftali Bennett,ceremonial,,,,llm_draft
+P0904,Naftali Bennett,other,1.0,ט1 נפתלי בנט מתכונן לפגישה עם מזכיר ההגנה האמריקאי,train,author
+P0905,Naftali Bennett,policy,,,,llm_draft
+P0906,Naftali Bennett,policy,,,,llm_draft
+P0907,Naftali Bennett,policy,1.0,"ט1 נפתלי בנט נפגש עם ג'ים אינהוף, יו״ר ועדת השירותים המזוינים בסנאט האמריקאי
+ט2 ג'ים אינהוף הוא חבר ענק של ישראל וביקר בישראל מעל 150 פעמים
+ט3 נפתלי בנט וג'ים אינהוף שוחחו על התעצמות ישראל בנשק ובתחמושת ועל האסטרטגיה מול חיזבאללה בלבנון
+ט4 נפתלי בנט מודה לג'ים אינהוף",val,author
+P0908,Naftali Bennett,policy,,,,llm_draft_unsure
+P0909,Naftali Bennett,other,0.0,,test,author
+P0910,Naftali Bennett,ceremonial,,,,llm_draft_unsure
+P0911,Naftali Bennett,policy,,,,llm_draft
+P0912,Naftali Bennett,campaign,,,,llm_draft
+P0913,Naftali Bennett,policy,,,,llm_draft
+P0914,Naftali Bennett,policy,,,,llm_draft
+P0915,Naftali Bennett,attack,,,,llm_draft
+P0916,Naftali Bennett,campaign,1.0,"ט1 נאום ״ילדי הכאפות״: הם רוצים שהציונות הדתית והימין האידיאולוגי נחזור להיות שר המדע והחלל.
+ט2 הם רוצים לעצור אותנו. 
+ט3 לא נעצור",dev,author
+P0917,Naftali Bennett,attack,,,,llm_draft
+P0918,Naftali Bennett,attack,,,,llm_draft
+P0919,Naftali Bennett,policy,,,,llm_draft
+P0920,Naftali Bennett,policy,,,,llm_draft
+P0921,Naftali Bennett,campaign,,,,llm_draft
+P0922,Naftali Bennett,campaign,,,,llm_draft
+P0923,Naftali Bennett,campaign,1.0,"ט1 נפתלי בנט שגה
+ט2 נפתלי בנט שוחח עם 1,000 קצינים בדרגת סא״ל ומעלה במפגש בפלמחים",train,author
+P0924,Naftali Bennett,campaign,1.0,ט1 נפתלי בנט ואנשיו לא ייתנו שיעצרו אותם,train,author
+P0925,Naftali Bennett,campaign,1.0,"ט1 הרב רפי פרץ עדיף על פני יריבו הפוליטי
+ט2 הרב רפי פרץ הגיע להישגיו בעשר אצבעותיו לאחר שגדל בשכונת עולים בירושלים
+ט3 הרב רפי פרץ הוא תא""ל במילואים, טייס והרב הצבאי הראשי לשעבר
+ט4 הרב רפי פרץ חינך דורות של קצינים ולוחמים
+ט5 הרב רפי פרץ הקים וייסד את עולם המכינות הקדם-צבאיות
+ט6 הרב רפי פרץ הוא איש התיישבות הנגב שהקים מחדש יישובים לאחר שפונה מביתו
+ט7 היריב הפוליטי הוא כתב צבאי, מתנשא ופריבילג
+ט8 הרב רפי פרץ הוא שר החינוך הראוי לכולנו",train,author
+P0926,Naftali Bennett,policy,,,,llm_draft_unsure
+P0927,Naftali Bennett,campaign,,,,llm_draft
+P0928,Naftali Bennett,policy,,,,llm_draft_unsure
+P0929,Naftali Bennett,campaign,,,,llm_draft_unsure
+P0930,Naftali Bennett,campaign,,,,llm_draft
+P0931,Naftali Bennett,campaign,1.0,"ט1 העסקנים החרדים קורצים למצביעי הימין האידיאולוגי של ימינה ובד בבד רומסים ומבזים שיטתית את כבודם של רבני הציונות הדתית
+ט2 העסקנים החרדים ""ייבשו"" את הרב דרוקמן מחוץ ללשכת הרב הראשי
+ט3 העסקנים החרדים מזלזלים ברב שטרן ונעלו את הרב הראשי של ירושלים מחוץ לדלת
+ט4 נעילת הרב הראשי של ירושלים מחוץ לדלת היא מעשה מביש
+ט5 אם ימינה לא תהיה חזקה בממשלה הבאה העסקנות החרדית תוביל ואנשי הציונות הדתית יישארו מאחור
+ט6 ימינה לא תיתן לעסקנות החרדית לעצור אותה
+ט7 רק ימינה חזקה תשמור על כבודה ומעמדה של הציונות הדתית",train,author
+P0932,Naftali Bennett,ceremonial,1.0,"ט1 ציון יום גוש קטיף
+ט2 מה שקרה בגוש קטיף קורה כאשר ישראל אינה מספיק חזקה",val,author
+P0933,Naftali Bennett,campaign,,,,llm_draft
+P0934,Naftali Bennett,policy,,,,llm_draft
+P0935,Naftali Bennett,attack,,,,llm_draft
+P0936,Naftali Bennett,campaign,,,,llm_draft
+P0937,Naftali Bennett,other,,,,llm_draft
+P0938,Naftali Bennett,campaign,,,,llm_draft
+P0939,Naftali Bennett,campaign,,,,llm_draft
+P0940,Naftali Bennett,campaign,,,,llm_draft
+P0941,Naftali Bennett,campaign,0.0,,test2,author
+P0942,Naftali Bennett,ceremonial,1.0,"ט1 נפתלי בקיבוץ כפר עזה בביתו של אופיר ליבשטיין, ראש מועצת שער הנגב
+ט2 נפתלי ישן לפני 5 שנים ישנתי בביתו כאשר היה אזרח ״רגיל״. 
+ט3 בבוקר נפגש ושמע תושבים ואנשי המועצה, כדי להבין את מציאות חייהם.
+ט4 זר לא יבין.
+ט5  אנחנו נמשיך לפעול עד שנשיב להם את הביטחון.",accept,author
+P0943,Naftali Bennett,campaign,,,,llm_draft
+P0944,Naftali Bennett,campaign,,,,llm_draft
+P0945,Naftali Bennett,campaign,0.0,,accept2,author
+P0946,Naftali Bennett,ceremonial,1.0,"ט1 מלאו חמש שנים לפטירתו של אורי אורבך
+ט2 כלום לא היה קורה בלי אורי אורבך
+ט3 לא יעצרו את נפתלי בנט ואנשיו",train,author
+P0947,Naftali Bennett,policy,1.0,"ט1 נפתלי בנט ימשיך לבנות את ארץ ישראל
+ט2 נפתלי בנט לא ימסור אדמה לערבים
+ט3 לא יעצרו את נפתלי בנט",val,author
+P0948,Naftali Bennett,campaign,,,,llm_draft
+P0949,Naftali Bennett,policy,,,,llm_draft
+P0950,Naftali Bennett,attack,,,,llm_draft
+P0951,Naftali Bennett,campaign,0.0,,val,author
+P0952,Naftali Bennett,policy,1.0,"ט1 בנט מחזק את כוחות צה""ל שתקפו את הג'יהאד האסלאמי בעזה; נהרגו 6 מחבלים
+ט2 הפעם הקרב עבר לעומק סוריה, ומחבלים חוסלו גם באזור דמשק
+ט3 אף מחבל לא חסין
+ט4 המחויבות היא לתת ביטחון ושקט לתושבי הדרום",accept2,author
+P0953,Naftali Bennett,campaign,,,,llm_draft
+P0954,Naftali Bennett,campaign,,,,llm_draft
+P0955,Naftali Bennett,attack,,,,llm_draft
+P0956,Naftali Bennett,ceremonial,,,,llm_draft_unsure
+P0957,Naftali Bennett,ceremonial,,,,llm_draft
+P0958,Naftali Bennett,policy,,,,llm_draft
+P0959,Naftali Bennett,campaign,,,,llm_draft
+P0960,Naftali Bennett,campaign,,,,llm_draft
+P0961,Naftali Bennett,policy,,,,llm_draft
+P0962,Naftali Bennett,other,,,,llm_draft_unsure
+P0963,Naftali Bennett,ceremonial,,,,llm_draft
+P0964,Naftali Bennett,campaign,,,,llm_draft
+P0965,Naftali Bennett,other,,,,llm_draft
+P0966,Naftali Bennett,policy,,,,llm_draft
+P0967,Naftali Bennett,attack,,,,llm_draft
+P0968,Naftali Bennett,policy,,,,llm_draft
+P0969,Naftali Bennett,attack,,,,llm_draft
+P0970,Naftali Bennett,policy,,,,llm_draft
+P0971,Naftali Bennett,attack,,,,llm_draft
+P0972,Naftali Bennett,other,,,,llm_draft
+P0973,Naftali Bennett,campaign,0.0,,val,author
+P0974,Naftali Bennett,campaign,,,,llm_draft_unsure
+P0975,Naftali Bennett,policy,1.0,ט1 נפתלי בנט ואנשיו לא מפקירים את חיילי צה״ל גם כשזה לא מצטלם טוב,train,author
+P0976,Naftali Bennett,attack,1.0,"ט1 חדשות 12 יעוותו ולא יציגו את כל התמונה של הראיון עם נפתלי בנט
+ט2 רינה מצליח לא שאלה אלא הטרילה בריאיון עם נפתלי בנט
+ט3 רינה מצליח ניסתה להגחיך ולזלזל בנפתלי בנט, להעביר את האג'נדה שלה ולא לאפשר לו להציג את עמדתו
+ט4 רינה מצליח לא הייתה מראיינת בצורה כזו את ליברמן, ניצן הורוביץ או איימן עודה
+ט5 רינה מצליח והתקשורת מנסות להגחיך אנשי ימין, לעצור את ההתיישבות ולסתום להם את הפה
+ט6 הימין כבר לא ישתוק ולא ישמש כתפאורה מול האשמות על הדתה ופגיעה
+ט7 צריך להצביע לנפתלי בנט/ימינה ביום שני הקרוב בקלפי כדי לתת מענה לתקשורת
+ט8 שבת שלום",train,author
+P0977,Naftali Bennett,campaign,,,,llm_draft
+P0978,Naftali Bennett,campaign,,,,llm_draft
+P0979,Naftali Bennett,campaign,1.0,"ט1 יש סיכוי ממשי להגיע ל-61 מנדטים מחר
+ט2 צריך להצביע טב-ימינה",train,author
+P0980,Naftali Bennett,campaign,,,,llm_draft
+P0981,Naftali Bennett,campaign,,,,llm_draft
+P0982,Naftali Bennett,ceremonial,,,,llm_draft
+P0983,Naftali Bennett,campaign,,,,llm_draft
+P0984,Naftali Bennett,campaign,1.0,"ט1 מי שמצביע טב מקבל גם את נתניהו כראש ממשלה וגם את ימינה לימינו
+ט2 לא חשוב מי המפלגה הגדולה; השיטה גושית, וחשוב רק גודל גוש הימין
+ט3 ימינה היא היחידה שמתנגדת למדינה פלסטינית, גם מפורזת
+ט4 בלי ימינה חזקה בממשלה נקבל 'אוסלו ג''
+ט5 רק ימינה מקדמת כלכלה חופשית בלי תלות בקבוצות לחץ
+ט6 ימינה היא הבית היחיד של הציונות הדתית ותדאג למפעליה
+ט7 עוד מנדט או שניים יכריעו אם הימין האידיאולוגי יהיה בתפקידי מפתח
+ט8 רק עם ימינה גדולה בנט ימשיך לשנות את מערכת הביטחון ולהגן על החיילים
+ט9 צריך לצאת ולהצביע טב",accept2,author
+P0985,Naftali Bennett,campaign,,,,llm_draft
+P0986,Nitzan Horowitz,campaign,1.0,ט1 צריך להצביע אמת (העבודה-גשר-מרצ) בבחירות ב-2 במרץ,val,author
+P0987,Nitzan Horowitz,policy,1.0,"ט1 מי שמביא סיפוח חד-צדדי לא רוצה שלום
+ט2 גנץ צריך להודיע שכחול לבן מתנגדת לכל סיפוח חד-צדדי, ושכל הליך יבוא אחרי הבחירות במו""מ עם הפלסטינים
+ט3 ככל שהעבודה-גשר-מרצ תהיה גדולה, היא תמשוך את גנץ לכיוון הזה",accept2,author
+P0988,Nitzan Horowitz,attack,,,,llm_draft_unsure
+P0989,Nitzan Horowitz,campaign,,,,llm_draft
+P0990,Nitzan Horowitz,policy,,,,llm_draft
+P0991,Nitzan Horowitz,policy,1.0,"ט1 במדינה שרוצים לחיות בה כל אחד יכול לחיות כפי שהוא, בלי פחד מאפליה או שנאה
+ט2 מחנכים הומופוביים צריכים לקבל גינוי משר החינוך, לא פרס ישראל
+ט3 רפי פרץ מעניק פרס ישראל למי שכינה את קהילת הלהט""ב ""נכים עם בעיה נפשית""
+ט4 העבודה־גשר־מרצ תעצור את הבושה כשתחליף את שרי הימין הקיצוני",test,author
+P0992,Nitzan Horowitz,policy,,,,llm_draft
+P0993,Nitzan Horowitz,campaign,,,,llm_draft
+P0994,Nitzan Horowitz,policy,,,,llm_draft
+P0995,Nitzan Horowitz,other,,,,llm_draft
+P0996,Nitzan Horowitz,policy,,,,llm_draft
+P0997,Nitzan Horowitz,policy,,,,llm_draft
+P0998,Nitzan Horowitz,policy,,,,llm_draft
+P0999,Nitzan Horowitz,policy,,,,llm_draft
+P1000,Nitzan Horowitz,campaign,1.0,"ט1 ניצן הורוביץ ואנשיו יצעידו את מערכת החינוך למאה ה-21 ויניעו מהפכה בחינוך
+ט2 צוות ההיגוי של ניצן הורוביץ כולל את האנשים הכי טובים, ערכיים ומנוסים בתחום החינוך
+ט3 שרת החינוך לשעבר יולי תמיר הובילה מהפכות היסטוריות במערכת החינוך בתקופת כהונתה
+ט4 חבר הכנסת לשעבר יוסי יונה הוא ח""כ מצטיין ומהקולות המובילים לצמצום פערים בחינוך ובחברה הישראלית
+ט5 פרופ' נמרוד אלוני הוא מהפילוסופים הבולטים בחינוך בישראל ומהווה השראה בעולם
+ט6 ריקי טסלר היא מהמובילות והמשפיעות בהוראת אזרחות
+ט7 רמי הוד הוביל את בניית תוכנית החינוך של ניצן הורוביץ לממשלה הבאה
+ט8 בעולם גלובלי וטכנולוגי הילדים חייבים לקבל כלים עדכניים וערכים כדי להצליח
+ט9 צריך להצביע לעבודה-גשר-מרצ (פתק ""אמת"")",train,author
+P1001,Nitzan Horowitz,campaign,,,,llm_draft_unsure
+P1002,Nitzan Horowitz,policy,,,,llm_draft
+P1003,Nitzan Horowitz,policy,1.0,"ט1 ניצן הורוביץ יעשה מהפכה בחינוך ובתרבות
+ט2 ניצן הורוביץ יהיה שר החינוך והתרבות הבא
+ט3 רפי פרץ ומירי רגב סיימו את תפקידם",train,author
+P1004,Nitzan Horowitz,policy,,,,llm_draft
+P1005,Nitzan Horowitz,policy,,,,llm_draft
+P1006,Nitzan Horowitz,policy,,,,llm_draft
+P1007,Nitzan Horowitz,policy,,,,llm_draft
+P1008,Nitzan Horowitz,campaign,1.0,"ט1 הטיעון של ״רק המפלגה הגדולה״ הוא בלוף
+ט2 רק גודל הגוש קובע, ולא גודל המפלגה
+ט3 כחול לבן סיימה כמפלגה הגדולה בבחירות הקודמות אך לא קמה ממשלה כי הגוש לא היה מספיק גדול
+ט4 כדי להקים ממשלה צריך גוש גדול עם רוב בכנסת
+ט5 כדי להקים ממשלה צריך את העבודה-גשר-מרצ גדולה וחזקה
+ט6 מי שרוצה שינוי וממשלה חדשה צריך להצביע לעבודה-גשר-מרצ",train,author
+P1009,Nitzan Horowitz,policy,1.0,"ט1 מורים צעירים פורשים בגלל תנאי עבודה ירודים, אווירה שלילית ושכר נמוך
+ט2 שליש מהמורים הצעירים פורשים בשלוש השנים הראשונות
+ט3 עם שכר התחלתי של בערך שכר מינימום אי אפשר לגייס מורים טובים ולשמור עליהם
+ט4 בממשלה הבאה מרצ תדרוש את תיק החינוך
+ט5 הורוביץ יקדם רפורמה שתצמיד את שכר המורים המתחילים לשכר הממוצע במשק, 11,000 ש""ח
+ט6 זה יעלה כסף, אבל זו ההשקעה הטובה ביותר למדינה",test,author
+P1010,Nitzan Horowitz,campaign,,,,llm_draft
+P1011,Nitzan Horowitz,policy,1.0,"ט1 תנועות הנוער תוססות מתמיד ומוכיחות שיש ביקוש לאידיאולוגיה, ערבות הדדית ועשייה חברתית בעידן של אינדיווידואליזם, ניכור ומסכים
+ט2 ניצן הורוביץ מחויב לתנועות הנוער
+ט3 כשר חינוך, ניצן הורוביץ יפעל להרחבת תנועות הנוער, פריסתן ביישובים נוספים, הקמת קיבוצים עירוניים וקיבוצי מחנכים ועידוד הצטרפות צעירים דרך מערכת החינוך
+ט4 מה שניצן הורוביץ קיבל בתנועת הנוער מלווה אותו כל החיים
+ט5 תנועות הנוער הן נכס מדהים בישראל
+ט6 כדי שתנועות הנוער יקבלו חיזוק אמיתי, מחנה השמאל / רשימת העבודה-גשר-מרצ חייבים לנצח
+ט7 רק פתק 'אמת' (העבודה-גשר-מרצ) יביא לחיזוק תנועות הנוער וצריך להצביע לו",train,author
+P1012,Nitzan Horowitz,attack,,,,llm_draft_unsure
+P1013,Nitzan Horowitz,policy,,,,llm_draft
+P1014,Nitzan Horowitz,campaign,1.0,"ט2 העבודה-גשר-מרצ היחידים שתמיד עמדו עם הקהילה הגאה, כי הם חלק ממנה
+ט3 בבחירות הקרובות צריך להצביע לעבודה-גשר-מרצ",dev,author
+P1015,Nitzan Horowitz,campaign,1.0,"ט1 ישראל מחכה לממשלת מרכז-שמאל שתחתור לשלום ותדאג לחינוך ולבריאות
+ט2 העבודה-גשר-מרצ תמליץ על גנץ לראשות הממשלה במקום נתניהו
+ט3 גנץ יכול לפנות ימינה, לליכוד או לבנט ופרץ
+ט4 רק העבודה-גשר-מרצ גדולה תשאיר את גנץ בצד שלה ותנווט לשלום וצדק חברתי, 'דרך רבין'
+ט5 ביום הבחירות צריך לבחור ממשלה חדשה ולהצביע לעבודה-גשר-מרצ",accept,author
+P1016,Nitzan Horowitz,campaign,1.0,"ט1 יש צורך באופק מדיני
+ט2 יש תכניות למערכת החינוך",accept,author
+P1017,Nitzan Horowitz,campaign,,,,llm_draft
+P1018,Nitzan Horowitz,policy,1.0,"ט1 בעוד 10 ימים אפשר להקים ממשלה חדשה
+ט2 כשהעבודה-גשר-מרצ תהיה בממשלה, ישתנה השיח כלפי הקהילה הגאה
+ט3 רפי פרץ ייצא ממשרד החינוך והעבודה-גשר-מרצ תיכנס במקומו
+ט4 אף שר או רב לא יסית נגד הקהילה ולא יקבל פרס על להט""בופוביה
+ט5 יהיה שוויון זכויות מלא לכל הקהילה
+ט6 העבודה-גשר-מרצ היא הרשימה הטובה ביותר; צריך להצביע לה ב-2.3",accept2,author
+P1019,Nitzan Horowitz,policy,,,,llm_draft
+P1020,Nitzan Horowitz,campaign,1.0,"ט1 ממש תיכף יגיע הרגע שישראל מחכה לו: ממשלה חדשה, ממשלת שינוי ותקווה
+ט2 ההכרעה בידיים של כולנו
+ט3 צריכה לקום ממשלה עם העבודה-גשר-מרצ, ""גדולים וחזקים"", לצד גנץ
+ט4 ממשלה כזו תחדש את תהליך השלום
+ט5 ממשלה כזו תוביל כלכלה שעובדת בשביל הציבור
+ט6 ממשלה כזו תדאג שלכל אחד יהיה החופש להיות מי שהוא
+ט7 אחרי הבחירות יכולה להיות ממשלה ישנה ומאכזבת, שבה גנץ שבוי בידי הימין הקיצוני: ממשלה של סיפוח ושל העמקת הפערים בחברה
+ט8 צריך להצביע לעבודה-גשר-מרצ (""תבחרו באמת שלכם"")
+ט9 יחד יביאו תקווה חדשה לישראל",test2,author
+P1021,Nitzan Horowitz,policy,,,,llm_draft
+P1022,Nitzan Horowitz,policy,,,,llm_draft
+P1023,Nitzan Horowitz,campaign,,,,llm_draft
+P1024,Nitzan Horowitz,attack,1.0,"ט1 הקמפיין של כחול לבן מביך ועלוב ומעיד על אובדן עשתונות (""מישהו שם ירד מהפסים"")
+ט2 עצוב מאוד שגנץ בוחר בקמפיין בסגנון ביבי
+ט3 העבודה-גשר-מרצ לא תרד לרמה הזו ולא תיגרר לקמפיין המביך בתוך הגוש
+ט4 לכל מי שרוצה שינוי יש רק פתק אחד: א.מ.ת",test2,author
+P1025,Nitzan Horowitz,policy,,,,llm_draft
+P1026,Nitzan Horowitz,campaign,1.0,"ט1 בחודש האחרון ניצן הורוביץ פוגש בכל הארץ אנשים שהולכים עם האמת שלהם ומבינים שחייבים שינוי בישראל
+ט2 צריך להצביע אמת (""הפעם מצביעים אמת"", ""תבחרו באמת שלכם"")
+ט3 הצבעה לאמת היא גם להחלפת נתניהו וגם לערכים של שלום, שוויון וצדק חברתי
+ט4 הצבעה לאמת תוביל סוף סוף למערכת חינוך שוויונית, פתוחה ופלורליסטית
+ט5 אל תתנו ל""רעשי הרקע"" לבלבל אתכם; ""היינו בסרט הזה כבר פעמיים""
+ט6 רשימת אמת היא היחידה שתדאג גם שגנץ יחליף את נתניהו וגם שהממשלה הבאה תהיה ממשלת שינוי אמיתית
+ט7 רק פתק אמת יביא שינוי",test2,author
+P1027,Nitzan Horowitz,policy,,,,llm_draft
+P1028,Nitzan Horowitz,campaign,,,,llm_draft
+P1029,Nitzan Horowitz,campaign,1.0,"ט1 יכולה לקום כאן ממשלה חדשה, של שינוי ותקווה, וזה תלוי רק בבוחרים
+ט2 כדי שזה יקרה, כולם צריכים לצאת לבחור
+ט3 הסיפור של הבחירות האלה הוא אחוז ההצבעה: אם לא יצאו מהבית, יש סכנה אמיתית שנתניהו ובלוק הימין יקימו ממשלה
+ט4 בתל אביב-יפו הצביעו בבחירות האחרונות רק 60 אחוזים, ובחיפה אפילו פחות
+ט5 מי שלא מצביע בעצם נותן את קולו לצד השני
+ט6 צריך לשאול בלתי-מצביעים אם הם באמת רוצים להצביע לביבי ולסמוטריץ'
+ט7 צריך לצאת להצביע ולשים אמת בקלפי
+ט8 פתק אמת הוא הצבעה לסיום שלטון נתניהו ולהחלפת המדיניות שלו: למהפכה בחינוך, לשיקום מערכת הבריאות ולחזרה לתהליך השלום",test2,author
+P1030,Nitzan Horowitz,policy,1.0,"ט1 צריך שיהיו פחות מבחנים וציונים ויותר מחויבות ומעורבות חברתית במערכת החינוך
+ט2 מחקרים בעולם מוכיחים שהפחתת מבחנים והגברת מעורבות חברתית משנות את המדינה והופכות תלמידים לשמחים יותר
+ט3 מדריכים בתנועות הנוער עושים את ההכנה והליווי למסעות בפולין טוב יותר מאחראים בבתי הספר וצריכים להוביל זאת
+ט4 הציבור רוצה שרים ומנהיגים שאפשר להתגאות בהם ולא שרים שמקללים
+ט5 בעלי זכות הבחירה צריכים להצביע גם עבור בני הנוער שאין להם זכות הצבעה
+ט6 צריך לבחור בחינוך, בילדים ובמהפכה במערכת החינוך עם שר חינוך שאכפת לו
+ט7 רק הצבעה לפתק אמת (העבודה-גשר-מרצ) תביא את השינוי",train,author
+P1031,Nitzan Horowitz,campaign,1.0,"ט1 פתק אמת יביא לניצחון מחנה השינוי
+ט2 הציבור מבולבל וחושש בבחירות אלה
+ט3 מדינת ישראל נמצאת במשבר
+ט4 הדמוקרטיה הישראלית נמצאת על סף תהום
+ט5 ראש הממשלה בנימין נתניהו נאשם בעבירות חמורות
+ט6 כדי להביא למהפך שלטוני יש לצאת ולהצביע לפתק אמת
+ט7 פתק אמת הוא הפתק המחויב ביותר להחלפת נתניהו
+ט8 לרשימת העבודה-גשר-מרצ אין פקפוקים או עריקים
+ט9 בני גנץ צריך ממליצים ושותפים
+ט10 גודל המפלגה אינו משנה, אלא מספר הממליצים והתומכים הכולל
+ט11 אין ספק בנוגע לצד שבו תומכת רשימת העבודה-גשר-מרצ
+ט12 מי שרוצה להבטיח את החלפת נתניהו צריך להצביע אמת
+ט13 פתק אמת הוא הפתק המחויב ביותר לממשלת מרכז-שמאל
+ט14 יש להחליף את המדיניות של בנימין נתניהו
+ט15 מי שרוצה כלכלה הוגנת, מדינת רווחה, פתרון מדיני ומאבק בכפייה ובגזענות צריך להצביע אמת
+ט16 פתק אמת מכניס לכנסת את האנשים הטובים והראויים ביותר לייצוג הציבור
+ט17 צריך להצביע לפתק אמת",val,author
+P1032,Orly Levy-Abkasis,policy,,,,llm_draft
+P1033,Orly Levy-Abkasis,policy,1.0,"ט1 המיזם לביטחון תזונתי מונע רעב; אסור שהרעבים יהיו תלויים בתרומות או בפוליטיקה
+ט2 הממשלה החליטה להפסיק את תקצוב המיזם
+ט3 בזכות יוזמת לוי התקיים דיון בוועדת הכספים, עם ח""כים מכל הקשת
+ט4 צריך להגדיל את התקציב ולהרחיב את המיזם (גם מעבר לכיתה ו')
+ט5 ילד רעב לא גדל בריא ולא לומד
+ט6 לוי תמשיך לפעול להרחבת המיזם ולביסוסו",dev,author
+P1034,Orly Levy-Abkasis,policy,,,,llm_draft
+P1035,Orly Levy-Abkasis,other,,,,llm_draft
+P1036,Orly Levy-Abkasis,other,,,,llm_draft
+P1037,Orly Levy-Abkasis,policy,1.0,"ט1 ""כל המציל נפש אחת..."" – קדושת החיים ופיקוח נפש הם ערך יהודי
+ט2 מערכת הבריאות צריכה תיקון, ועד היום הייתה בה מדיניות של גזרות וקיצוצים
+ט3 אורלי לוי מבטיחה להיות שרת הבריאות הבאה
+ט4 שוויון בין הפריפריה למרכז, וחזרה לשירותים ציבוריים במקום תלות בשירותים פרטיים
+ט5 בתי חולים אזוריים ומיון קדמי
+ט6 טכנולוגיות למניעת זיהומים
+ט7 הגדלת מספר התקנים לרופאים, למתמחים, לאחים ולאחיות
+ט8 רפורמה בקנאביס הרפואי ורישומו כתרופה
+ט9 הגדלת סל התרופות
+ט10 היא הפכה את הנושא לקונצנזוס פוליטי, ואחרים מאמצים עכשיו את האג'נדה החברתית שלה
+ט11 צפיפות ומחסור במיטות (קשישים במסדרון), ועומס שדוחף צוותים לייאוש
+ט12 אחרי שתי מערכות בחירות על ""מי יישב בבלפור"", סוף סוף מדברים על ""מי יישב במשרד הבריאות""",test,author
+P1038,Orly Levy-Abkasis,policy,,,,llm_draft
+P1039,Orly Levy-Abkasis,campaign,,,,llm_draft_unsure
+P1040,Orly Levy-Abkasis,policy,1.0,"ט1 מחלת הפיברומיאלגיה גורמת לתחושת כאב עז תמידית ופוגעת קשות באיכות החיים ובתפקוד
+ט2 מחלת הפיברומיאלגיה נפוצה פי 6 בקרב נשים
+ט3 חולי פיברומיאלגיה נאלצים להתמודד עם בירוקרטיה מסובכת ובלתי אפשרית בדרך לקבלת רישיון לקנאביס רפואי
+ט4 עבור חולי פיברומיאלגיה קנאביס רפואי הוא הדרך היחידה לתפקד ולשמור על שגרת חיים
+ט5 אורלי לוי-אבקסיס נאבקת ותמשיך להיאבק להסדרת הטיפול בקנאביס רפואי
+ט6 אורלי לוי-אבקסיס תמשיך להיות הקול של חולי הפיברומיאלגיה בכנסת",val,author
+P1041,Orly Levy-Abkasis,policy,1.0,"ט1 מערכת הבריאות סובלת ממחסור חמור בכוח אדם, וזה פוגע בחלשים
+ט2 קשישה בת 81 צריכה לחכות 7 חודשים לרופא מומחה
+ט3 מי שיש לו פונה לרפואה פרטית, ומי שאין לו נשאר מאחור
+ט4 הרפואה הציבורית צריכה לשרת את כולם בשוויון
+ט5 בממשלה הבאה לוי תקצר את התורים לרופאים מומחים לשבוע ותוסיף תקנים וציוד",accept,author
+P1042,Orly Levy-Abkasis,ceremonial,,,,llm_draft
+P1043,Orly Levy-Abkasis,policy,,,,llm_draft
+P1044,Orly Levy-Abkasis,policy,,,,llm_draft
+P1045,Orly Levy-Abkasis,policy,1.0,"ט1 בריאות הנפש זוכה כיום ליותר הכרה כתחום טיפול העומד בשורה אחת עם שאר תחומי הטיפול הפיזיים
+ט2 ישנו מחסור בתשתיות ופתרונות בשירותים קהילתיים לבריאות הנפש
+ט3 יותר מ-20% מהמשתחררים מאשפוז פסיכיאטרי חוזרים להתאשפז בגלל היעדר מסגרת שיקומית מתאימה בקהילה
+ט4 התמודדות עם מצוקה נפשית מאתגרת לעיתים יותר ממחלה פיזית וכרוכה בהתגייסות קשה של המשפחה
+ט5 מצוקות נפשיות נוגעות בכל שכבות האוכלוסייה וישנן קבוצות סיכון שדורשות התייחסות רצינית
+ט6 תחום בריאות הנפש הוזנח זמן רב מדי ונדחק לשוליים ברפורמות במערכת הבריאות
+ט7 חסרים מאות תקנים לפסיכולוגים ופסיכיאטרים ציבוריים, והטיפול הפרטי יקר מאוד
+ט8 אורלי לוי-אבקסיס ומפלגתה יישמו תוכנית להעלאת תקנים למתמחים ולמטפלים בבריאות הנפש בפריסה ארצית
+ט9 יש להקים מוקדי חירום למצוקות נפשיות וליישם תוכניות ציבוריות למשתחררים מאשפוז פסיכיאטרי
+ט10 יש להגביל את זמן ההמתנה לקבלת טיפולים בתחום בריאות הנפש ולגייס מטפלים בקופות ובבתי החולים
+ט11 הגיע הזמן שהממשלה תראה ותכיר במתמודדי הנפש",val,author
+P1046,Orly Levy-Abkasis,other,0.0,,test,author
+P1047,Orly Levy-Abkasis,policy,,,,llm_draft
+P1048,Orly Levy-Abkasis,policy,,,,llm_draft
+P1049,Orly Levy-Abkasis,policy,,,,llm_draft
+P1050,Orly Levy-Abkasis,campaign,,,,llm_draft_unsure
+P1051,Orly Levy-Abkasis,policy,,,,llm_draft
+P1052,Orly Levy-Abkasis,policy,1.0,"ט1 העולם נמצא כבר כמה חודשים במצב חירום בגלל נגיף הקורונה, שהרג מעל 2,000 איש והדביק מאות אלפים
+ט2 למדינת ישראל אין נוהל מסודר למצבים כאלה ואין מתקן בידוד ייעודי
+ט3 עובדים רבים, בעיקר בשדה התעופה וצוותים רפואיים, נמצאים ללא מיגון מתאים
+ט4 משרד הבריאות והמשרד לביטחון פנים צריכים להוציא צו שעה לבידוד מקצועי של כל מי שקיים חשש שנדבק
+ט5 המדינה צריכה להקים מתקן בידוד רפואי מקצועי באזור מרוחק ממרכזי הערים, שאליו יועברו כל החשודים בהידבקות
+ט6 ההתנהלות לקויה: האחראים כותבים את הנהלים תוך כדי תנועה, אין להם שליטה, ונותר רק לסמוך על האחריות האישית של הציבור בלי פיקוח
+ט7 לא ייתכן שלמדינה שמאוימת על ידי ארגוני טרור ומדינות עוינות אין תכנית עבודה לאירועים כאלה
+ט8 צריך להיות מוכנים לתרחיש של מלחמה ביולוגית, שאיננו תרחיש דמיוני
+ט9 הזכות לבריאות והזכות לחיים הן זכויות אדם בסיסיות, וצריך לעשות הכל כדי שכל אזרח יקבל אותן",test2,author
+P1053,Orly Levy-Abkasis,policy,,,,llm_draft
+P1054,Orly Levy-Abkasis,policy,1.0,"ט1 אורלי לוי-אבקסיס ביקרה היום בעוטף עזה ושוחחה עם התושבים, שעוברים ימים לא פשוטים
+ט2 אורלי לוי-אבקסיס כואבת את כאבן של האמהות שחשות פחד אבל חייבות להישאר חזקות בשביל הילדים, ונזכרת בסיפורי אמה על הטראומות מהקטיושות בבית שאן
+ט3 תושבי העוטף חיים כבר שנים במציאות קשה מנשוא שלא מאפשרת שגרת חיים תקינה, וגורמת גם לנזקים בנפש
+ט4 לכל אזרח יש חוזה עם המדינה: היא מספקת לו ביטחון, והוא משלם מיסים ותורם לחברה
+ט5 כבר שנים המדינה מפרה את החוזה הזה, ואחריותה של כל ממשלה, בוודאי כזו שנמצאת שנים בשלטון, לתקן זאת
+ט6 הממשלה לא נותנת לילדים ביטחון ומתנערת מאחריותה לספק לתושבים את הטיפולים הפסיכולוגיים הנדרשים
+ט7 לפוליטיקאים יש דברים חשובים יותר להתעסק בהם מתושבי הדרום (""דברים שרואים מכאן לא רואים משם"")
+ט8 עמיר, שותפה של אורלי לוי-אבקסיס, דאג לביטחונם הפיזי של אזרחי ישראל עם מערכת כיפת ברזל
+ט9 אורלי לוי-אבקסיס תדאג לביטחון בריאות הנפש
+ט10 הגיע הזמן שיהיו בממשלה אנשים שאכפת להם באמת",test2,author
+P1055,Orly Levy-Abkasis,policy,,,,llm_draft
+P1056,Orly Levy-Abkasis,other,,,,llm_draft
+P1057,Orly Levy-Abkasis,policy,,,,llm_draft
+P1058,Orly Levy-Abkasis,policy,,,,llm_draft
+P1059,Orly Levy-Abkasis,policy,1.0,"ט1 ילד בעל עיכוב התפתחותי זקוק למענה מהיר לבעיה
+ט2 בישראל הורים לילדים בעלי עיכוב התפתחותי נותרים חסרי אונים וילדיהם צוברים פערים ונזקים בלתי הפיכים
+ט3 הפסיכולוגיה הציבורית בישראל נתונה במשבר עמוק בכל תחומי הפסיכולוגיה
+ט4 הפסיכולוגיה הציבורית סובלת מקיפאון בתקנים ומתנאי עבודה שלא מאפשרים לפסיכולוגים לעבוד בשירות הציבורי
+ט5 המשבר בפסיכולוגיה הציבורית פוגע בנזקקים לשירות, בתפקוד החברה ובחוסן הכלכלי
+ט6 הדרך היחידה לתקן את המצב היא הוספה מאסיבית של תקנים ושיפור ניכר בתנאי העבודה והשכר
+ט7 אורלי לוי-אבקסיס מתכוונת לקדם באופן מיידי הוספת תקנים ושיפור תנאי העבודה והשכר בפסיכולוגיה הציבורית
+ט8 בריאות פיזית ונפשית היא הבסיס לצמיחה, לדור העתיד ולכלכלה כולה
+ט9 העבודה-גשר-מרצ תשים סוף להזנחה של נושא הבריאות בישראל",val,author
+P1060,Orly Levy-Abkasis,policy,,,,llm_draft
+P1061,Orly Levy-Abkasis,policy,,,,llm_draft
+P1062,Orly Levy-Abkasis,campaign,,,,llm_draft
+P1063,Rafi Peretz,policy,,,,llm_draft
+P1064,Rafi Peretz,attack,,,,llm_draft
+P1065,Rafi Peretz,campaign,,,,llm_draft
+P1066,Rafi Peretz,other,,,,llm_draft_unsure
+P1067,Rafi Peretz,ceremonial,,,,llm_draft
+P1068,Rafi Peretz,campaign,,,,llm_draft
+P1069,Rafi Peretz,ceremonial,,,,llm_draft_unsure
+P1070,Rafi Peretz,policy,,,,llm_draft_unsure
+P1071,Rafi Peretz,campaign,,,,llm_draft
+P1072,Rafi Peretz,campaign,1.0,"ט1 הצבעה לפתק טב היא הצבעה גם לימינה וגם לביבי בפתק אחד
+ט2 בבחירות הקרובות הבחירה היא או ימינה או שמאלה",train,author
+P1073,Rafi Peretz,campaign,,,,llm_draft
+P1074,Rafi Peretz,campaign,,,,llm_draft
+P1075,Rafi Peretz,campaign,,,,llm_draft_unsure
+P1076,Rafi Peretz,campaign,,,,llm_draft
+P1077,Rafi Peretz,campaign,,,,llm_draft
+P1078,Rafi Peretz,campaign,,,,llm_draft
+P1079,Rafi Peretz,campaign,,,,llm_draft
+P1080,Rafi Peretz,campaign,1.0,"ט1 רפי פרץ ואנשיו היו בשבת בדימונה והיום באשדוד ובקריית גת
+ט2 ""הדרום מתעורר""
+ט3 צריך לצאת מחר ולהצביע ט""ב ימינה (""כולם יוצאים מחר ומצביעים ט.ב ימינה"")",test3,llm_draft_checked_by_author
+P1081,Stav Shaffir,policy,1.0,"ט1 הענקת חסינות לחיים כץ היא חרפה
+ט2 השחיתות בישראל הפכה לסכנת נפשות
+ט3 הכנסת אינה יכולה לשמש מקלט לעבריינים
+ט4 מחנה המרכז-שמאל מחויב להוביל את המאבק בשחיתות ולא לפעול משיקולים פוליטיים או מלחצים פנים-מפלגתיים
+ט5 חברי כנסת ישרים אינם נכנסים לניגוד עניינים ואינם מתעשרים מהישגים פרלמנטריים שיזמו
+ט6 נבחרי ציבור צריכים לנקוט משנה זהירות גם במחיר הקרבת האינטרס האישי שלהם
+ט7 חסינות פרלמנטרית נועדה לשרת את הציבור ולהגן על אינטרס הציבור ולא לסייע להשגת רווח כלכלי אישי
+ט8 שאלת חפותו של חיים כץ צריכה להתברר בבית המשפט ולא בוועדת הכנסת",train,author
+P1082,Stav Shaffir,other,,,,llm_draft
+P1083,Stav Shaffir,attack,,,,llm_draft
+P1084,Stav Shaffir,policy,,,,llm_draft
+P1085,Stav Shaffir,policy,1.0,"ט1 קבוצת תושבים בערד נלחמת כבר שנים נגד מכרה הפוספטים שחברת כיל מתכננת לבנות מתחת לבתיהם ושעלול לסכן מאוד את בריאותם
+ט2 התושבים מייצגים את האינטרס של תושבים בכל הארץ לבריאות, ושהממשלה וחברות פרטיות לא יפקירו אותה למטרות רווח
+ט3 משרד הבריאות שלח למנכ""לית מינהל התכנון מסמך רשמי שקובע לראשונה שבכל הליכי התכנון של תחנות כוח, מפעלים גדולים ומחצבות יש לבצע תסקיר מקיף להשפעה על הבריאות כבר בתכנון המקדמי, על כל החלופות
+ט4 המסמך, בן 12 עמודים, כולל קריטריונים ונוסחאות מפורשות: מתודולוגיה שלמה שגובשה בפעם הראשונה
+ט5 זו התוצאה של מאבק אזרחי נחוש וחכם
+ט6 קבוצת התושבים עמדה בחוסן מול ממשלה אטומה וחברות ששלחו לוביסטים להתנגד לה
+ט7 סתיו שפיר ליוותה את הקבוצה מאז המחאה החברתית ב-2011, ובכנסת הובילה דיונים בוועדות ובוועדת השקיפות שעמדה בראשה
+ט8 כיל העמידה מול המפגינים את ועד העובדים ויועצי תקשורת שטענו שהמאבק יפגע בפרנסתם
+ט9 למכרה יש חלופות רחוקות מיישובים שהיו שומרות גם על הפרנסה וגם על הבריאות, אבל עולות לכיל יותר כסף
+ט10 מערכת שלמה התגייסה, כמו תמיד, לשרת את ההון על חשבון התושבים והעובדים
+ט11 הסיפור עוד לא הסתיים, אבל נעשתה התקדמות גדולה שתקשה על חברות להתעלם מבריאות התושבים לטובת רווח
+ט12 אזרחים שמשלבים ידיים בנחישות, יחד עם כוחות בכנסת, משפטנים, פעילים והנהגה בחברה האזרחית, יכולים לנצח
+ט13 שבת שלום",test2,author
+P1086,Stav Shaffir,policy,,,,llm_draft
+P1087,Stav Shaffir,campaign,,,,llm_draft
+P1088,Tamar Zandberg,policy,,,,llm_draft
+P1089,Tamar Zandberg,policy,,,,llm_draft
+P1090,Tamar Zandberg,campaign,,,,llm_draft_unsure
+P1091,Tamar Zandberg,policy,1.0,"ט1 כל מועדוני החשפנות בתל אביב נסגרו על ידי המשטרה, וזה ניצחון במאבק ארוך
+ט2 חשפנות היא זנות, כלומר סחר בבני אדם, והמועדונים מוכרים שירותי מין בחדרים הפרטיים
+ט3 זנדברג יזמה ב־2012 את ההפגנה הראשונה בארץ נגד חשפנות
+ט4 העירייה, המשטרה והשיח הציבורי טענו שזה ריקוד נורמטיבי, והמאבק ניצח למרות זאת
+ט5 יחד עם חוק הפללת הלקוחות, זו הכרה בכך שלפדנסינג אינו בילוי לגיטימי
+ט6 תודה לשותפות במאבק (ניצן כהנא, גבי לסקי, חברות הכנסת הפמיניסטיות)
+ט7 בכנסת הקרובה מרצ תמשיך להיאבק נגד סחר בנשים ובעד שוויו",test,author
+P1092,Tamar Zandberg,ceremonial,1.0,"ט1 יום המשפחה שמח לכל המשפחות באשר הן
+ט2 ברוכה הבאה לרחל זכי זנדברג, שהצטרפה למשפחה של תמר זנדברג",test2,author
+P1093,Tamar Zandberg,campaign,,,,llm_draft
+P1094,Tamar Zandberg,campaign,1.0,"ט1 לישראל מגיעה ממשלה אחרת אחרי עשר שנות ימין שהקצין: שחיתות, סיפוח, גזענות
+ט2 האיחוד של העבודה-גשר-מרצ מציג שמאל ברור וגדול יותר
+ט3 צריך לעזוב את ההתלבטויות ולהצביע אמת
+ט4 העבודה-גשר-מרצ גדולה תדחוף את ממשלת גנץ לשלום, צדק חברתי ושוויון אזרחי",dev,author
+P1095,Yair Lapid,campaign,,,,llm_draft
+P1096,Yair Lapid,policy,,,,llm_draft
+P1097,Yair Lapid,other,,,,llm_draft
+P1098,Yair Lapid,campaign,,,,llm_draft_unsure
+P1099,Yair Lapid,campaign,,,,llm_draft
+P1100,Yair Lapid,campaign,,,,llm_draft
+P1101,Yair Lapid,attack,,,,llm_draft
+P1102,Yair Lapid,campaign,1.0,"ט1  יש עתיד זה ציונות, פטריוטיות, אהבת ישראל, כלכלה חופשית, דאגה לחלש, קידמה טכנולוגית, בטחון מעל לכל, אבל לא לפחד מהמילה ""שלום"", הגנה על הדמוקרטיה, על בית המשפט, על החוק.",accept,author
+P1103,Yair Lapid,attack,1.0,"ט1 היום מתקיימת בחינת הבגרות באזרחות
+ט2 נאשם בעבירות פליליות חמורות שעסוק במשפטו אינו יכול לכהן כראש ממשלה במדינה דמוקרטית
+ט3 אדם שכרת ברית פוליטית עם תומכיו של רוצח המונים שטבח 29 אנשים חפים מפשע אינו יכול לכהן כשר החינוך במדינה דמוקרטית
+ט4 המדינה צריכה להשקיע תקציבים בחדרי מיון בפריפריה ובמעונות יום ולא במטוס לראש הממשלה או בתשלומים פוליטיים להשגת חסינות",train,author
+P1104,Yair Lapid,attack,1.0,ט1 הוא לא יכול,train,author
+P1105,Yair Lapid,campaign,,,,llm_draft
+P1106,Yair Lapid,attack,,,,llm_draft
+P1107,Yair Lapid,policy,,,,llm_draft
+P1108,Yair Lapid,policy,,,,llm_draft
+P1109,Yair Lapid,campaign,1.0,"ט1 אפשר לנצח גם אם אתה הגון וערכי, ולא צריך להקריב ערכים בשביל לנצח",accept2,author
+P1110,Yair Lapid,ceremonial,,,,llm_draft
+P1111,Yair Lapid,ceremonial,1.0,"ט1 לפנות בוקר נפצעו 12 לוחמי גולני בפיגוע בדרכם לכותל המערבי.
+ט2 באותו ערב התקיימה כמתוכנן ההשבעה שלהם ושל החברים שלהם מהחטיבה
+ט3 כי אף אחד לא יעצור אותנו. אף אחד לא ינהל לנו את החיים. עם ישראל חזק ונחוש ולא יפחידו אותנו במולדתנו.",test,author
+P1112,Yair Lapid,campaign,,,,llm_draft_unsure
+P1113,Yair Lapid,campaign,1.0,"ט1 לפיד הגיע ""לבנות קואליציה"" עם אופירה וברקוביץ' (הופעה בתוכנית שלהם)
+ט2 ""תתקדמו"", כמו שאופירה אומרת",test,author
+P1114,Yair Lapid,policy,,,,llm_draft_unsure
+P1115,Yair Lapid,campaign,,,,llm_draft
+P1116,Yair Lapid,campaign,,,,llm_draft
+P1117,Yair Lapid,campaign,,,,llm_draft
+P1118,Yair Lapid,attack,1.0,"ט1 כשהמערכת יוצאת מדעתה, אין לזה סוף",train,author
+P1119,Yair Lapid,campaign,,,,llm_draft
+P1120,Yair Lapid,policy,1.0,"ט1 שר החינוך מאמין בטיפולי המרה
+ט2 שר התחבורה קורא ללהט""בים ""בהמות""
+ט3 חתן פרס ישראל אומר שלהט""בים הם נכים שצריכים תרופות
+ט4 האפליה וההסתה נגד הקהילה הלהט""בית מגיעות מלמעלה
+ט5 גילויי האלימות כלפי הקהילה הלהט""בית בלתי נסבלים
+ט6 צריך חינוך אחר לגמרי
+ט7 צריך שיטור טוב יותר
+ט8 צריך אפס סובלנות כלפי האלימות המופנית לקהילה הלהט""בית
+ט9 יאיר לפיד ומפלגתו (""אנחנו"") עם הקהילה, בלב ובנפש, ולא יסכימו שימשיכו לפגוע בה",test2,author
+P1121,Yair Lapid,policy,,,,llm_draft
+P1122,Yair Lapid,policy,1.0,"ט1 יאיר לפיד נפגש היום לדיון פתוח ולפגישה טובה עם שגרירי כל מדינות האיחוד האירופי
+ט2 אם יאיר לפיד ומפלגתו (""אנחנו"") יעלו לשלטון, הם ייאבקו בכל הכוח נגד מימון אירופי לארגונים אנטי-ישראליים
+ט3 אירופה מממנת ארגונים אנטי-ישראליים, וזה מוכרח להיפסק",test2,author
+P1123,Yair Lapid,policy,,,,llm_draft_unsure
+P1124,Yair Lapid,attack,,,,llm_draft
+P1125,Yair Lapid,ceremonial,,,,llm_draft_unsure
+P1126,Yair Lapid,campaign,,,,llm_draft
+P1127,Yair Lapid,campaign,,,,llm_draft
+P1128,Yair Lapid,attack,,,,llm_draft
+P1129,Yair Lapid,policy,,,,llm_draft
+P1130,Yair Lapid,attack,,,,llm_draft
+P1131,Yair Lapid,attack,,,,llm_draft
+P1132,Yair Lapid,attack,,,,llm_draft
+P1133,Yair Lapid,campaign,,,,llm_draft
+P1134,Yair Lapid,campaign,,,,llm_draft
+P1135,Yair Lapid,policy,1.0,"ט1 נתניהו וליצמן החליטו להקים מרכז לחולי קורונה באמצע ראשון לציון, האזור הכי מאוכלס
+ט2 בכל העולם מקימים בית חולים שדה באזור מבודד
+ט3 הממשלה משקרת: זה לא בית חולים - אין בידוד ומתקני חיטוי, יש רק קשישים
+ט4 הממשלה גם ביטלה את הרכבת מראשון לתל אביב
+ט5 אחרי הבחירות יבטלו את ההחלטה, יקימו את בית החולים במקום אחר ויחזירו את הרכבת",accept,author
+P1136,Yair Lapid,attack,1.0,"ט1 יעקב ליצמן מערב את הפוליטיקה בבריאות הציבור. 
+ט2 תושבי ראשון לציון לא ישלמו את מחיר הכישלונות של ליצמן.",accept,author
+P1137,Yair Lapid,campaign,1.0,"ט1 ב-21 בפברואר 2019 הוקמה מפלגת כחול לבן
+ט2 בני גנץ ויאיר לפיד שיתפו פעולה עוד מתקופת מבצע צוק איתן
+ט3 הנהגת כחול לבן מבוססת על עבודת צוות וקבלת החלטות משותפת
+ט4 בנימין נתניהו פגע בכל מי שעבד לצידו ואינו יודע לעבוד בצוות
+ט5 אמו של בני גנץ ואביו של יאיר לפיד היו יחד בגטו בודפשט
+ט6 הקמת כחול לבן יצרה אלטרנטיבה שלטונית
+ט7 בנימין נתניהו ואנשיו טענו שכחול לבן תתרסק ולא תחזיק מעמד
+ט8 כחול לבן קיבלה 36 מנדטים בסקרים שפורסמו לקראת הבחירות
+ט9 כחול לבן תוכל להחזיר לעצמה את המנדט ה-37
+ט10 כחול לבן היא המפלגה הגדולה בישראל
+ט11 מנהיגי כחול לבן הם חברים שעובדים טוב יחד
+ט12 ישראל זקוקה להנהגה של אנשים הגונים ואכפתיים שייקחו אחריות על החינוך, הבריאות והביטחון
+ט13 כחול לבן תביא לישראל שינוי ותקווה",train,author
+P1138,Yair Lapid,attack,,,,llm_draft
+P1139,Yair Lapid,campaign,,,,llm_draft
+P1140,Yair Lapid,campaign,,,,llm_draft
+P1141,Yair Lapid,campaign,,,,llm_draft
+P1142,Yair Lapid,campaign,,,,llm_draft
+P1143,Yair Lapid,attack,,,,llm_draft
+P1144,Yair Lapid,campaign,,,,llm_draft
+P1145,Yair Lapid,campaign,,,,llm_draft_unsure
+P1146,Yair Lapid,policy,,,,llm_draft
+P1147,Yair Lapid,ceremonial,,,,llm_draft
+P1148,Yair Lapid,other,,,,llm_draft
+P1149,Yair Lapid,attack,,,,llm_draft
+P1150,Yair Lapid,attack,1.0,"ט1 נתניהו גס, משקר וחסר מצפון, ומלכלך על אנשים הגונים
+ט2 נתניהו הקיף את עצמו באנשים מושחתים
+ט3 כדי לא ללכת לכלא נתניהו הורס את הדמוקרטיה: בית המשפט, חסינות, התגברות, החוק הצרפתי - רוצה להיות ארדואן
+ט4 נתניהו מנצל לרעה את הביטחון, הבריאות והעוני לפוליטיקה
+ט5 לנתניהו יש תקשורת משלו: עיתון, ערוץ ושדרנים
+ט6 תיק המניות: נתניהו הרוויח מיליונים בעסקה עם חברה הקשורה לפרשת הצוללות
+ט7 כל עוד נתניהו שם אי אפשר לטפל בבריאות, בעזה, בחינוך ובאיחוד העם
+ט8 14 שנה זה יותר מדי - רק לא עוד קדנציה",accept,author
+P1151,Yair Lapid,campaign,,,,llm_draft
+P1152,Yair Lapid,campaign,,,,llm_draft
+P1153,Yair Lapid,other,,,,llm_draft
+P1154,Yair Lapid,campaign,,,,llm_draft
+P1155,Yair Lapid,campaign,,,,llm_draft_unsure
+P1156,Yair Lapid,attack,,,,llm_draft
+P1157,Yair Lapid,campaign,,,,llm_draft
+P1158,Yair Lapid,policy,,,,llm_draft
+P1159,Yair Lapid,campaign,0.0,,val,author
+P1160,Yair Lapid,attack,,,,llm_draft
+P1161,Yair Lapid,attack,,,,llm_draft
+P1162,Yair Lapid,campaign,,,,llm_draft_unsure
+P1163,Yair Lapid,attack,,,,llm_draft
+P1164,Yair Lapid,campaign,,,,llm_draft
+P1165,Yair Lapid,attack,1.0,"ט1 בנימין נתניהו פרסם קטע ערוך והוציא דברים של יאיר לפיד מהקשרם
+ט2 יאיר לפיד לא כינה את מצביעי הליכוד מגעילים
+ט3 יאיר לפיד אוהב ומכבד את מצביעי הליכוד כי הם פטריוטים ישראלים
+ט4 בנימין נתניהו ואנשי הקמפיין שלו מטנפים על שלושה רמטכ""לים ומשסעים את אחדות עם ישראל
+ט5 לבנימין נתניהו יש על מה להתבייש
+ט6 לבנימין נתניהו יש עיתון ותחנת טלוויזיה משלו כדי להפיץ שקרים
+ט7 צריך לשתף את הפוסט של יאיר לפיד",train,author
+P1166,Yair Lapid,campaign,,,,llm_draft
+P1167,Yair Lapid,campaign,,,,llm_draft
+P1168,Yair Lapid,attack,1.0,"ט1 בן דרור ימיני הוא אולי המגן הגדול ביותר של ישראל בעולם
+ט2 בן דרור ימיני הוא אולי התוקף הגדול של ארגוני השמאל הרדיקלי בישראל",train,author
+P1169,Yair Lapid,campaign,1.0,"ט1 הבחירות תלויות רק ביאיר לפיד ובתומכיו (""בנו""), לא בתקשורת
+ט2 ביבי מפיץ ""טינופת""
+ט3 הבחירות צמודות, ומה שיכריע הוא מה שייעשה ביומיים הקרובים (""עוד מאמץ גדול אחד"")
+ט4 מה שינצח בבחירות האלה הוא התקווה, לא הלכלוך, השקרים, הפחד והשנאה
+ט5 יאיר לפיד רואה בתומכיו את ""שובה של התקווה""
+ט6 תקווה היא לא רגש מעורפל אלא הכוח המניע של החיים: היא גורמת להביא ילדים לעולם ולפתוח עסק קטן",test2,author
+P1170,Yair Lapid,campaign,,,,llm_draft
+P1171,Yair Lapid,other,,,,llm_draft
+P1172,Yair Lapid,campaign,1.0,"ט1 אם לנתניהו יהיו 61 מנדטים הוא יפרק את הדמוקרטיה הישראלית כדי לברוח מהכלא
+ט2 כחול לבן זה הפתק היחיד שיכול למנוע מנתניהו לפרק את הדמוקרטיה הישראלית",train,author
+P1173,Yair Lapid,campaign,1.0,ט1 תושבי תל אביב צריכים לצאת להצביע מחר,val,author
+P1174,Yair Lapid,campaign,,,,llm_draft
+P1175,Yair Lapid,other,,,,llm_draft
+P1176,Yair Lapid,campaign,1.0,"ט1 אם כחול לבן לא תהיה המפלגה הגדולה ולנתניהו יהיה מנדט אחד יותר, הוא יישאר
+ט2 צריך לצאת להצביע; זה תלוי בכם",accept2,author
+P1177,Yair Lapid,campaign,1.0,"ט1 דרושה ממשלה שעובדת בשביל האזרחים
+ט2 דרושה ממשלה של כחול לבן",train,author

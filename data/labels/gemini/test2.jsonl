@@ -1,0 +1,754 @@
+{"id": "p098685", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p098816", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p098795", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p098787", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p098735", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p098862", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p098690", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p098814", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p098782", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p098783", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט3", "ט4"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p098793", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p098848", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p098730", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p098839", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p098822", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130740", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130737", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130748", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130730", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130729", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130736", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130761", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130718", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130763", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130764", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130739", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130724", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130754", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130745", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130758", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p073601", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p073608", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p073600", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p073609", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p073606", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p073607", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p073597", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p073599", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p073614", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p073612", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p073598", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p073610", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p073603", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p073613", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p073611", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p001168", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p001185", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p001248", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p001313", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p001220", "target": ["other_politician", "other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p001229", "target": ["other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p001158", "target": ["post", "other_commenter"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p001262", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p001264", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p001163", "target": ["other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p001154", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p001211", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p001193", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p001189", "target": ["post", "other_commenter"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p001295", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p057663", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p057342", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p057307", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p057586", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p057447", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p057767", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p057756", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p057535", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p057669", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p057349", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p057433", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p057737", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": true, "error": null}
+{"id": "p057326", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p057668", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p057746", "target": ["post"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": true, "error": null}
+{"id": "p006908", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p006936", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p006931", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p006905", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p006878", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p006978", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p007023", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p006880", "target": ["post"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p006986", "target": ["other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p006996", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p006916", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p006997", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p006993", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p006951", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p007005", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044803", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044929", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044600", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044682", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044946", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044620", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044732", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044616", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p044777", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044669", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044588", "target": ["post"], "cond_a": true, "claim_ids": ["ט4"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p044754", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044881", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044546", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044743", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p062648", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p062540", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p062770", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p062364", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p062273", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p062771", "target": ["post"], "cond_a": true, "claim_ids": ["ט4"], "claim_not_listed": false, "cond_b": true, "direction": "for", "unsure": false, "error": null}
+{"id": "p062788", "target": ["other_politician", "none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p062351", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p062489", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p062699", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p062390", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p062668", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p062759", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p062381", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p062724", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p008264", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p008263", "target": ["post", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p008230", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p008276", "target": ["other_politician", "other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p008266", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p008251", "target": ["post", "other_politician"], "cond_a": true, "claim_ids": ["ט2"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p008219", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p008275", "target": ["post", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p008260", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p008216", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט2"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p008241", "target": ["other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p008265", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p008226", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p008234", "target": ["post", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p008262", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p009442", "target": ["post", "other_politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p009493", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p009672", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1", "ט2"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p009560", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p009709", "target": ["other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p009688", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p009448", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p009492", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p009487", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p009695", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p009704", "target": ["post"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": true, "error": null}
+{"id": "p009535", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p009587", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": true, "error": null}
+{"id": "p009543", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p009684", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p169430", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p169177", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p169346", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p169448", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p169461", "target": ["post"], "cond_a": true, "claim_ids": ["ט4"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p169398", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p169302", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p169111", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p169422", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p169433", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p169371", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p169285", "target": ["politician", "other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p169490", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p169462", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p169118", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p018555", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p018373", "target": ["other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p018485", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p018656", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p018669", "target": ["other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p018688", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p018706", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p018456", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": true, "direction": "for", "unsure": false, "error": null}
+{"id": "p018488", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p018413", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p018581", "target": ["post", "other_commenter"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p018283", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p018427", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p018291", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p018627", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p023125", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p023229", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p023544", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p023328", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p022964", "target": ["post"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": true, "direction": "for", "unsure": false, "error": null}
+{"id": "p023031", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p022852", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p023107", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p023230", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p023428", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p023242", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p023399", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p023348", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p023404", "target": ["politician", "none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p023480", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p146741", "target": ["other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146611", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146838", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146832", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146637", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146533", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146811", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p146763", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146787", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146659", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146734", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146772", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146766", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146700", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146719", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p027184", "target": ["politician", "other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p027185", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p026984", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p027048", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט4"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p027020", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p027076", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט3", "ט4"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p027107", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p027206", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p027003", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p027040", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p026967", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1", "ט2"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p027154", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p027017", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p027143", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p026971", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט3", "ט4"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p034666", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p034632", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p034336", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p034784", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p034727", "target": ["post"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p034756", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "unclear", "unsure": true, "error": null}
+{"id": "p034436", "target": ["post", "other_commenter"], "cond_a": true, "claim_ids": ["ט3"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p034508", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p034520", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p034472", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט3"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p034236", "target": ["post"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": true, "error": null}
+{"id": "p034342", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p034594", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p034400", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p034739", "target": ["other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p131069", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p131019", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p131054", "target": ["post", "other_politician"], "cond_a": true, "claim_ids": ["ט1", "ט5"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p131030", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p131052", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p131042", "target": ["post"], "cond_a": true, "claim_ids": ["ט7"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p131046", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": true, "error": null}
+{"id": "p131059", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p131064", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p131039", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p131047", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p131072", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p131011", "target": ["post", "politician", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p131058", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p131025", "target": ["post", "politician", "other_politician"], "cond_a": true, "claim_ids": ["ט4"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p132424", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p132374", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p132431", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט5"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p132429", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p132448", "target": ["politician", "other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p132372", "target": ["post"], "cond_a": true, "claim_ids": ["ט4", "ט6", "ט7", "ט8"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p132419", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p132434", "target": ["post", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p132402", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p132368", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p132410", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p132447", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p132367", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p132411", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p132391", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט8"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p139358", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p139363", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p139287", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p139303", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p139320", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט3"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p139292", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p139306", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p139307", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p139304", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p139362", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1", "ט2"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p139341", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט3"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p139354", "target": ["post"], "cond_a": true, "claim_ids": ["ט1", "ט3"], "claim_not_listed": false, "cond_b": true, "direction": "for", "unsure": false, "error": null}
+{"id": "p139338", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p139317", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p139291", "target": ["post"], "cond_a": true, "claim_ids": ["ט1", "ט3"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p066825", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p066864", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p066663", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p066824", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p066430", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p066479", "target": ["post", "other_politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": true, "direction": "for", "unsure": true, "error": null}
+{"id": "p066959", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p066716", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p066376", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p066533", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p066330", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p066414", "target": ["post"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p066888", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p066910", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p066654", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p159591", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p159788", "target": ["post"], "cond_a": true, "claim_ids": ["ט1", "ט5"], "claim_not_listed": false, "cond_b": true, "direction": "for", "unsure": false, "error": null}
+{"id": "p159543", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p159671", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p159696", "target": ["politician", "other_politician", "post"], "cond_a": true, "claim_ids": ["ט5", "ט6"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": true, "error": null}
+{"id": "p159702", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p159609", "target": ["other_politician", "post"], "cond_a": true, "claim_ids": ["ט5"], "claim_not_listed": false, "cond_b": true, "direction": "for", "unsure": false, "error": null}
+{"id": "p159577", "target": ["other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p159770", "target": ["post"], "cond_a": true, "claim_ids": ["ט10"], "claim_not_listed": false, "cond_b": true, "direction": "for", "unsure": false, "error": null}
+{"id": "p159589", "target": ["politician", "post"], "cond_a": true, "claim_ids": ["ט1", "ט10"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p159482", "target": ["other_politician", "other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p159477", "target": ["politician", "post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p159740", "target": ["post"], "cond_a": true, "claim_ids": ["ט2"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p159621", "target": ["post"], "cond_a": true, "claim_ids": ["ט3", "ט5"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p159801", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p056800", "target": ["post", "other_politician", "other_commenter"], "cond_a": true, "claim_ids": ["ט4", "ט5"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p056768", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p056793", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p056829", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p056815", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p056765", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p056751", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p056743", "target": ["post", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p056830", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p056767", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט2"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": true, "error": null}
+{"id": "p056781", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט9"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p056828", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p056795", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט2", "ט3"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p056813", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p056752", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p119980", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p119987", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p119982", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p119962", "target": ["post"], "cond_a": true, "claim_ids": ["ט2"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p119963", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p119965", "target": ["post"], "cond_a": true, "claim_ids": ["ט3", "ט4"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p119979", "target": ["post"], "cond_a": true, "claim_ids": ["ט5"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p120007", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p119960", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p119984", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p120013", "target": ["politician", "other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p120016", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p119974", "target": ["post"], "cond_a": true, "claim_ids": ["ט2"], "claim_not_listed": false, "cond_b": true, "direction": "for", "unsure": false, "error": null}
+{"id": "p119972", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p119970", "target": ["post"], "cond_a": true, "claim_ids": ["ט2"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p146877", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146861", "target": ["post"], "cond_a": true, "claim_ids": ["ט1", "ט2"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p146867", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146871", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146870", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146863", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146873", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146874", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146875", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146862", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146872", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146869", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146876", "target": ["post"], "cond_a": true, "claim_ids": ["ט3", "ט7"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p146868", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p146864", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p160616", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p160570", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p160615", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p160596", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p160609", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p160579", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p160569", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p160601", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p160593", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p160566", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p160600", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p160613", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p160584", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p160610", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p160598", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165587", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165584", "target": ["post"], "cond_a": true, "claim_ids": ["ט4"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p165578", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165602", "target": ["post", "politician", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p165585", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165570", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p165579", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165575", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165581", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165591", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165571", "target": ["post", "politician", "other_politician"], "cond_a": true, "claim_ids": ["ט6"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p165600", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165594", "target": ["post", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165592", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p165582", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165748", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165755", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165762", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165749", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165781", "target": ["other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165763", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165769", "target": ["post", "politician", "other_politician"], "cond_a": true, "claim_ids": ["ט5", "ט6"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p165789", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165780", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165770", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165779", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165751", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט2"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p165758", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165750", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p165774", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049172", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049176", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049194", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049181", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p049188", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049160", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049178", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049179", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049167", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049174", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049191", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p049195", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049171", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049184", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049169", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049845", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p049837", "target": ["post"], "cond_a": true, "claim_ids": ["ט4"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": true, "error": null}
+{"id": "p049829", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049844", "target": ["post", "other_politician"], "cond_a": true, "claim_ids": ["ט4"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p049817", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049816", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049832", "target": ["politician", "post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049820", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049836", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049811", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049827", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049822", "target": ["politician", "other_politician", "post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049824", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049819", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p049826", "target": ["post", "other_politician"], "cond_a": true, "claim_ids": ["ט2", "ט4"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p050538", "target": ["post", "politician", "other_politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": true, "direction": "for", "unsure": false, "error": null}
+{"id": "p050530", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p050541", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p050529", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p050531", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p050540", "target": ["post", "politician", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p050525", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p050526", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p050523", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p050537", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p050528", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p050539", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p050536", "target": ["post", "politician", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p050532", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p050534", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p050689", "target": ["post", "politician", "other_politician"], "cond_a": true, "claim_ids": ["ט2"], "claim_not_listed": false, "cond_b": true, "direction": "for", "unsure": false, "error": null}
+{"id": "p050723", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p050710", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p050703", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p050693", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p050675", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p050688", "target": ["post", "other_politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p050671", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p050681", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p050719", "target": ["post", "politician", "other_politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p050667", "target": ["post", "politician", "other_politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p050668", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p050672", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p050713", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p050724", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p054655", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p054603", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p054667", "target": ["post"], "cond_a": true, "claim_ids": ["ט4"], "claim_not_listed": false, "cond_b": true, "direction": "for", "unsure": false, "error": null}
+{"id": "p054676", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p054597", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p054684", "target": ["post", "politician", "other_politician"], "cond_a": true, "claim_ids": ["ט3"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p054563", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p054561", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p054581", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p054572", "target": ["post", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p054580", "target": ["other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p054659", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p054668", "target": ["other_politician", "politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p054592", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p054663", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p083673", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p083665", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p083675", "target": ["post", "politician", "none"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p083679", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p083664", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p083653", "target": ["post", "politician", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p083681", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p083667", "target": ["other_politician", "other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p083643", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p083678", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p083676", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": true, "error": null}
+{"id": "p083663", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p083656", "target": ["post", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p083661", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p083648", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p047203", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p047098", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p047226", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p047124", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p047205", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p047202", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p047086", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p047236", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p047122", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p047143", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p047092", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p047183", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט4"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p047091", "target": ["politician", "other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p047120", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p047181", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p118697", "target": ["post"], "cond_a": true, "claim_ids": ["ט2", "ט3"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p118757", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט4"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p118664", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1", "ט3"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p118705", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p118775", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p118683", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט2"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p118815", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1", "ט4"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p118715", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט3"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p118824", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p118731", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p118762", "target": ["politician", "none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p118837", "target": ["other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p118786", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p118694", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p118660", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p121163", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p121174", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p121181", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p121147", "target": ["post", "politician", "other_politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p121156", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p121157", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p121164", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": true, "error": null}
+{"id": "p121137", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p121134", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p121155", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p121136", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p121158", "target": ["other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p121139", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": true, "error": null}
+{"id": "p121141", "target": ["post", "politician", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p121135", "target": ["post", "other_politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p126262", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p126297", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p126302", "target": ["post", "politician", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p126257", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p126284", "target": ["post", "politician", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p126310", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p126255", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p126326", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p126320", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p126311", "target": ["post", "politician", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p126289", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p126317", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": true, "error": null}
+{"id": "p126270", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p126271", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p126278", "target": ["post", "politician", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p095766", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p095739", "target": ["post", "other_politician"], "cond_a": true, "claim_ids": ["ט2"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p095731", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p095725", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p095743", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p095745", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p095735", "target": ["post", "politician", "other_politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": true, "error": null}
+{"id": "p095763", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p095753", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p095723", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p095740", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p095761", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p095764", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p095738", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": true, "error": null}
+{"id": "p095758", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט3"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p070496", "target": null, "cond_a": null, "claim_ids": null, "claim_not_listed": null, "cond_b": null, "direction": null, "unsure": null, "error": "parse: Expecting ',' delimiter: line 145 column 6 (char 3103)"}
+{"id": "p070411", "target": null, "cond_a": null, "claim_ids": null, "claim_not_listed": null, "cond_b": null, "direction": null, "unsure": null, "error": "parse: Expecting ',' delimiter: line 145 column 6 (char 3103)"}
+{"id": "p070481", "target": null, "cond_a": null, "claim_ids": null, "claim_not_listed": null, "cond_b": null, "direction": null, "unsure": null, "error": "parse: Expecting ',' delimiter: line 145 column 6 (char 3103)"}
+{"id": "p070449", "target": null, "cond_a": null, "claim_ids": null, "claim_not_listed": null, "cond_b": null, "direction": null, "unsure": null, "error": "parse: Expecting ',' delimiter: line 145 column 6 (char 3103)"}
+{"id": "p070428", "target": null, "cond_a": null, "claim_ids": null, "claim_not_listed": null, "cond_b": null, "direction": null, "unsure": null, "error": "parse: Expecting ',' delimiter: line 145 column 6 (char 3103)"}
+{"id": "p070501", "target": null, "cond_a": null, "claim_ids": null, "claim_not_listed": null, "cond_b": null, "direction": null, "unsure": null, "error": "parse: Expecting ',' delimiter: line 145 column 6 (char 3103)"}
+{"id": "p070543", "target": null, "cond_a": null, "claim_ids": null, "claim_not_listed": null, "cond_b": null, "direction": null, "unsure": null, "error": "parse: Expecting ',' delimiter: line 145 column 6 (char 3103)"}
+{"id": "p070425", "target": null, "cond_a": null, "claim_ids": null, "claim_not_listed": null, "cond_b": null, "direction": null, "unsure": null, "error": "parse: Expecting ',' delimiter: line 145 column 6 (char 3103)"}
+{"id": "p070508", "target": null, "cond_a": null, "claim_ids": null, "claim_not_listed": null, "cond_b": null, "direction": null, "unsure": null, "error": "parse: Expecting ',' delimiter: line 145 column 6 (char 3103)"}
+{"id": "p070463", "target": null, "cond_a": null, "claim_ids": null, "claim_not_listed": null, "cond_b": null, "direction": null, "unsure": null, "error": "parse: Expecting ',' delimiter: line 145 column 6 (char 3103)"}
+{"id": "p070539", "target": null, "cond_a": null, "claim_ids": null, "claim_not_listed": null, "cond_b": null, "direction": null, "unsure": null, "error": "parse: Expecting ',' delimiter: line 145 column 6 (char 3103)"}
+{"id": "p070485", "target": null, "cond_a": null, "claim_ids": null, "claim_not_listed": null, "cond_b": null, "direction": null, "unsure": null, "error": "parse: Expecting ',' delimiter: line 145 column 6 (char 3103)"}
+{"id": "p070515", "target": null, "cond_a": null, "claim_ids": null, "claim_not_listed": null, "cond_b": null, "direction": null, "unsure": null, "error": "parse: Expecting ',' delimiter: line 145 column 6 (char 3103)"}
+{"id": "p070498", "target": null, "cond_a": null, "claim_ids": null, "claim_not_listed": null, "cond_b": null, "direction": null, "unsure": null, "error": "parse: Expecting ',' delimiter: line 145 column 6 (char 3103)"}
+{"id": "p070398", "target": null, "cond_a": null, "claim_ids": null, "claim_not_listed": null, "cond_b": null, "direction": null, "unsure": null, "error": "parse: Expecting ',' delimiter: line 145 column 6 (char 3103)"}
+{"id": "p043973", "target": ["post", "other_politician"], "cond_a": true, "claim_ids": ["ט8"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p044000", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p043932", "target": ["post", "other_politician"], "cond_a": true, "claim_ids": ["ט8"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": true, "error": null}
+{"id": "p043936", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p043977", "target": ["post", "politician", "other_politician"], "cond_a": true, "claim_ids": ["ט3", "ט8"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p043924", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p043965", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p043930", "target": ["post"], "cond_a": true, "claim_ids": ["ט8"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p043910", "target": ["post"], "cond_a": true, "claim_ids": ["ט8"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p043969", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p043968", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": true, "error": null}
+{"id": "p043961", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p043964", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p043995", "target": ["other_politician", "none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p043950", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044046", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044053", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044055", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט4"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p044044", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044056", "target": ["post", "other_commenter"], "cond_a": true, "claim_ids": ["ט1", "ט3"], "claim_not_listed": false, "cond_b": true, "direction": "for", "unsure": false, "error": null}
+{"id": "p044057", "target": ["post", "other_politician"], "cond_a": true, "claim_ids": ["ט4"], "claim_not_listed": false, "cond_b": true, "direction": "for", "unsure": false, "error": null}
+{"id": "p044048", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1", "ט3"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": true, "error": null}
+{"id": "p044051", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט4"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p044052", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט4"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p044047", "target": ["post"], "cond_a": true, "claim_ids": ["ט1", "ט3", "ט4"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p044054", "target": ["post"], "cond_a": true, "claim_ids": ["ט4"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p044050", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט3", "ט4"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p044049", "target": ["post", "politician", "other_politician"], "cond_a": true, "claim_ids": ["ט4"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p044045", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044106", "target": ["post"], "cond_a": true, "claim_ids": ["ט2", "ט7"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p044102", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044109", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044110", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044095", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044101", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044096", "target": ["post", "none"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044108", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044103", "target": ["post"], "cond_a": true, "claim_ids": ["ט2"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p044099", "target": ["post"], "cond_a": true, "claim_ids": ["ט3", "ט6"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p044104", "target": ["post", "other_politician"], "cond_a": true, "claim_ids": ["ט2", "ט3"], "claim_not_listed": false, "cond_b": true, "direction": "for", "unsure": false, "error": null}
+{"id": "p044098", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044105", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044093", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p044097", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט2", "ט3"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p044150", "target": ["post", "other_politician"], "cond_a": true, "claim_ids": ["ט7"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p044152", "target": ["post"], "cond_a": true, "claim_ids": ["ט7"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p044149", "target": ["post", "other_politician"], "cond_a": true, "claim_ids": ["ט7"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p044151", "target": ["post"], "cond_a": true, "claim_ids": ["ט7"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p044148", "target": ["post"], "cond_a": true, "claim_ids": ["ט7"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p044154", "target": ["post", "other_politician"], "cond_a": true, "claim_ids": ["ט7"], "claim_not_listed": false, "cond_b": true, "direction": "for", "unsure": false, "error": null}
+{"id": "p044153", "target": ["post", "other_politician"], "cond_a": true, "claim_ids": ["ט7"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p130072", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130091", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130024", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130055", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130085", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130035", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130027", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130088", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130107", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130083", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130053", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130019", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130042", "target": ["post", "politician", "other_politician"], "cond_a": true, "claim_ids": ["ט8"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p130090", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130099", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130139", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט3", "ט5", "ט7"], "claim_not_listed": false, "cond_b": true, "direction": "for", "unsure": false, "error": null}
+{"id": "p130136", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130143", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130133", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130144", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130142", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130138", "target": ["post"], "cond_a": true, "claim_ids": ["ט3", "ט7"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p130135", "target": ["post", "politician", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130134", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130140", "target": ["post", "other_politician"], "cond_a": true, "claim_ids": ["ט8"], "claim_not_listed": false, "cond_b": true, "direction": "for", "unsure": true, "error": null}
+{"id": "p130141", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130137", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p130132", "target": ["post", "politician", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p072542", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p072539", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p072537", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1", "ט13"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p072538", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p072533", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p072540", "target": ["post"], "cond_a": true, "claim_ids": ["ט1", "ט2", "ט10"], "claim_not_listed": false, "cond_b": true, "direction": "for", "unsure": false, "error": null}
+{"id": "p072541", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p072544", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p072535", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p072547", "target": ["post"], "cond_a": true, "claim_ids": ["ט5", "ט12"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p072548", "target": ["post"], "cond_a": true, "claim_ids": ["ט3"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": true, "error": null}
+{"id": "p072543", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט3", "ט4", "ט11"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p072545", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p072536", "target": ["politician", "other_commenter"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p072546", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p059747", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p059712", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p059674", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p059760", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p059740", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p059718", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p059729", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p059722", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p059739", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p059732", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p059711", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p059741", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p059721", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p059724", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p059743", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112028", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112025", "target": ["post"], "cond_a": true, "claim_ids": ["ט1", "ט3", "ט4"], "claim_not_listed": false, "cond_b": true, "direction": "for", "unsure": false, "error": null}
+{"id": "p112022", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112029", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112018", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112032", "target": ["post", "other_politician"], "cond_a": true, "claim_ids": ["ט4"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": true, "error": null}
+{"id": "p112021", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112024", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112023", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112020", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112030", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112016", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1", "ט4"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p112035", "target": ["post"], "cond_a": true, "claim_ids": ["ט5"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p112017", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט1", "ט4"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": false, "error": null}
+{"id": "p112033", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112148", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112096", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112152", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112110", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112103", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112171", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112160", "target": ["none"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112114", "target": ["post", "politician", "other_politician"], "cond_a": true, "claim_ids": ["ט2", "ט3"], "claim_not_listed": false, "cond_b": true, "direction": "against", "unsure": true, "error": null}
+{"id": "p112122", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112193", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112085", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112167", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112078", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112079", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p112170", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p116412", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p116420", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p116431", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p116405", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p116380", "target": ["post"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p116402", "target": ["post"], "cond_a": true, "claim_ids": ["ט4"], "claim_not_listed": false, "cond_b": false, "direction": "for", "unsure": false, "error": null}
+{"id": "p116435", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p116360", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט4"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": true, "error": null}
+{"id": "p116375", "target": ["post", "politician", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p116379", "target": ["other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p116365", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p116362", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p116378", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p116371", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט2"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": false, "error": null}
+{"id": "p116427", "target": ["post", "politician"], "cond_a": true, "claim_ids": ["ט3"], "claim_not_listed": false, "cond_b": false, "direction": "against", "unsure": true, "error": null}
+{"id": "p070496", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p070411", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p070481", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p070449", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p070428", "target": ["post", "politician", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p070501", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p070543", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p070425", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p070508", "target": ["politician", "other_politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p070463", "target": ["post", "politician", "other_politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p070539", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p070485", "target": ["politician"], "cond_a": null, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p070515", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p070498", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}
+{"id": "p070398", "target": ["post", "politician"], "cond_a": false, "claim_ids": [], "claim_not_listed": false, "cond_b": null, "direction": null, "unsure": false, "error": null}

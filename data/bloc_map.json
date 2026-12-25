@@ -1,0 +1,20 @@
+{
+  "_comment": "PageName values must match the PageName column in the data exactly. Edit here, not in code. Two spellings differ from the task spec and follow the data: 'Moshe kahalon' (spec: kahlon), 'Orly Levy-Abkasis' (spec: Abekasis).",
+  "tiers": {
+    "core": {
+      "right": ["Benjamin Netanyahu", "Miri Regev", "Naftali Bennett", "Ayelet Shaked", "Bezazel Smotrich", "Itamar Ben-Gvir"],
+      "center_left": ["Benny Gantz", "Yair Lapid", "Moshe Bogie Ya'alon", "Ehud Barak"]
+    },
+    "extension": {
+      "right": ["Rafi Peretz", "Aryeh Deri", "Moshe kahalon"],
+      "center_left": ["Gabi Ashkenazi", "Amir Peretz", "Itzik Shmuli", "Merav Michaeli", "Orly Levy-Abkasis", "Nitzan Horowitz", "Tamar Zandberg", "Stav Shaffir"]
+    },
+    "seam": ["Avigdor Liberman", "Moshe Feiglin", "Avi Gabbay", "Ayman Odeh", "Tzipi Livni"]
+  },
+  "variants": {
+    "v1_core": {"tiers": ["core"], "overrides": {}},
+    "v2_main": {"tiers": ["core", "extension"], "overrides": {}},
+    "v3_liberman_left": {"tiers": ["core", "extension"], "overrides": {"Avigdor Liberman": "center_left"}},
+    "v4_no_bengvir": {"tiers": ["core", "extension"], "overrides": {"Itamar Ben-Gvir": "seam"}}
+  }
+}

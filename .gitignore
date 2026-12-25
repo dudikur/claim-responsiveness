@@ -1,0 +1,8 @@
+checkpoints/
+results/corpus_scores/
+*.pt
+.ipynb_checkpoints/
+__pycache__/
+data/pairs.csv
+data/posts.csv
+ILElectionData/
