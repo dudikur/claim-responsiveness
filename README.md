@@ -41,7 +41,7 @@ notebooks/
   reproduce.ipynb    the full analysis, from the labelled data to every table in the paper
   labelling/         the notebooks that produced the Gemini labels (reference; need an API key)
 scripts/             get_data.py (adds the texts from ILElectionData), build_pairs.py (raw corpus -> analysis table),
-                     draw_*.py (how each gold sample was drawn), text_numbers.py (a few numbers quoted in the text)
+                     draw_*.py (how each gold sample was drawn), text_numbers.py (a few numbers quoted in the text), placement_check.py (stricter placement of commenters)
 docs/                data_dictionary.md, decisions.md (labelling process and deviations from the Methods)
 results/             CSV outputs written by notebooks/reproduce.ipynb
 ```
@@ -80,6 +80,7 @@ results/             CSV outputs written by notebooks/reproduce.ipynb
 | `rq3_comment_length.csv`, `flagged_by_length.csv` | how long these commenters' comments are, and the share of comments predicted positive at each length |
 | `errors_by_category.csv`, `errors_by_step.csv`, `errors_B.csv` | error analysis: by text category, and by the codebook condition a false positive fails |
 | `explore_no_one.csv`, `explore_never_by_type.csv` | exploratory: comments directed at no one, and commenter features |
+| `placement_check.csv` | written by `scripts/placement_check.py`: RQ1 with stricter placement of commenters (needs the raw comment files) |
 | `text_numbers.csv` | written by `scripts/text_numbers.py`: numbers quoted in the text that no other table holds, such as median comment lengths |
 
 ## The data, and rebuilding the analysis table
@@ -123,14 +124,14 @@ The files in `data/` are derived from that corpus and are distributed under the 
   - set the research questions and the design choices;
   - labelled every gold pair;
   - decided which proposals to accept.
-- The numbers in the Results come from the saved outputs of `notebooks/reproduce.ipynb` and `scripts/text_numbers.py`.
+- The numbers in the Results come from the saved outputs of `notebooks/reproduce.ipynb`, `scripts/text_numbers.py` and `scripts/placement_check.py`.
 
 ## Labelling process and deviations from the Methods
 
 See `docs/decisions.md`. In short:
 - The gold labels went through a correction pass and a blind second reading of uncertain rows. Both versions are kept: `final` is used for evaluation and estimation, and `before_corrections` for the reported agreement with Gemini.
 - The model-choice rule for outcome B was evaluated once, on all three test samples together (decided before that run).
-- Some robustness checks planned in the Methods (alternative commenter-placement thresholds, fully rebuilt alternative page mappings, a logit model) were not run.
+- Some robustness checks planned in the Methods (a looser commenter-placement threshold, fully rebuilt alternative page mappings, a logit model) were not run.
 
 ## Citation
 
